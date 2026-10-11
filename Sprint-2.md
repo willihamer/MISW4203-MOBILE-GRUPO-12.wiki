@@ -28,10 +28,10 @@
 
 ## Reuniones
 
-| Semana | Acta | Video |
-| :---: | :--- | :--- |
-| 5 | `<acta>` | `<enlace>` |
-| 6 | `<acta>` | `<enlace>` |
+| Semana | Evidencia (acta o video) |
+| :---: | :--- |
+| 5 | `<enlace>` |
+| 6 | `<enlace>` |
 
 ## 💬 Retroalimentación de Uniandes
 

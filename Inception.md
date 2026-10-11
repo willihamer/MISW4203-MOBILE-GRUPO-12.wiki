@@ -27,10 +27,10 @@
 | Franja de reunión de los lunes y reglas de trabajo en la wiki | Todos | ✅ |
 | Backlog con puntos de historia y listado de tareas | `<por asignar>` | 🟡 Propuesta lista, falta validar |
 | Diseño UX/UI en la wiki | Juan Diego | 🟡 En curso |
-| Tablero con columnas mínimas | `<por asignar>` | ⬜ |
-| Milestones (3) y labels | `<por asignar>` | ⬜ |
-| Issues de todas las tareas, asignados a milestone y responsable | `<por asignar>` | ⬜ |
-| Acta de la reunión de la semana 1 | Todos | 🟡 Falta fecha y video |
+| Tablero con columnas mínimas | Diego | ⬜ |
+| Milestones (3) y labels | Diego | ⬜ |
+| Issues de todas las tareas, asignados a milestone y responsable | Diego | ⬜ |
+| Acta de la reunión de la semana 1 | Todos | ✅ |
 
 ### Cierre de Inception (semana 2)
 
@@ -38,7 +38,7 @@
 | :--- | :--- | :---: |
 | Prototipo navegable en Figma de las 8 HU (pantallas, componentes, transiciones) | Juan Diego | 🟡 En curso |
 | Incorporar la retroalimentación de Uniandes del avance 1 | Todos | ⬜ |
-| Acta de la reunión de la semana 2 | `<por asignar>` | ⬜ |
+| Evidencia de la reunión de la semana 2 (acta o video) | `<por asignar>` | ⬜ |
 | Retrospectiva de Inception | Todos | ⬜ |
 
 ---

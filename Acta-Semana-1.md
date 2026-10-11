@@ -2,11 +2,9 @@
 
 | | |
 | :--- | :--- |
-| **Fecha** | `<dd/mm/2026>` |
-| **Hora** | 8:30 p. m. – 9:30 p. m. (GMT-5) |
+| **Fecha** | Sábado 10 de octubre de 2026 |
 | **Medio** | Google Meet |
 | **Asistentes** | Diego Buitrago · Guerel García · Juan Diego Bolaños · Hamer Patarroyo |
-| **Grabación** | `<enlace al video>` |
 
 **Objetivo:** conformar el equipo, definir la franja de reunión y firmar el contrato de trabajo para el proyecto Vinilos.
 

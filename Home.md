@@ -42,16 +42,16 @@ Reunión obligatoria: **lunes, 8:30 p. m. – 9:30 p. m. (GMT-5), Google Meet**.
 
 Evidencia de las reuniones y documentos producidos cada semana.
 
-| Semana | Sprint | Acta | Video | Documentos de la semana |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | Inception | [Acta semana 1](Acta-Semana-1) | `<enlace>` | [Contrato de equipo](Acta-Semana-1#2-acuerdos-y-compromisos-del-equipo) · [Backlog](Backlog-de-Producto) · [Tablero, milestones y labels](Tablero-Milestones-y-Labels) |
-| 2 | Inception | `<Acta semana 2>` | `<enlace>` | [Prototipo UX/UI](Prototipo-UX-UI) · Retrospectiva de [Inception](Inception#-retrospectiva-de-inception) |
-| 3 | Sprint 1 | — | — | — |
-| 4 | Sprint 1 | — | — | — |
-| 5 | Sprint 2 | — | — | — |
-| 6 | Sprint 2 | — | — | — |
-| 7 | Sprint 3 | — | — | — |
-| 8 | Sprint 3 | — | — | — |
+| Semana | Sprint | Evidencia de reunión | Documentos de la semana |
+| :---: | :--- | :--- | :--- |
+| 1 | Inception | [Acta semana 1](Acta-Semana-1) | [Contrato de equipo](Acta-Semana-1#2-acuerdos-y-compromisos-del-equipo) · [Backlog](Backlog-de-Producto) · [Tablero, milestones y labels](Tablero-Milestones-y-Labels) |
+| 2 | Inception | `<acta o video>` | [Prototipo UX/UI](Prototipo-UX-UI) · Retrospectiva de [Inception](Inception#-retrospectiva-de-inception) |
+| 3 | Sprint 1 | — | — |
+| 4 | Sprint 1 | — | — |
+| 5 | Sprint 2 | — | — |
+| 6 | Sprint 2 | — | — |
+| 7 | Sprint 3 | — | — |
+| 8 | Sprint 3 | — | — |
 
 ---
 
