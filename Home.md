@@ -1,99 +1,71 @@
-# 📱 Proyecto Vinilos - Aplicación Móvil
+# 📱 Vinilos — Aplicación Móvil (Grupo 12)
 
-Bienvenido a la Wiki oficial del proyecto **Vinilos (Mobile App)**, desarrollado en el marco del curso *Ingeniería de Software para Aplicaciones Móviles* (MISW - Universidad de los Andes).
+Wiki del proyecto **Vinilos móvil**, desarrollado en el curso *MISW4203 — Ingeniería de Software para Aplicaciones Móviles* (Maestría en Ingeniería de Software, Universidad de los Andes).
 
----
+**The Software Design Company (TSDC)** nos contrató para construir la versión móvil de Vinilos, una app de catálogo de álbumes, artistas y coleccionistas de música. Ya existe una versión web; nuestro reto es replicar su funcionalidad en una **app Android nativa en Kotlin**, respetando las restricciones de hardware y el modelo de programación de Android.
 
-## 📖 Descripción del Proyecto
-
-**Vinilos** es una aplicación móvil diseñada para coleccionistas y entusiastas de la música que desean explorar, descubrir y gestionar su catálogo de discos de vinilo, consultar información detallada de sus artistas favoritos y conectar con otros coleccionistas.
-
-El objetivo de este proyecto es construir un **Producto Mínimo Viable (MVP)** nativo y robusto en un ciclo de 8 semanas, basado en una arquitectura cliente-servidor consumiendo el backend oficial provisto por The Software Design Lab.
-
-* **Repositorio Backend de Referencia:** [BackVynils (TheSoftwareDesignLab)](https://github.com/TheSoftwareDesignLab/BackVynils)
-* **Alcance del MVP:** 8 Historias de Usuario seleccionadas e implementadas a lo largo de 3 iteraciones de desarrollo.
-
----
-
-## 👥 Equipo de Trabajo y Acuerdos
-
-### Integrantes (Equipo de 4 personas)
-| Nombre Completo | Correo Institucional | Rol Principal | Usuario de GitHub |
-| :--- | :--- | :--- | :--- |
-| [Nombre Integrante 1] | `correo1@uniandes.edu.co` | Desarrollador / UX Lead | `@usuario1` |
-| [Nombre Integrante 2] | `correo2@uniandes.edu.co` | Desarrollador / Scrum Lead | `@usuario2` |
-| [Nombre Integrante 3] | `correo3@uniandes.edu.co` | Desarrollador / QA Lead | `@usuario3` |
-| [Nombre Integrante 4] | `correo4@uniandes.edu.co` | Desarrollador / DevOps Lead | `@usuario4` |
+| | |
+| :--- | :--- |
+| **Repositorio** | [willihamer/MISW4203-MOBILE-GRUPO-12](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12) |
+| **Tablero** | [GitHub Projects](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/projects) |
+| **Prototipo navegable** | [Figma](Prototipo-UX-UI) *(enlace en la página del prototipo)* |
+| **Backend (API REST)** | [BackVynils — TheSoftwareDesignLab](https://github.com/TheSoftwareDesignLab/BackVynils) |
+| **Arquitectura** | MVVM · Repository · Service Adapter · Android Jetpack |
 
 ---
 
-### ⏰ Franja de Reunión Semanal Obligatoria
-* **Día:** Lunes *(obligatorio según lineamientos)*
-* **Horario:** 19:00 - 20:30 (GMT-5) *(Mínimo 1 hora con asistencia total del equipo)*
-* **Canal / Enlace:** [Google Meet / Microsoft Teams / Zoom - Enlace a la sala]
-* **Objetivo de la sesión:** Sincronización semanal, revisión del sprint backlog, resolución de bloqueos y refinamiento de tareas.
+## 👥 Equipo
+
+| Integrante | Correo | GitHub |
+| :--- | :--- | :--- |
+| Diego Alejandro Buitrago Quintero | d.buitragoq@uniandes.edu.co | [@diegobuit](https://github.com/diegobuit) |
+| Guerel García Quispe | g.garciaq@uniandes.edu.co | [@guerelgq](https://github.com/guerelgq) |
+| Juan Diego Bolaños Peña | jd.bolanosp1@uniandes.edu.co | [@juandiego-uniandes](https://github.com/juandiego-uniandes) |
+| William Hamer Patarroyo | w.patarroyo@uniandes.edu.co | [@willihamer](https://github.com/willihamer) |
+
+Reunión obligatoria: **lunes, 7:30 p. m. – 9:00 p. m. (GMT-5), Google Meet**. Roles, reglas y GitFlow: **[Equipo y acuerdos](Equipo-y-Acuerdos)**.
 
 ---
 
-### 📜 Reglas de Trabajo en Equipo y Contrato
-1. **Puntualidad y Asistencia:** Asistencia puntual obligatoria a la sesión de los lunes. Cualquier ausencia debe notificarse con al menos 24 horas de antelación.
-2. **Definición de "Done" (DoD):** Una tarea/issue se considera terminada cuando:
-   * El código cumple con los lineamientos de arquitectura y estilo.
-   * Cuenta con pruebas unitarias/UI pertinentes.
-   * Se ha realizado un Pull Request (PR) revisado y aprobado por al menos un compañero.
-   * No rompe la integración continua (CI).
-3. **Flujo de Trabajo Git:**
-   * La rama `main` contiene únicamente versiones estables.
-   * Se trabajará con branches descriptivos: `feature/HU01-catalogo-albumes`, `bugfix/nombre-arreglo`.
-   * Todo merge se hace a través de Pull Request con plantilla de descripción.
-4. **Comunicación:** El canal oficial y diario para dudas y bloqueos es [Slack / Discord / WhatsApp del equipo]. Respuestas esperadas en un plazo máximo de 12 horas.
-5. **Compromiso con el Tablero:** Cada miembro debe mover el estado de sus *issues* en el GitHub Project en tiempo real (de `TO-DO` hasta `Done`).
+## 🗺️ Secciones por sprint
+
+| Sprint | Semanas | Alcance | Estado |
+| :--- | :---: | :--- | :---: |
+| 📌 **[Inception](Inception)** | 1–2 | Backlog, planeación, tablero, prototipo UX/UI | 🟡 En curso |
+| 🚀 **[Sprint 1](Sprint-1)** | 3–4 | HU01, HU02 + arquitectura base | ⚪ Pendiente |
+| 🚀 **[Sprint 2](Sprint-2)** | 5–6 | HU03, HU04, HU05 + análisis de desempeño | ⚪ Pendiente |
+| 🚀 **[Sprint 3](Sprint-3)** | 7–8 | HU06, HU07, HU08 + accesibilidad y pruebas de reconocimiento | ⚪ Pendiente |
 
 ---
 
-## 🗺️ Estructura de la Wiki (Navegación)
+## 📅 Bitácora semanal
 
-Para consultar el avance y la documentación detallada por fase, visita las secciones correspondientes:
+Evidencia de las reuniones y documentos producidos cada semana.
 
-* 📌 **[Sprint 0: Inception (Semanas 1 y 2)](wiki/Inception)**  
-  *(Planeación, Backlog inicial, Estimaciones, Actas de reunión y Prototipo UX/UI)*
-* 🚀 **[Sprint 1 (Iteración 1)](wiki/Sprint-1)**  
-  *(Implementación de HU01 y HU02 - Visualización de Álbumes)*
-* 🚀 **[Sprint 2 (Iteración 2)](wiki/Sprint-2)**  
-  *(Implementación de HU03, HU04 y HU05 - Artistas y Coleccionistas)*
-* 🚀 **[Sprint 3 (Iteración 3)](wiki/Sprint-3)**  
-  *(Implementación de HU06, HU07 y HU08 - Detalle coleccionista y Gestión de Álbum/Tracks)*
+| Semana | Sprint | Acta | Video | Documentos de la semana |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | Inception | [Acta semana 1](Acta-Semana-1) | `<enlace>` | [Contrato de equipo](Acta-Semana-1#2-acuerdos-y-compromisos-del-equipo) · [Backlog](Backlog-de-Producto) · [Tablero, milestones y labels](Tablero-Milestones-y-Labels) |
+| 2 | Inception | `<Acta semana 2>` | `<enlace>` | [Prototipo UX/UI](Prototipo-UX-UI) · Retrospectiva de [Inception](Inception#-retrospectiva-de-inception) |
+| 3 | Sprint 1 | — | — | — |
+| 4 | Sprint 1 | — | — | — |
+| 5 | Sprint 2 | — | — | — |
+| 6 | Sprint 2 | — | — | — |
+| 7 | Sprint 3 | — | — | — |
+| 8 | Sprint 3 | — | — | — |
 
 ---
 
-## 📋 Resumen del Backlog de Producto (Alcance del MVP)
+## 📋 Alcance del MVP
 
-El MVP comprende las siguientes 8 Historias de Usuario base distribuidas para las iteraciones de desarrollo[cite: 1]:
-
-| ID | Historia de Usuario | Resumen[cite: 1] | Estimación (Puntos) | Iteración Planeada |
+| ID | Historia de usuario | Rol | Puntos | Sprint |
 | :---: | :--- | :--- | :---: | :---: |
-| **HU01** | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan[cite: 1] | 5 | Sprint 1 |
-| **HU02** | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él[cite: 1] | 5 | Sprint 1 |
-| **HU03** | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan[cite: 1] | 3 | Sprint 2 |
-| **HU04** | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él[cite: 1] | 5 | Sprint 2 |
-| **HU05** | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese[cite: 1] | 3 | Sprint 2 |
-| **HU06** | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales[cite: 1] | 5 | Sprint 3 |
-| **HU07** | Crear un álbum | Como coleccionista quiero agregar un álbum al listado[cite: 1] | 8 | Sprint 3 |
-| **HU08** | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo[cite: 1] | 5 | Sprint 3 |
+| HU01 | Consultar catálogo de álbumes | Visitante | 5 | 1 |
+| HU02 | Consultar detalle de un álbum | Visitante | 5 | 1 |
+| HU03 | Consultar listado de artistas | Visitante | 3 | 2 |
+| HU04 | Consultar detalle de un artista | Visitante | 5 | 2 |
+| HU05 | Consultar listado de coleccionistas | Visitante | 3 | 2 |
+| HU06 | Consultar detalle de un coleccionista | Visitante | 5 | 3 |
+| HU07 | Crear un álbum | Coleccionista | 8 | 3 |
+| HU08 | Asociar tracks a un álbum | Coleccionista | 5 | 3 |
 
-> **Nota:** El desglose completo de tareas técnicas por historia, dependencias y asignaciones se encuentra documentado en la sección **[Inception](wiki/Inception)** y mapeado en el [Tablero GitHub Projects del repositorio](https://github.com/).
-
----
-
-## 🎨 Prototipo Digital UX/UI (Media Fidelidad)
-
-* **Herramienta:** Figma / Adobe XD
-* **Enlace al prototipo interactivo/navegable:** [Ver Wireframe Navegable en Figma](https://www.figma.com/)
-* **Alcance del diseño:** Abarca los flujos, pantallas, componentes de interfaz y transiciones para las 8 HUs del MVP (Catálogo de álbumes, detalles, artistas, coleccionistas y formularios de creación/asociación).
-
----
-
-## 📝 Bitácora de Reuniones
-
-* **Semana 1:** [Acta de Reunión W1 / Enlace a grabación](wiki/Inception#acta-reunión-semana-1) *(Kick-off, acuerdos de equipo y distribución de tareas)*.
-* **Semana 2:** [Acta de Reunión W2 / Enlace a grabación](wiki/Inception#acta-reunión-semana-2) *(Revisión preliminar de feedback Uniandes y cierre de Inception)*.
+Detalle, criterios de aceptación y tareas: **[Backlog de producto](Backlog-de-Producto)**.
