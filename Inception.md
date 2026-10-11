@@ -25,11 +25,11 @@
 | Repositorio público en GitHub con `main`, `develop` y `release` | Hamer | ✅ |
 | Wiki con secciones Inception, Sprint 1, Sprint 2 y Sprint 3 | Juan Diego | ✅ |
 | Franja de reunión de los lunes y reglas de trabajo en la wiki | Todos | ✅ |
-| Backlog con puntos de historia y listado de tareas | `<por asignar>` | 🟡 Propuesta lista, falta validar |
+| Backlog con puntos de historia y listado de tareas | Diego | 🟡 En curso |
 | Diseño UX/UI en la wiki | Juan Diego | 🟡 En curso |
-| Tablero con columnas mínimas | Diego | ⬜ |
-| Milestones (3) y labels | Diego | ⬜ |
-| Issues de todas las tareas, asignados a milestone y responsable | Diego | ⬜ |
+| Tablero con columnas mínimas | Diego | 🟡 En curso |
+| Milestones (3) y labels | Diego | 🟡 En curso |
+| Issues de todas las tareas, asignados a milestone y responsable | Diego | 🟡 En curso |
 | Acta de la reunión de la semana 1 | Todos | ✅ |
 
 ### Cierre de Inception (semana 2)
