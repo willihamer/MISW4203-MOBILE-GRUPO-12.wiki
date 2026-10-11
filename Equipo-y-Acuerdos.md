@@ -4,12 +4,12 @@
 
 ## Integrantes y roles
 
-| Integrante | Correo | GitHub | Responsabilidad en Inception |
-| :--- | :--- | :--- | :--- |
-| Diego Alejandro Buitrago Quintero | d.buitragoq@uniandes.edu.co | [@diegobuit](https://github.com/diegobuit) | `<por definir>` |
-| Guerel García Quispe | g.garciaq@uniandes.edu.co | [@guerelgq](https://github.com/guerelgq) | `<por definir>` |
-| Juan Diego Bolaños Peña | jd.bolanosp1@uniandes.edu.co | [@juandiego-uniandes](https://github.com/juandiego-uniandes) | Diseño UX/UI y prototipo navegable |
-| William Hamer Patarroyo | w.patarroyo@uniandes.edu.co | [@willihamer](https://github.com/willihamer) | `<por definir>` |
+| Integrante | Correo | GitHub |
+| :--- | :--- | :--- |
+| Diego Alejandro Buitrago Quintero | d.buitragoq@uniandes.edu.co | [@diegobuit](https://github.com/diegobuit) |
+| Guerel García Quispe | g.garciaq@uniandes.edu.co | [@guerelgq](https://github.com/guerelgq) |
+| Juan Diego Bolaños Peña | jd.bolanosp1@uniandes.edu.co | [@juandiego-uniandes](https://github.com/juandiego-uniandes) |
+| William Hamer Patarroyo | w.patarroyo@uniandes.edu.co | [@willihamer](https://github.com/willihamer) |
 
 Todos los integrantes implementan historias de usuario.
 
