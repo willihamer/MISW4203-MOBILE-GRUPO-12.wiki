@@ -23,7 +23,7 @@ Wiki del proyecto **Vinilos móvil**, desarrollado en el curso *MISW4203 — Ing
 | Juan Diego Bolaños Peña | jd.bolanosp1@uniandes.edu.co | [@juandiego-uniandes](https://github.com/juandiego-uniandes) |
 | William Hamer Patarroyo | w.patarroyo@uniandes.edu.co | [@willihamer](https://github.com/willihamer) |
 
-Reunión obligatoria: **lunes, 7:30 p. m. – 9:00 p. m. (GMT-5), Google Meet**. Roles, reglas y GitFlow: **[Equipo y acuerdos](Equipo-y-Acuerdos)**.
+Reunión obligatoria: **lunes, 8:30 p. m. – 9:30 p. m. (GMT-5), Google Meet**. Roles, reglas y GitFlow: **[Equipo y acuerdos](Equipo-y-Acuerdos)**.
 
 ---
 

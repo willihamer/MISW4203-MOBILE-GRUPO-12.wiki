@@ -19,7 +19,7 @@ Todos los integrantes implementan historias de usuario.
 
 | Reunión | Cuándo | Medio | Propósito |
 | :--- | :--- | :--- | :--- |
-| **Sincronización semanal (obligatoria)** | Lunes, 7:30 p. m. – 9:00 p. m. (GMT-5) | Google Meet | Revisar alcance de la semana, asignar responsabilidades en el tablero y resolver dudas |
+| **Sincronización semanal (obligatoria)** | Lunes, 8:30 p. m. – 9:30 p. m. (GMT-5) | Google Meet | Revisar alcance de la semana, asignar responsabilidades en el tablero y resolver dudas |
 | Cierre e integración | Jueves o viernes, 8:00 p. m. – 9:00 p. m. | Google Meet | Consolidar avances, pruebas conjuntas y revisión de la rúbrica |
 
 Al final de cada sesión se publica la minuta en Slack (tareas, responsables y fechas) y el acta en esta wiki. Las actas y grabaciones de cada semana están en la [bitácora del inicio](Home#-bitácora-semanal).

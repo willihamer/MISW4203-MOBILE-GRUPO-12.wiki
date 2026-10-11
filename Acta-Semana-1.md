@@ -3,7 +3,7 @@
 | | |
 | :--- | :--- |
 | **Fecha** | `<dd/mm/2026>` |
-| **Hora** | 7:30 p. m. – 9:00 p. m. (GMT-5) |
+| **Hora** | 8:30 p. m. – 9:30 p. m. (GMT-5) |
 | **Medio** | Google Meet |
 | **Asistentes** | Diego Buitrago · Guerel García · Juan Diego Bolaños · Hamer Patarroyo |
 | **Grabación** | `<enlace al video>` |
@@ -53,7 +53,7 @@ Los siguientes cinco acuerdos son de cumplimiento obligatorio y buscan garantiza
 ## 3. Metodología y mecánica de trabajo
 
 ### 3.1 Franja horaria de los lunes
-- **Día y hora:** lunes o miércoles, de 7:30 p. m. a 9:00 p. m., según la necesidad del equipo.
+- **Día y hora:** todos los lunes, de 8:30 p. m. a 9:30 p. m. (GMT-5).
 - **Medio:** sala virtual recurrente en Google Meet.
 - **Objetivo:** sincronización semanal, revisión del alcance del sprint o semana, asignación de responsabilidades en el tablero y resolución de dudas sobre las guías del curso.
 
