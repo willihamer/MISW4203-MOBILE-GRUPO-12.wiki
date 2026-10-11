@@ -29,7 +29,7 @@ El objetivo de este proyecto es construir un **Producto Mínimo Viable (MVP)** n
 
 ### ⏰ Franja de Reunión Semanal Obligatoria
 * **Día:** Lunes *(obligatorio según lineamientos)*
-* **Horario:** 19:00 - 20:30 (GMT-5) *(Mínimo 1 hora con asistencia total del equipo)*
+* **Horario:** 20:30 - 21:30 (GMT-5) *(Mínimo 1 hora con asistencia total del equipo)*
 * **Canal / Enlace:** [Google Meet / Microsoft Teams / Zoom - Enlace a la sala]
 * **Objetivo de la sesión:** Sincronización semanal, revisión del sprint backlog, resolución de bloqueos y refinamiento de tareas.
 
