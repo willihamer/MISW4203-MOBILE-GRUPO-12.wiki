@@ -7,7 +7,7 @@ Wiki del proyecto **Vinilos móvil**, desarrollado en el curso *MISW4203 — Ing
 | | |
 | :--- | :--- |
 | **Repositorio** | [willihamer/MISW4203-MOBILE-GRUPO-12](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12) |
-| **Tablero** | [GitHub Projects](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/projects) |
+| **Tablero** | [GitHub Projects](https://github.com/users/willihamer/projects/5) |
 | **Prototipo navegable** | [Figma](Prototipo-UX-UI) *(enlace en la página del prototipo)* |
 | **Backend (API REST)** | [BackVynils — TheSoftwareDesignLab](https://github.com/TheSoftwareDesignLab/BackVynils) |
 | **Arquitectura** | MVVM · Repository · Service Adapter · Android Jetpack |
@@ -34,7 +34,7 @@ Reunión obligatoria: **lunes, 8:30 p. m. – 9:30 p. m. (GMT-5), Google Meet**.
 | 📌 **[Inception](Inception)** | 1–2 | Backlog, planeación, tablero, prototipo UX/UI | 🟡 En curso |
 | 🚀 **[Sprint 1](Sprint-1)** | 3–4 | HU01, HU02 + arquitectura base | ⚪ Pendiente |
 | 🚀 **[Sprint 2](Sprint-2)** | 5–6 | HU03, HU04, HU05 + análisis de desempeño | ⚪ Pendiente |
-| 🚀 **[Sprint 3](Sprint-3)** | 7–8 | HU06, HU07, HU08 + accesibilidad y pruebas de reconocimiento | ⚪ Pendiente |
+| 🚀 **[Sprint 3](Sprint-3)** | 7–8 | HU06, HU07, HU08 + análisis de desempeño, accesibilidad y pruebas de reconocimiento | ⚪ Pendiente |
 
 ---
 

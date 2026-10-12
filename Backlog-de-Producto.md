@@ -94,9 +94,19 @@ Criterios de aceptación:
 
 ## Tareas por historia
 
-Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. Las tareas de diseño se hacen en Inception; las demás, en el sprint de su HU.
+Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. Todas las tareas de una historia, incluida su tarea de diseño, se hacen en el sprint de esa HU.
 
-> **Responsables:** se asignan en la reunión del lunes buscando que la suma de puntos por persona quede equilibrada en cada sprint.
+> **Responsables:** se asignan en la reunión del lunes buscando que la suma de puntos por persona quede equilibrada en cada sprint, considerando la dificultad de cada tarea.
+
+### Tareas de Inception (Inception)
+
+| ID | Tarea | Capa | Responsable |
+| :--- | :--- | :--- | :--- |
+| IN-01 | Prototipo navegable en Figma de las 8 HU: pantallas, componentes y transiciones | Diseño | `<por asignar>` |
+| IN-02 | Configurar GitFlow: ramas `main`, `develop` y `release`, protección de ramas y solo *Squash and merge* | Configuración | `<por asignar>` |
+| IN-03 | Wiki de Inception: secciones por sprint, backlog, tablero, prototipo y actas de las semanas 1 y 2 | Documentación | `<por asignar>` |
+| IN-04 | Incorporar la retroalimentación de Uniandes (issues con label `feedback-uniandes`) y retrospectiva de Inception | Documentación | `<por asignar>` |
+| IN-05 | Gestión del backlog en GitHub: labels, milestones, tablero e issues | Documentación | `<por asignar>` |
 
 ### Transversales (Sprint 1)
 
@@ -108,12 +118,14 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. L
 | TR-04 | Configurar Espresso y la estructura de pruebas | Pruebas | `<por asignar>` |
 | TR-05 | README con setup, dependencias y generación del APK | Documentación | `<por asignar>` |
 | TR-06 | Documento de arquitectura y estrategia de pruebas en la wiki | Documentación | `<por asignar>` |
+| TR-19 | Retrospectiva del Sprint 1 y actualización de la wiki (entregables, actas de las semanas 3 y 4, retroalimentación) | Documentación | `<por asignar>` |
+| TR-10 | Release del Sprint 1, con README, arquitectura, estrategia de pruebas, reporte de defectos y APK | Pruebas | `<por asignar>` |
 
 ### HU01 — Catálogo de álbumes (Sprint 1)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU01-01 | Diseño de la pantalla de catálogo | Diseño | Juan Diego |
+| HU01-01 | Diseño de la pantalla de catálogo | Diseño | `<por asignar>` |
 | HU01-02 | Modelo `Album` y servicio `GET /albums` | Red | `<por asignar>` |
 | HU01-03 | `AlbumRepository` con caché de la lista | Repositorio | `<por asignar>` |
 | HU01-04 | `AlbumListViewModel` (estados cargando / éxito / error) | ViewModel | `<por asignar>` |
@@ -124,18 +136,25 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. L
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU02-01 | Diseño de la pantalla de detalle de álbum | Diseño | Juan Diego |
+| HU02-01 | Diseño de la pantalla de detalle de álbum | Diseño | `<por asignar>` |
 | HU02-02 | Servicio `GET /albums/{id}` y modelos `Track` / `Performer` | Red | `<por asignar>` |
 | HU02-03 | Consulta por id en `AlbumRepository` | Repositorio | `<por asignar>` |
 | HU02-04 | `AlbumDetailViewModel` | ViewModel | `<por asignar>` |
 | HU02-05 | Fragment de detalle con listas de artistas y tracks | Vista | `<por asignar>` |
 | HU02-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
 
+### Transversales (Sprint 2)
+
+| ID | Tarea | Capa | Responsable |
+| :--- | :--- | :--- | :--- |
+| TR-20 | Retrospectiva del Sprint 2 y actualización de la wiki (entregables, actas de las semanas 5 y 6, retroalimentación) | Documentación | `<por asignar>` |
+| TR-14 | Release del Sprint 2, con README, arquitectura, estrategia de pruebas, reporte de defectos y APK | Pruebas | `<por asignar>` |
+
 ### HU03 — Listado de artistas (Sprint 2)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU03-01 | Diseño de la pantalla de listado de artistas | Diseño | Juan Diego |
+| HU03-01 | Diseño de la pantalla de listado de artistas | Diseño | `<por asignar>` |
 | HU03-02 | Modelos `Musician` / `Band` y servicios `GET /musicians`, `GET /bands` | Red | `<por asignar>` |
 | HU03-03 | `ArtistRepository` que combina músicos y bandas, con caché | Repositorio | `<por asignar>` |
 | HU03-04 | `ArtistListViewModel` | ViewModel | `<por asignar>` |
@@ -146,7 +165,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. L
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU04-01 | Diseño de la pantalla de detalle de artista | Diseño | Juan Diego |
+| HU04-01 | Diseño de la pantalla de detalle de artista | Diseño | `<por asignar>` |
 | HU04-02 | Servicios `GET /musicians/{id}` y `GET /bands/{id}` | Red | `<por asignar>` |
 | HU04-03 | Consulta por id en `ArtistRepository` | Repositorio | `<por asignar>` |
 | HU04-04 | `ArtistDetailViewModel` | ViewModel | `<por asignar>` |
@@ -157,18 +176,25 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. L
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU05-01 | Diseño de la pantalla de listado de coleccionistas | Diseño | Juan Diego |
+| HU05-01 | Diseño de la pantalla de listado de coleccionistas | Diseño | `<por asignar>` |
 | HU05-02 | Modelo `Collector` y servicio `GET /collectors` | Red | `<por asignar>` |
 | HU05-03 | `CollectorRepository` con caché | Repositorio | `<por asignar>` |
 | HU05-04 | `CollectorListViewModel` | ViewModel | `<por asignar>` |
 | HU05-05 | Fragment y `RecyclerView` de coleccionistas | Vista | `<por asignar>` |
 | HU05-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
 
+### Transversales (Sprint 3)
+
+| ID | Tarea | Capa | Responsable |
+| :--- | :--- | :--- | :--- |
+| TR-22 | Retrospectiva del Sprint 3 y cierre de la wiki (entregables, actas de las semanas 7 y 8, retroalimentación) | Documentación | `<por asignar>` |
+| TR-18 | Release del Sprint 3, con README, arquitectura, estrategia de pruebas, reporte de defectos y APK | Pruebas | `<por asignar>` |
+
 ### HU06 — Detalle de coleccionista (Sprint 3)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU06-01 | Diseño de la pantalla de detalle de coleccionista | Diseño | Juan Diego |
+| HU06-01 | Diseño de la pantalla de detalle de coleccionista | Diseño | `<por asignar>` |
 | HU06-02 | Servicios `GET /collectors/{id}` y `GET /collectors/{id}/albums` | Red | `<por asignar>` |
 | HU06-03 | Consulta por id en `CollectorRepository` | Repositorio | `<por asignar>` |
 | HU06-04 | `CollectorDetailViewModel` | ViewModel | `<por asignar>` |
@@ -179,7 +205,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. L
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU07-01 | Diseño del formulario de creación de álbum | Diseño | Juan Diego |
+| HU07-01 | Diseño del formulario de creación de álbum | Diseño | `<por asignar>` |
 | HU07-02 | Servicio `POST /albums` | Red | `<por asignar>` |
 | HU07-03 | Creación en `AlbumRepository` e invalidación de la caché del catálogo | Repositorio | `<por asignar>` |
 | HU07-04 | `CreateAlbumViewModel` con validaciones de campos | ViewModel | `<por asignar>` |
@@ -190,7 +216,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. L
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU08-01 | Diseño del formulario de nuevo track | Diseño | Juan Diego |
+| HU08-01 | Diseño del formulario de nuevo track | Diseño | `<por asignar>` |
 | HU08-02 | Servicio `POST /albums/{id}/tracks` | Red | `<por asignar>` |
 | HU08-03 | Creación de track en el repositorio y actualización del detalle | Repositorio | `<por asignar>` |
 | HU08-04 | `AddTrackViewModel` con validación de duración | ViewModel | `<por asignar>` |

@@ -1,6 +1,6 @@
 # 🚀 Sprint 3 (semanas 7–8)
 
-**Objetivo:** HU06, HU07 y HU08 (8 HU acumuladas), más accesibilidad y pruebas de reconocimiento.
+**Objetivo:** HU06, HU07 y HU08 (8 HU acumuladas), más análisis de desempeño, accesibilidad y pruebas de reconocimiento.
 
 **Peso en la nota:** 25 % · **Milestone:** Sprint 3 · **Detalle de tareas:** [Backlog de producto](Backlog-de-Producto)
 
@@ -26,6 +26,7 @@
 | Pruebas de reconocimiento aleatorias | `<enlace>` |
 | Pruebas de exploración sistemática | `<enlace>` |
 | Revisión de accesibilidad | `<enlace>` |
+| Análisis de desempeño: CPU y memoria | `<enlace>` |
 
 ## Reuniones
 

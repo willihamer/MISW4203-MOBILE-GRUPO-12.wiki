@@ -1,6 +1,6 @@
 # 🗂️ Tablero, milestones y labels
 
-**Tablero:** [GitHub Projects del repositorio](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/projects)
+**Tablero:** [Vinilos Móvil - Grupo 12 (GitHub Projects)](https://github.com/users/willihamer/projects/5)
 
 ## Columnas del tablero
 
@@ -19,10 +19,10 @@
 
 | Milestone | Inicio | Cierre (11:59 p. m. GMT-5) | Alcance |
 | :--- | :--- | :--- | :--- |
-| Inception | lun. 5 oct. 2026 | dom. 18 oct. 2026 | Tareas de diseño (`HUxx-01`) y organización |
-| Sprint 1 | lun. 19 oct. 2026 | dom. 1 nov. 2026 | TR-01…TR-06, HU01, HU02 |
-| Sprint 2 | lun. 2 nov. 2026 | dom. 15 nov. 2026 | HU03, HU04, HU05 + análisis de desempeño |
-| Sprint 3 | lun. 16 nov. 2026 | dom. 29 nov. 2026 | HU06, HU07, HU08 + accesibilidad y pruebas de reconocimiento |
+| Inception | lun. 5 oct. 2026 | dom. 18 oct. 2026 | `IN-01`…`IN-05`: prototipo, GitFlow, wiki, retroalimentación y gestión del backlog |
+| Sprint 1 | lun. 19 oct. 2026 | dom. 1 nov. 2026 | TR-01…TR-06, TR-10, TR-19, HU01, HU02 (con su diseño) |
+| Sprint 2 | lun. 2 nov. 2026 | dom. 15 nov. 2026 | TR-14, TR-20, HU03, HU04, HU05 (con su diseño) |
+| Sprint 3 | lun. 16 nov. 2026 | dom. 29 nov. 2026 | TR-18, TR-22, HU06, HU07, HU08 (con su diseño) |
 
 ## Labels
 
