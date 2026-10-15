@@ -2,8 +2,8 @@
 
 | | |
 | :--- | :--- |
-| **Prototipo navegable** | `<enlace de Figma en modo Prototype>` |
-| **Archivo de diseño** | `<enlace de Figma en modo Design>` |
+| **Prototipo navegable** | Se publica al conectar los flujos (visitante y coleccionista) |
+| **Archivo de diseño** | [Vinilos APP en Figma](https://www.figma.com/design/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?node-id=0-1) |
 | **Responsable** | Juan Diego Bolaños |
 | **Herramientas** | Google Stitch (generación de pantallas) + Figma (componentes y transiciones) |
 | **Sistema de diseño** | Material Design 3 |
