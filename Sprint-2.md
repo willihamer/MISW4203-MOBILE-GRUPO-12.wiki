@@ -4,6 +4,8 @@
 
 **Peso en la nota:** 20 % · **Milestone:** Sprint 2 · **Detalle de tareas:** [Backlog de producto](Backlog-de-Producto)
 
+**Backlog del equipo en GitHub:** [Tablero del proyecto](https://github.com/users/willihamer/projects/5) · [Milestone Sprint 2 (issues del sprint)](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/milestone/3)
+
 ## Historias de usuario
 
 | ID | Historia | Puntos | Estado |

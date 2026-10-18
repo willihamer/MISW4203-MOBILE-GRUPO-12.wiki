@@ -50,5 +50,5 @@
 
 **Enlaces**
 - [Repositorio](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12)
-- [Tablero](https://github.com/users/willihamer/projects/5)
+- [Tablero y backlog del equipo (GitHub)](https://github.com/users/willihamer/projects/5)
 - [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)

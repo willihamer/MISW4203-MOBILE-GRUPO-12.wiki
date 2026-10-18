@@ -4,6 +4,8 @@
 
 **Peso en la nota:** 5 %.
 
+**Backlog del equipo en GitHub:** [Tablero del proyecto](https://github.com/users/willihamer/projects/5) · [Milestone Inception (issues del sprint)](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/milestone/1)
+
 ## Páginas de esta sección
 
 | Página | Contenido |

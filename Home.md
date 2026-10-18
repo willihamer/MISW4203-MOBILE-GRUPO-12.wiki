@@ -7,7 +7,7 @@ Wiki del proyecto **Vinilos móvil**, desarrollado en el curso *MISW4203 - Ingen
 | | |
 | :--- | :--- |
 | **Repositorio** | [willihamer/MISW4203-MOBILE-GRUPO-12](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12) |
-| **Tablero** | [GitHub Projects](https://github.com/users/willihamer/projects/5) |
+| **Tablero y backlog del equipo** | [GitHub Projects](https://github.com/users/willihamer/projects/5) · [Backlog en la wiki](Backlog-de-Producto) |
 | **Prototipo (Figma)** | [Vinilos APP en Figma](https://www.figma.com/design/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?node-id=0-1) · Prototipo navegable: [flujo visitante](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-2&starting-point-node-id=1%3A2) · [flujo coleccionista](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-228&starting-point-node-id=1%3A228) · [detalle del prototipo](Prototipo-UX-UI) |
 | **Backend (API REST)** | [BackVynils - TheSoftwareDesignLab](https://github.com/TheSoftwareDesignLab/BackVynils) |
 | **Arquitectura** | MVVM · Repository · Service Adapter · Android Jetpack |
