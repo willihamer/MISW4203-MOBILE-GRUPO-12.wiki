@@ -91,5 +91,9 @@ Al registrar sus nombres y participar activamente en el proyecto, los integrante
 
 | Tarea | Responsable | Fecha límite |
 | :--- | :--- | :--- |
-| Prototipo UX/UI de las 8 HU | Juan Diego Bolaños | `<fecha>` |
-| `<tarea>` | `<responsable>` | `<fecha>` |
+| Repositorio público en GitHub con las ramas `main`, `develop` y `release` | Hamer Patarroyo | Dom. 11 de octubre de 2026 |
+| Wiki con las secciones Inception, Sprint 1, Sprint 2 y Sprint 3 | Juan Diego Bolaños | Dom. 11 de octubre de 2026 |
+| Backlog de producto: puntos de las HU y listado de tareas | Diego Buitrago | Dom. 11 de octubre de 2026 |
+| Tablero, milestones, labels e issues del backlog | Diego Buitrago | Dom. 11 de octubre de 2026 |
+| Franja de reunión de los lunes, reglas de trabajo y acta de la semana 1 en la wiki | Todos | Dom. 11 de octubre de 2026 |
+| Prototipo UX/UI de las 8 HU | Juan Diego Bolaños | Dom. 18 de octubre de 2026 |
