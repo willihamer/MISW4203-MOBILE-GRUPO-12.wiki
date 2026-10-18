@@ -6,17 +6,17 @@ Restricción del curso: **5 HU acumuladas al final del Sprint 2** y **8 HU al fi
 
 ## Resumen y distribución por sprint
 
-| ID | Historia de usuario | Rol | Puntos | Sprint | Endpoints (BackVynils) |
-| :---: | :--- | :--- | :---: | :---: | :--- |
-| HU01 | Consultar catálogo de álbumes | Visitante | 5 | 1 | `GET /albums` |
-| HU02 | Consultar detalle de un álbum | Visitante | 5 | 1 | `GET /albums/{id}` |
-| HU03 | Consultar listado de artistas | Visitante | 3 | 2 | `GET /musicians`, `GET /bands` |
-| HU04 | Consultar detalle de un artista | Visitante | 5 | 2 | `GET /musicians/{id}`, `GET /bands/{id}` |
-| HU05 | Consultar listado de coleccionistas | Visitante | 3 | 2 | `GET /collectors` |
-| HU06 | Consultar detalle de un coleccionista | Visitante | 5 | 3 | `GET /collectors/{id}`, `GET /collectors/{id}/albums` |
-| HU07 | Crear un álbum | Coleccionista | 8 | 3 | `POST /albums` |
-| HU08 | Asociar tracks a un álbum | Coleccionista | 5 | 3 | `POST /albums/{id}/tracks` |
-| | **Total** | | **39** | | |
+| ID | Historia de usuario | Rol | Puntos | Sprint | Responsable | Endpoints (BackVynils) |
+| :---: | :--- | :--- | :---: | :---: | :--- | :--- |
+| HU01 | Consultar catálogo de álbumes | Visitante | 5 | 1 | Guerel | `GET /albums` |
+| HU02 | Consultar detalle de un álbum | Visitante | 5 | 1 | Juan Diego | `GET /albums/{id}` |
+| HU03 | Consultar listado de artistas | Visitante | 3 | 2 | Hamer | `GET /musicians`, `GET /bands` |
+| HU04 | Consultar detalle de un artista | Visitante | 5 | 2 | Diego | `GET /musicians/{id}`, `GET /bands/{id}` |
+| HU05 | Consultar listado de coleccionistas | Visitante | 3 | 2 | Guerel | `GET /collectors` |
+| HU06 | Consultar detalle de un coleccionista | Visitante | 5 | 3 | Juan Diego | `GET /collectors/{id}`, `GET /collectors/{id}/albums` |
+| HU07 | Crear un álbum | Coleccionista | 8 | 3 | Hamer | `POST /albums` |
+| HU08 | Asociar tracks a un álbum | Coleccionista | 5 | 3 | Diego | `POST /albums/{id}/tracks` |
+| | **Total** | | **39** | | | |
 
 **Por sprint:** Sprint 1 = 10 pts (+ arquitectura base) · Sprint 2 = 11 pts · Sprint 3 = 18 pts.
 
@@ -124,17 +124,17 @@ Criterios de aceptación:
 
 Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. Todas las tareas de una historia, incluida su tarea de diseño, se hacen en el sprint de esa HU.
 
-> **Responsables:** se asignan en la reunión del lunes buscando que la suma de puntos por persona quede equilibrada en cada sprint, considerando la dificultad de cada tarea.
+> **Responsables:** cada historia de usuario (con sus 6 tareas) la implementa **una sola persona**. Las tareas de Inception ya tienen responsable. Las transversales de cada sprint (TR-xx) se asignan en la reunión del lunes.
 
 ### Tareas de Inception (Inception)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| IN-01 | Prototipo navegable en Figma de las 8 HU: pantallas, componentes y transiciones | Diseño | `<por asignar>` |
-| IN-02 | Configurar GitFlow: ramas `main`, `develop` y `release`, protección de ramas y solo *Squash and merge* | Configuración | `<por asignar>` |
-| IN-03 | Wiki de Inception: secciones por sprint, backlog, tablero, prototipo y actas de las semanas 1 y 2 | Documentación | `<por asignar>` |
-| IN-04 | Incorporar la retroalimentación de Uniandes (issues con label `feedback-uniandes`) y retrospectiva de Inception | Documentación | `<por asignar>` |
-| IN-05 | Gestión del backlog en GitHub: labels, milestones, tablero e issues | Documentación | `<por asignar>` |
+| IN-01 | Prototipo navegable en Figma de las 8 HU: pantallas, componentes y transiciones | Diseño | Juan Diego |
+| IN-02 | Configurar GitFlow: ramas `main`, `develop` y `release`, protección de ramas y solo *Squash and merge* | Configuración | Hamer |
+| IN-03 | Wiki de Inception: secciones por sprint, backlog, tablero, prototipo y actas de las semanas 1 y 2 | Documentación | Guerel |
+| IN-04 | Incorporar la retroalimentación de Uniandes (issues con label `feedback-uniandes`) y retrospectiva de Inception | Documentación | Diego |
+| IN-05 | Gestión del backlog en GitHub: labels, milestones, tablero e issues | Documentación | Diego |
 
 ### Transversales (Sprint 1)
 
@@ -153,23 +153,23 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU01-01 | Diseño de la pantalla de catálogo | Diseño | `<por asignar>` |
-| HU01-02 | Modelo `Album` y servicio `GET /albums` | Red | `<por asignar>` |
-| HU01-03 | `AlbumRepository` con caché de la lista | Repositorio | `<por asignar>` |
-| HU01-04 | `AlbumListViewModel` (estados cargando / éxito / error) | ViewModel | `<por asignar>` |
-| HU01-05 | Fragment, layout y `RecyclerView` con carga de portadas | Vista | `<por asignar>` |
-| HU01-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
+| HU01-01 | Diseño de la pantalla de catálogo | Diseño | Guerel |
+| HU01-02 | Modelo `Album` y servicio `GET /albums` | Red | Guerel |
+| HU01-03 | `AlbumRepository` con caché de la lista | Repositorio | Guerel |
+| HU01-04 | `AlbumListViewModel` (estados cargando / éxito / error) | ViewModel | Guerel |
+| HU01-05 | Fragment, layout y `RecyclerView` con carga de portadas | Vista | Guerel |
+| HU01-06 | Pruebas E2E en Espresso e inventario | Pruebas | Guerel |
 
 ### HU02 - Detalle de álbum (Sprint 1)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU02-01 | Diseño de la pantalla de detalle de álbum | Diseño | `<por asignar>` |
-| HU02-02 | Servicio `GET /albums/{id}` y modelos `Track` / `Performer` | Red | `<por asignar>` |
-| HU02-03 | Consulta por id en `AlbumRepository` | Repositorio | `<por asignar>` |
-| HU02-04 | `AlbumDetailViewModel` | ViewModel | `<por asignar>` |
-| HU02-05 | Fragment de detalle con listas de artistas y tracks | Vista | `<por asignar>` |
-| HU02-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
+| HU02-01 | Diseño de la pantalla de detalle de álbum | Diseño | Juan Diego |
+| HU02-02 | Servicio `GET /albums/{id}` y modelos `Track` / `Performer` | Red | Juan Diego |
+| HU02-03 | Consulta por id en `AlbumRepository` | Repositorio | Juan Diego |
+| HU02-04 | `AlbumDetailViewModel` | ViewModel | Juan Diego |
+| HU02-05 | Fragment de detalle con listas de artistas y tracks | Vista | Juan Diego |
+| HU02-06 | Pruebas E2E en Espresso e inventario | Pruebas | Juan Diego |
 
 ### Transversales (Sprint 2)
 
@@ -182,34 +182,34 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU03-01 | Diseño de la pantalla de listado de artistas | Diseño | `<por asignar>` |
-| HU03-02 | Modelos `Musician` / `Band` y servicios `GET /musicians`, `GET /bands` | Red | `<por asignar>` |
-| HU03-03 | `ArtistRepository` que combina músicos y bandas, con caché | Repositorio | `<por asignar>` |
-| HU03-04 | `ArtistListViewModel` | ViewModel | `<por asignar>` |
-| HU03-05 | Fragment y `RecyclerView` de artistas | Vista | `<por asignar>` |
-| HU03-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
+| HU03-01 | Diseño de la pantalla de listado de artistas | Diseño | Hamer |
+| HU03-02 | Modelos `Musician` / `Band` y servicios `GET /musicians`, `GET /bands` | Red | Hamer |
+| HU03-03 | `ArtistRepository` que combina músicos y bandas, con caché | Repositorio | Hamer |
+| HU03-04 | `ArtistListViewModel` | ViewModel | Hamer |
+| HU03-05 | Fragment y `RecyclerView` de artistas | Vista | Hamer |
+| HU03-06 | Pruebas E2E en Espresso e inventario | Pruebas | Hamer |
 
 ### HU04 - Detalle de artista (Sprint 2)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU04-01 | Diseño de la pantalla de detalle de artista | Diseño | `<por asignar>` |
-| HU04-02 | Servicios `GET /musicians/{id}` y `GET /bands/{id}` | Red | `<por asignar>` |
-| HU04-03 | Consulta por id en `ArtistRepository` | Repositorio | `<por asignar>` |
-| HU04-04 | `ArtistDetailViewModel` | ViewModel | `<por asignar>` |
-| HU04-05 | Fragment de detalle (álbumes y, para bandas, músicos) | Vista | `<por asignar>` |
-| HU04-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
+| HU04-01 | Diseño de la pantalla de detalle de artista | Diseño | Diego |
+| HU04-02 | Servicios `GET /musicians/{id}` y `GET /bands/{id}` | Red | Diego |
+| HU04-03 | Consulta por id en `ArtistRepository` | Repositorio | Diego |
+| HU04-04 | `ArtistDetailViewModel` | ViewModel | Diego |
+| HU04-05 | Fragment de detalle (álbumes y, para bandas, músicos) | Vista | Diego |
+| HU04-06 | Pruebas E2E en Espresso e inventario | Pruebas | Diego |
 
 ### HU05 - Listado de coleccionistas (Sprint 2)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU05-01 | Diseño de la pantalla de listado de coleccionistas | Diseño | `<por asignar>` |
-| HU05-02 | Modelo `Collector` y servicio `GET /collectors` | Red | `<por asignar>` |
-| HU05-03 | `CollectorRepository` con caché | Repositorio | `<por asignar>` |
-| HU05-04 | `CollectorListViewModel` | ViewModel | `<por asignar>` |
-| HU05-05 | Fragment y `RecyclerView` de coleccionistas | Vista | `<por asignar>` |
-| HU05-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
+| HU05-01 | Diseño de la pantalla de listado de coleccionistas | Diseño | Guerel |
+| HU05-02 | Modelo `Collector` y servicio `GET /collectors` | Red | Guerel |
+| HU05-03 | `CollectorRepository` con caché | Repositorio | Guerel |
+| HU05-04 | `CollectorListViewModel` | ViewModel | Guerel |
+| HU05-05 | Fragment y `RecyclerView` de coleccionistas | Vista | Guerel |
+| HU05-06 | Pruebas E2E en Espresso e inventario | Pruebas | Guerel |
 
 ### Transversales (Sprint 3)
 
@@ -222,31 +222,31 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU06-01 | Diseño de la pantalla de detalle de coleccionista | Diseño | `<por asignar>` |
-| HU06-02 | Servicios `GET /collectors/{id}` y `GET /collectors/{id}/albums` | Red | `<por asignar>` |
-| HU06-03 | Consulta por id en `CollectorRepository` | Repositorio | `<por asignar>` |
-| HU06-04 | `CollectorDetailViewModel` | ViewModel | `<por asignar>` |
-| HU06-05 | Fragment de detalle (artistas favoritos y álbumes) | Vista | `<por asignar>` |
-| HU06-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
+| HU06-01 | Diseño de la pantalla de detalle de coleccionista | Diseño | Juan Diego |
+| HU06-02 | Servicios `GET /collectors/{id}` y `GET /collectors/{id}/albums` | Red | Juan Diego |
+| HU06-03 | Consulta por id en `CollectorRepository` | Repositorio | Juan Diego |
+| HU06-04 | `CollectorDetailViewModel` | ViewModel | Juan Diego |
+| HU06-05 | Fragment de detalle (artistas favoritos y álbumes) | Vista | Juan Diego |
+| HU06-06 | Pruebas E2E en Espresso e inventario | Pruebas | Juan Diego |
 
 ### HU07 - Crear álbum (Sprint 3)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU07-01 | Diseño del formulario de creación de álbum | Diseño | `<por asignar>` |
-| HU07-02 | Servicio `POST /albums` | Red | `<por asignar>` |
-| HU07-03 | Creación en `AlbumRepository` e invalidación de la caché del catálogo | Repositorio | `<por asignar>` |
-| HU07-04 | `CreateAlbumViewModel` con validaciones de campos | ViewModel | `<por asignar>` |
-| HU07-05 | Fragment del formulario (selector de fecha y listas de género y sello) | Vista | `<por asignar>` |
-| HU07-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
+| HU07-01 | Diseño del formulario de creación de álbum | Diseño | Hamer |
+| HU07-02 | Servicio `POST /albums` | Red | Hamer |
+| HU07-03 | Creación en `AlbumRepository` e invalidación de la caché del catálogo | Repositorio | Hamer |
+| HU07-04 | `CreateAlbumViewModel` con validaciones de campos | ViewModel | Hamer |
+| HU07-05 | Fragment del formulario (selector de fecha y listas de género y sello) | Vista | Hamer |
+| HU07-06 | Pruebas E2E en Espresso e inventario | Pruebas | Hamer |
 
 ### HU08 - Asociar tracks (Sprint 3)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU08-01 | Diseño del formulario de nuevo track | Diseño | `<por asignar>` |
-| HU08-02 | Servicio `POST /albums/{id}/tracks` | Red | `<por asignar>` |
-| HU08-03 | Creación de track en el repositorio y actualización del detalle | Repositorio | `<por asignar>` |
-| HU08-04 | `AddTrackViewModel` con validación de duración | ViewModel | `<por asignar>` |
-| HU08-05 | Fragment del formulario de track | Vista | `<por asignar>` |
-| HU08-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
+| HU08-01 | Diseño del formulario de nuevo track | Diseño | Diego |
+| HU08-02 | Servicio `POST /albums/{id}/tracks` | Red | Diego |
+| HU08-03 | Creación de track en el repositorio y actualización del detalle | Repositorio | Diego |
+| HU08-04 | `AddTrackViewModel` con validación de duración | ViewModel | Diego |
+| HU08-05 | Fragment del formulario de track | Vista | Diego |
+| HU08-06 | Pruebas E2E en Espresso e inventario | Pruebas | Diego |
