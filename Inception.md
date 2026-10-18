@@ -32,7 +32,7 @@
 | Tablero con columnas mínimas | Diego | ✅ |
 | Milestones (Inception y 3 sprints) y labels | Diego | ✅ |
 | Issues de todas las tareas, asignados a milestone | Diego | ✅ |
-| Responsables asignados en cada issue | Diego | ⬜ Pendiente de registrar en GitHub |
+| Responsables asignados en cada issue | Diego | ✅ |
 | Acta de la reunión de la semana 1 | Todos | ✅ |
 
 ### Cierre de Inception (semana 2)
@@ -55,7 +55,7 @@ La retroalimentación corresponde al avance de semana 1. Su incorporación se ve
 | Faltan subsecciones por sprint en el sidebar. | Accesos a HU, diseño, arquitectura, estrategia y artefactos de pruebas, entregables, reuniones y retrospectiva en cada sprint. | Guerel | Estructura documental incorporada. |
 | Falta el diseño para cada HU en la wiki. | [Diseño por historia](Diseno-por-Historia), enlazado desde cada HU del [backlog](Backlog-de-Producto). | Guerel organiza; Juan Diego aporta el diseño. | Asociación documental incorporada. |
 | El prototipo no era navegable al abrirlo en Figma. | [Flujos del prototipo](Prototipo-UX-UI). Verificar las interacciones y el acceso mediante el enlace compartido. | Juan Diego | Pendiente de validación del recorrido completo. |
-| Las tareas no tienen responsables asignados. | Registrar responsables en los [issues](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues) y mantener el backlog alineado. | Diego | Pendiente de registro en GitHub. |
+| Las tareas no tienen responsables asignados. | Responsables registrados en los [issues](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues) y en el [backlog](Backlog-de-Producto). | Diego | Responsables asignados en las 65 tareas. |
 | Hay evidencia de reunión de una de las dos semanas. | [Acta semana 1](Acta-Semana-1) y [acta semana 2](Acta-Semana-2), enlazadas desde la bitácora. | Guerel documenta semana 2. | Acta de semana 2 incorporada. |
 | La incorporación de comentarios se revisará en la siguiente entrega. | Este seguimiento relaciona cada observación con la acción y su evidencia. | Diego | Pendiente de revisión final del conjunto. |
 
