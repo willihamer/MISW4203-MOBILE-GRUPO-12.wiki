@@ -1,6 +1,6 @@
-# 📱 Vinilos — Aplicación Móvil (Grupo 12)
+# 📱 Vinilos - Aplicación Móvil (Grupo 12)
 
-Wiki del proyecto **Vinilos móvil**, desarrollado en el curso *MISW4203 — Ingeniería de Software para Aplicaciones Móviles* (Maestría en Ingeniería de Software, Universidad de los Andes).
+Wiki del proyecto **Vinilos móvil**, desarrollado en el curso *MISW4203 - Ingeniería de Software para Aplicaciones Móviles* (Maestría en Ingeniería de Software, Universidad de los Andes).
 
 **The Software Design Company (TSDC)** nos contrató para construir la versión móvil de Vinilos, una app de catálogo de álbumes, artistas y coleccionistas de música. Ya existe una versión web; nuestro reto es replicar su funcionalidad en una **app Android nativa en Kotlin**, respetando las restricciones de hardware y el modelo de programación de Android.
 
@@ -9,7 +9,7 @@ Wiki del proyecto **Vinilos móvil**, desarrollado en el curso *MISW4203 — Ing
 | **Repositorio** | [willihamer/MISW4203-MOBILE-GRUPO-12](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12) |
 | **Tablero** | [GitHub Projects](https://github.com/users/willihamer/projects/5) |
 | **Prototipo (Figma)** | [Vinilos APP en Figma](https://www.figma.com/design/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?node-id=0-1) · Prototipo navegable: [flujo visitante](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-2&starting-point-node-id=1%3A2) · [flujo coleccionista](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-228&starting-point-node-id=1%3A228) · [detalle del prototipo](Prototipo-UX-UI) |
-| **Backend (API REST)** | [BackVynils — TheSoftwareDesignLab](https://github.com/TheSoftwareDesignLab/BackVynils) |
+| **Backend (API REST)** | [BackVynils - TheSoftwareDesignLab](https://github.com/TheSoftwareDesignLab/BackVynils) |
 | **Arquitectura** | MVVM · Repository · Service Adapter · Android Jetpack |
 
 ---
@@ -23,7 +23,7 @@ Wiki del proyecto **Vinilos móvil**, desarrollado en el curso *MISW4203 — Ing
 | Juan Diego Bolaños Peña | jd.bolanosp1@uniandes.edu.co | [@juandiego-uniandes](https://github.com/juandiego-uniandes) |
 | William Hamer Patarroyo | w.patarroyo@uniandes.edu.co | [@willihamer](https://github.com/willihamer) |
 
-Reunión obligatoria: **lunes, 8:30 p. m. – 9:30 p. m. (GMT-5), Google Meet**. Roles, reglas y GitFlow: **[Equipo y acuerdos](Equipo-y-Acuerdos)**.
+Reunión obligatoria: **lunes, 8:30 p. m. - 9:30 p. m. (GMT-5), Google Meet**. Roles, reglas y GitFlow: **[Equipo y acuerdos](Equipo-y-Acuerdos)**.
 
 ---
 
@@ -31,10 +31,10 @@ Reunión obligatoria: **lunes, 8:30 p. m. – 9:30 p. m. (GMT-5), Google Meet**.
 
 | Sprint | Semanas | Alcance | Estado |
 | :--- | :---: | :--- | :---: |
-| 📌 **[Inception](Inception)** | 1–2 | Backlog, planeación, tablero, prototipo UX/UI | 🟡 En curso |
-| 🚀 **[Sprint 1](Sprint-1)** | 3–4 | HU01, HU02 + arquitectura base | ⚪ Pendiente |
-| 🚀 **[Sprint 2](Sprint-2)** | 5–6 | HU03, HU04, HU05 + análisis de desempeño | ⚪ Pendiente |
-| 🚀 **[Sprint 3](Sprint-3)** | 7–8 | HU06, HU07, HU08 + análisis de desempeño, accesibilidad y pruebas de reconocimiento | ⚪ Pendiente |
+| 📌 **[Inception](Inception)** | 1-2 | Backlog, planeación, tablero, prototipo UX/UI | 🟡 En curso |
+| 🚀 **[Sprint 1](Sprint-1)** | 3-4 | HU01, HU02 + arquitectura base | ⚪ Pendiente |
+| 🚀 **[Sprint 2](Sprint-2)** | 5-6 | HU03, HU04, HU05 + análisis de desempeño | ⚪ Pendiente |
+| 🚀 **[Sprint 3](Sprint-3)** | 7-8 | HU06, HU07, HU08 + análisis de desempeño, accesibilidad y pruebas de reconocimiento | ⚪ Pendiente |
 
 ---
 
@@ -45,13 +45,13 @@ Evidencia de las reuniones y documentos producidos cada semana.
 | Semana | Sprint | Evidencia de reunión | Documentos de la semana |
 | :---: | :--- | :--- | :--- |
 | 1 | Inception | [Acta semana 1](Acta-Semana-1) | [Contrato de equipo](Acta-Semana-1#2-acuerdos-y-compromisos-del-equipo) · [Backlog](Backlog-de-Producto) · [Tablero, milestones y labels](Tablero-Milestones-y-Labels) |
-| 2 | Inception | `<acta o video>` | [Prototipo UX/UI](Prototipo-UX-UI) · Retrospectiva de [Inception](Inception#-retrospectiva-de-inception) |
-| 3 | Sprint 1 | — | — |
-| 4 | Sprint 1 | — | — |
-| 5 | Sprint 2 | — | — |
-| 6 | Sprint 2 | — | — |
-| 7 | Sprint 3 | — | — |
-| 8 | Sprint 3 | — | — |
+| 2 | Inception | [Acta semana 2](Acta-Semana-2) | [Prototipo UX/UI](Prototipo-UX-UI) · Retrospectiva de [Inception](Inception#-retrospectiva-de-inception) |
+| 3 | Sprint 1 | - | - |
+| 4 | Sprint 1 | - | - |
+| 5 | Sprint 2 | - | - |
+| 6 | Sprint 2 | - | - |
+| 7 | Sprint 3 | - | - |
+| 8 | Sprint 3 | - | - |
 
 ---
 
@@ -68,4 +68,4 @@ Evidencia de las reuniones y documentos producidos cada semana.
 | HU07 | Crear un álbum | Coleccionista | 8 | 3 |
 | HU08 | Asociar tracks a un álbum | Coleccionista | 5 | 3 |
 
-Detalle, criterios de aceptación y tareas: **[Backlog de producto](Backlog-de-Producto)**.
+Detalle, criterios de aceptación y tareas: **[Backlog de producto](Backlog-de-Producto)**. Pantallas y recorridos: **[Diseño por historia](Diseno-por-Historia)**.

@@ -1,22 +1,54 @@
-### [🏠 Inicio](Home)
+### [Inicio](Home)
 
-**General**
-- [👥 Equipo y acuerdos](Equipo-y-Acuerdos)
-- [📅 Bitácora semanal](Home#-bitácora-semanal)
-- [📝 Acta semana 1](Acta-Semana-1)
+**Equipo y reuniones**
+- [Equipo y acuerdos](Equipo-y-Acuerdos)
+- [Bitácora semanal](Home#-bitácora-semanal)
+- [Acta semana 1](Acta-Semana-1)
+- [Acta semana 2](Acta-Semana-2)
 
-**📌 Inception (sem. 1–2)**
-- [Resumen y entregables](Inception)
-- [Backlog de producto](Backlog-de-Producto)
+**[Inception](Inception)**
+- [Estado de los entregables](Inception#-estado-de-los-entregables)
+- [Backlog y planeación](Backlog-de-Producto)
 - [Tablero, milestones y labels](Tablero-Milestones-y-Labels)
+- [Diseño por historia](Diseno-por-Historia)
 - [Prototipo UX/UI](Prototipo-UX-UI)
+- [Seguimiento de retroalimentación](Inception#-retroalimentación-de-uniandes)
+- [Retrospectiva](Inception#-retrospectiva-de-inception)
 
-**🚀 Sprints de desarrollo**
-- [Sprint 1 (sem. 3–4)](Sprint-1)
-- [Sprint 2 (sem. 5–6)](Sprint-2)
-- [Sprint 3 (sem. 7–8)](Sprint-3)
+**[Sprint 1](Sprint-1)**
+- [Historias de usuario](Sprint-1#historias-de-usuario)
+- [Diseño de UI](Sprint-1#diseno-de-ui)
+- [Arquitectura](Sprint-1#arquitectura)
+- [Estrategia de pruebas](Sprint-1#estrategia-de-pruebas)
+- [Artefactos de prueba](Sprint-1#artefactos-de-prueba)
+- [Entregables y APK](Sprint-1#entregables)
+- [Reuniones](Sprint-1#reuniones)
+- [Retroalimentación](Sprint-1#retroalimentacion)
+- [Retrospectiva](Sprint-1#retrospectiva)
 
-**🔗 Enlaces**
+**[Sprint 2](Sprint-2)**
+- [Historias de usuario](Sprint-2#historias-de-usuario)
+- [Diseño de UI](Sprint-2#diseno-de-ui)
+- [Arquitectura](Sprint-2#arquitectura)
+- [Estrategia de pruebas](Sprint-2#estrategia-de-pruebas)
+- [Artefactos de prueba](Sprint-2#artefactos-de-prueba)
+- [Entregables y APK](Sprint-2#entregables)
+- [Reuniones](Sprint-2#reuniones)
+- [Retroalimentación](Sprint-2#retroalimentacion)
+- [Retrospectiva](Sprint-2#retrospectiva)
+
+**[Sprint 3](Sprint-3)**
+- [Historias de usuario](Sprint-3#historias-de-usuario)
+- [Diseño de UI](Sprint-3#diseno-de-ui)
+- [Arquitectura](Sprint-3#arquitectura)
+- [Estrategia de pruebas](Sprint-3#estrategia-de-pruebas)
+- [Artefactos de prueba](Sprint-3#artefactos-de-prueba)
+- [Entregables y APK](Sprint-3#entregables)
+- [Reuniones](Sprint-3#reuniones)
+- [Retroalimentación](Sprint-3#retroalimentacion)
+- [Retrospectiva](Sprint-3#retrospectiva)
+
+**Enlaces**
 - [Repositorio](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12)
 - [Tablero](https://github.com/users/willihamer/projects/5)
 - [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)

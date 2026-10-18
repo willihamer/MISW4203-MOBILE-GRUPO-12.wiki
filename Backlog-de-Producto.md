@@ -1,6 +1,6 @@
 # 📋 Backlog de producto
 
-El MVP comprende las historias **HU01–HU08**. Las HU01–HU06 son del **visitante** y las HU07–HU08 del **coleccionista**. Las historias HU09–HU15 quedan fuera del alcance.
+El MVP comprende las historias **HU01-HU08**. Las HU01-HU06 son del **visitante** y las HU07-HU08 del **coleccionista**. Las historias HU09-HU15 quedan fuera del alcance.
 
 Restricción del curso: **5 HU acumuladas al final del Sprint 2** y **8 HU al final del Sprint 3**.
 
@@ -24,9 +24,16 @@ Restricción del curso: **5 HU acumuladas al final del Sprint 2** y **8 HU al fi
 
 ---
 
+## Diseño asociado a las historias
+
+Cada HU tiene sus pantallas, componentes y recorrido en [Diseño por historia](Diseno-por-Historia).
+
 ## Historias de usuario
 
-### HU01 — Consultar catálogo de álbumes
+### HU01 - Consultar catálogo de álbumes
+
+[Consultar pantallas y recorrido de HU01](Diseno-por-Historia#hu01)
+
 **Como** visitante **quiero** navegar el catálogo de álbumes **para** escoger los que más me interesan.
 
 Criterios de aceptación:
@@ -34,7 +41,10 @@ Criterios de aceptación:
 - Mientras carga se ve un indicador de progreso; si la petición falla se muestra un mensaje y la opción de reintentar.
 - Al tocar un álbum se navega a su detalle (HU02).
 
-### HU02 — Consultar detalle de un álbum
+### HU02 - Consultar detalle de un álbum
+
+[Consultar pantallas y recorrido de HU02](Diseno-por-Historia#hu02)
+
 **Como** visitante **quiero** ver el detalle de un álbum **para** ampliar la información sobre él.
 
 Criterios de aceptación:
@@ -42,7 +52,10 @@ Criterios de aceptación:
 - Se listan los artistas del álbum y sus tracks (nombre y duración).
 - Si el álbum no tiene tracks, se muestra un mensaje indicándolo.
 
-### HU03 — Consultar listado de artistas
+### HU03 - Consultar listado de artistas
+
+[Consultar pantallas y recorrido de HU03](Diseno-por-Historia#hu03)
+
 **Como** visitante **quiero** ver el listado de artistas **para** escoger los que más me interesan.
 
 Criterios de aceptación:
@@ -51,7 +64,10 @@ Criterios de aceptación:
 
 > El backend no tiene un endpoint único de artistas: hay que combinar `GET /musicians` y `GET /bands`.
 
-### HU04 — Consultar detalle de un artista
+### HU04 - Consultar detalle de un artista
+
+[Consultar pantallas y recorrido de HU04](Diseno-por-Historia#hu04)
+
 **Como** visitante **quiero** ver el detalle de un artista **para** ampliar la información sobre él.
 
 Criterios de aceptación:
@@ -59,21 +75,30 @@ Criterios de aceptación:
 - Se listan los álbumes del artista; al tocar uno se navega al detalle del álbum.
 - Para bandas, se listan sus músicos.
 
-### HU05 — Consultar listado de coleccionistas
+### HU05 - Consultar listado de coleccionistas
+
+[Consultar pantallas y recorrido de HU05](Diseno-por-Historia#hu05)
+
 **Como** visitante **quiero** consultar el listado de coleccionistas **para** seleccionar el que más me interese.
 
 Criterios de aceptación:
 - Se muestra la lista de coleccionistas con su nombre.
 - Al tocar un coleccionista se navega a su detalle (HU06).
 
-### HU06 — Consultar detalle de un coleccionista
+### HU06 - Consultar detalle de un coleccionista
+
+[Consultar pantallas y recorrido de HU06](Diseno-por-Historia#hu06)
+
 **Como** visitante **quiero** ver el detalle de un coleccionista **para** conocer sus gustos musicales.
 
 Criterios de aceptación:
 - Se muestran nombre, teléfono y correo.
 - Se listan sus artistas favoritos y los álbumes de su colección.
 
-### HU07 — Crear un álbum
+### HU07 - Crear un álbum
+
+[Consultar pantallas y recorrido de HU07](Diseno-por-Historia#hu07)
+
 **Como** coleccionista **quiero** agregar un álbum al listado **para** ampliar el catálogo.
 
 Criterios de aceptación:
@@ -82,7 +107,10 @@ Criterios de aceptación:
 - Los errores de validación se muestran junto al campo; al guardar con éxito se confirma y el álbum aparece en el catálogo.
 - La opción solo está disponible en modo coleccionista.
 
-### HU08 — Asociar tracks a un álbum
+### HU08 - Asociar tracks a un álbum
+
+[Consultar pantallas y recorrido de HU08](Diseno-por-Historia#hu08)
+
 **Como** coleccionista **quiero** agregar tracks a un álbum **para** actualizar el catálogo.
 
 Criterios de aceptación:
@@ -121,7 +149,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | TR-19 | Retrospectiva del Sprint 1 y actualización de la wiki (entregables, actas de las semanas 3 y 4, retroalimentación) | Documentación | `<por asignar>` |
 | TR-10 | Release del Sprint 1, con README, arquitectura, estrategia de pruebas, reporte de defectos y APK | Pruebas | `<por asignar>` |
 
-### HU01 — Catálogo de álbumes (Sprint 1)
+### HU01 - Catálogo de álbumes (Sprint 1)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
@@ -132,7 +160,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | HU01-05 | Fragment, layout y `RecyclerView` con carga de portadas | Vista | `<por asignar>` |
 | HU01-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
 
-### HU02 — Detalle de álbum (Sprint 1)
+### HU02 - Detalle de álbum (Sprint 1)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
@@ -150,7 +178,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | TR-20 | Retrospectiva del Sprint 2 y actualización de la wiki (entregables, actas de las semanas 5 y 6, retroalimentación) | Documentación | `<por asignar>` |
 | TR-14 | Release del Sprint 2, con README, arquitectura, estrategia de pruebas, reporte de defectos y APK | Pruebas | `<por asignar>` |
 
-### HU03 — Listado de artistas (Sprint 2)
+### HU03 - Listado de artistas (Sprint 2)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
@@ -161,7 +189,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | HU03-05 | Fragment y `RecyclerView` de artistas | Vista | `<por asignar>` |
 | HU03-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
 
-### HU04 — Detalle de artista (Sprint 2)
+### HU04 - Detalle de artista (Sprint 2)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
@@ -172,7 +200,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | HU04-05 | Fragment de detalle (álbumes y, para bandas, músicos) | Vista | `<por asignar>` |
 | HU04-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
 
-### HU05 — Listado de coleccionistas (Sprint 2)
+### HU05 - Listado de coleccionistas (Sprint 2)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
@@ -190,7 +218,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | TR-22 | Retrospectiva del Sprint 3 y cierre de la wiki (entregables, actas de las semanas 7 y 8, retroalimentación) | Documentación | `<por asignar>` |
 | TR-18 | Release del Sprint 3, con README, arquitectura, estrategia de pruebas, reporte de defectos y APK | Pruebas | `<por asignar>` |
 
-### HU06 — Detalle de coleccionista (Sprint 3)
+### HU06 - Detalle de coleccionista (Sprint 3)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
@@ -201,7 +229,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | HU06-05 | Fragment de detalle (artistas favoritos y álbumes) | Vista | `<por asignar>` |
 | HU06-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
 
-### HU07 — Crear álbum (Sprint 3)
+### HU07 - Crear álbum (Sprint 3)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
@@ -212,7 +240,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | HU07-05 | Fragment del formulario (selector de fecha y listas de género y sello) | Vista | `<por asignar>` |
 | HU07-06 | Pruebas E2E en Espresso e inventario | Pruebas | `<por asignar>` |
 
-### HU08 — Asociar tracks (Sprint 3)
+### HU08 - Asociar tracks (Sprint 3)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
