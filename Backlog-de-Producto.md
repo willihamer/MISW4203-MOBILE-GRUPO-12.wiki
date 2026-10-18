@@ -124,7 +124,7 @@ Criterios de aceptación:
 
 Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. Todas las tareas de una historia, incluida su tarea de diseño, se hacen en el sprint de esa HU.
 
-> **Responsables:** cada historia de usuario (con sus 6 tareas) la implementa **una sola persona**. Las tareas de Inception ya tienen responsable. Las retrospectivas (TR-19, TR-20, TR-22) son de Diego y los releases (TR-10, TR-14, TR-18) de Juan Diego; las demás transversales (TR-01 a TR-06) se asignan en la reunión del lunes.
+> **Responsables:** cada historia de usuario (con sus 6 tareas) la implementa **una sola persona**. Las tareas de Inception ya tienen responsable. Las retrospectivas (TR-19, TR-20, TR-22) son de Diego y los releases (TR-10, TR-14, TR-18) de Juan Diego; las transversales del Sprint 1 (TR-01 a TR-06) también son de Juan Diego.
 
 ### Tareas de Inception (Inception)
 
@@ -140,12 +140,12 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| TR-01 | Crear el proyecto Android (Kotlin, Gradle, dependencias de Jetpack, red e imágenes) | Configuración | `<por asignar>` |
-| TR-02 | Cliente HTTP y Service Adapter base con manejo de errores | Red | `<por asignar>` |
-| TR-03 | Navegación: selección de perfil y bottom navigation (Navigation Component) | Vista | `<por asignar>` |
-| TR-04 | Configurar Espresso y la estructura de pruebas | Pruebas | `<por asignar>` |
-| TR-05 | README con setup, dependencias y generación del APK | Documentación | `<por asignar>` |
-| TR-06 | Documento de arquitectura y estrategia de pruebas en la wiki | Documentación | `<por asignar>` |
+| TR-01 | Crear el proyecto Android (Kotlin, Gradle, dependencias de Jetpack, red e imágenes) | Configuración | Juan Diego |
+| TR-02 | Cliente HTTP y Service Adapter base con manejo de errores | Red | Juan Diego |
+| TR-03 | Navegación: selección de perfil y bottom navigation (Navigation Component) | Vista | Juan Diego |
+| TR-04 | Configurar Espresso y la estructura de pruebas | Pruebas | Juan Diego |
+| TR-05 | README con setup, dependencias y generación del APK | Documentación | Juan Diego |
+| TR-06 | Documento de arquitectura y estrategia de pruebas en la wiki | Documentación | Juan Diego |
 | TR-19 | Retrospectiva del Sprint 1 y actualización de la wiki (entregables, actas de las semanas 3 y 4, retroalimentación) | Documentación | Diego |
 | TR-10 | Release del Sprint 1, con README, arquitectura, estrategia de pruebas, reporte de defectos y APK | Pruebas | Juan Diego |
 
