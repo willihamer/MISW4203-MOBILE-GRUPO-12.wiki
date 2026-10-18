@@ -1,7 +1,5 @@
 # Acta de reunión de la semana 2
 
-## Datos de la reunión
-
 | Campo | Detalle |
 | :--- | :--- |
 | Proyecto | Vinilos móvil - MISW4203 - Grupo 12 |
@@ -12,7 +10,18 @@
 
 **Objetivo:** revisar la preparación de la entrega final de Inception, compartir el avance del backlog y del diseño, y distribuir las actividades de cierre y preparación del desarrollo.
 
-## Desarrollo y participación
+**Resultado:** se revisaron los avances del backlog y del diseño y se distribuyeron los compromisos para preparar la entrega final de Inception.
+
+## 1. Integrantes del equipo
+
+| # | Nombre completo | GitHub |
+| :---: | :--- | :--- |
+| 1 | Diego Alejandro Buitrago Quintero | [@diegobuit](https://github.com/diegobuit) |
+| 2 | Guerel García Quispe | [@guerelgq](https://github.com/guerelgq) |
+| 3 | Juan Diego Bolaños Peña | [@juandiego-uniandes](https://github.com/juandiego-uniandes) |
+| 4 | William Hamer Patarroyo | [@willihamer](https://github.com/willihamer) |
+
+## 2. Desarrollo de la reunión y participación
 
 | Integrante | Aporte a la reunión |
 | :--- | :--- |
@@ -21,7 +30,9 @@
 | Hamer Patarroyo | Planteó comprobar la correspondencia entre los datos del diseño y los endpoints del backend. Propuso distribuir el trabajo para que todos participen en el desarrollo y asumió la configuración del flujo de Git e integración continua. |
 | Guerel García | Participó en la coordinación del reparto de trabajo y aceptó revisar la organización de la wiki conforme a la estructura del curso. Asumió la elaboración del acta de semana 2 a partir de los temas y compromisos de la reunión. |
 
-## Acuerdos relevantes para móviles
+## 3. Acuerdos y compromisos
+
+El marco de trabajo del equipo está documentado en el [contrato de la semana 1](Acta-Semana-1#2-acuerdos-y-compromisos-del-equipo) y en [Equipo y acuerdos](Equipo-y-Acuerdos). Los siguientes acuerdos corresponden a la preparación de la entrega de semana 2.
 
 1. **Planeación del MVP.** Organizar el trabajo de las ocho historias del MVP conforme al backlog y al cronograma del curso, con al menos cinco historias acumuladas al cierre del Sprint 2 y ocho al cierre del Sprint 3.
 2. **Diseño y navegación.** Completar las conexiones del prototipo en Figma y publicar las capturas en la wiki. El diseño debe corresponder con la información disponible en la API y permitir recorrer las historias del MVP.
@@ -29,7 +40,9 @@
 4. **Preparación del desarrollo.** Completar la asignación de tareas y estimaciones y preparar el flujo de Git para el trabajo de los siguientes sprints.
 5. **Revisión de la entrega.** Contrastar los entregables con la rúbrica e incorporar la retroalimentación disponible del equipo docente antes del cierre de Inception.
 
-## Compromisos para el cierre de Inception
+## 4. Seguimiento y tareas asignadas
+
+Compromisos para el cierre de Inception:
 
 | Responsable | Compromiso | Resultado esperado |
 | :--- | :--- | :--- |
@@ -42,7 +55,7 @@
 
 Los compromisos anteriores registran el trabajo acordado durante la reunión. Su avance se consulta en el [tablero](https://github.com/users/willihamer/projects/5) y en el [estado de Inception](Inception).
 
-## Documentos relacionados
+## 5. Documentos relacionados
 
 - [Backlog de producto](Backlog-de-Producto)
 - [Prototipo UX/UI](Prototipo-UX-UI)
