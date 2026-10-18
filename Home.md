@@ -31,7 +31,7 @@ Reunión obligatoria: **lunes, 8:30 p. m. - 9:30 p. m. (GMT-5), Google Meet**. R
 
 | Sprint | Semanas | Alcance | Estado |
 | :--- | :---: | :--- | :---: |
-| 📌 **[Inception](Inception)** | 1-2 | Backlog, planeación, tablero, prototipo UX/UI | 🟡 En curso |
+| 📌 **[Inception](Inception)** | 1-2 | Backlog, planeación, tablero, prototipo UX/UI | ✅ Completo |
 | 🚀 **[Sprint 1](Sprint-1)** | 3-4 | HU01, HU02 + arquitectura base | ⚪ Pendiente |
 | 🚀 **[Sprint 2](Sprint-2)** | 5-6 | HU03, HU04, HU05 + análisis de desempeño | ⚪ Pendiente |
 | 🚀 **[Sprint 3](Sprint-3)** | 7-8 | HU06, HU07, HU08 + análisis de desempeño, accesibilidad y pruebas de reconocimiento | ⚪ Pendiente |

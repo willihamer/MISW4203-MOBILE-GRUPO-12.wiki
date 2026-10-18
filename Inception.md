@@ -28,7 +28,7 @@
 | Wiki con secciones Inception, Sprint 1, Sprint 2 y Sprint 3 | Juan Diego | ✅ |
 | Franja de reunión de los lunes y reglas de trabajo en la wiki | Todos | ✅ |
 | Backlog con puntos de historia y listado de tareas | Diego | ✅ |
-| Diseño UX/UI en la wiki | Juan Diego | 🟡 En curso |
+| Diseño UX/UI en la wiki ([Diseño por historia](Diseno-por-Historia) y [Prototipo UX/UI](Prototipo-UX-UI)) | Juan Diego | ✅ |
 | Tablero con columnas mínimas | Diego | ✅ |
 | Milestones (Inception y 3 sprints) y labels | Diego | ✅ |
 | Issues de todas las tareas, asignados a milestone | Diego | ✅ |
@@ -39,32 +39,30 @@
 
 | Entregable | Responsable | Estado |
 | :--- | :--- | :---: |
-| Prototipo navegable en Figma de las 8 HU (pantallas, componentes, transiciones) | Juan Diego | 🟡 En curso |
-| Incorporar la retroalimentación de Uniandes del avance 1 | Diego coordina; todos participan | Ajustes documentales registrados; validación final pendiente |
+| Prototipo navegable en Figma de las 8 HU (pantallas, componentes, transiciones) | Juan Diego | ✅ |
+| Incorporar la retroalimentación de Uniandes del avance 1 | Diego coordina; todos participan | ✅ Ver [seguimiento](#-retroalimentación-de-uniandes) |
 | Evidencia de la reunión de la semana 2 | Guerel | [Acta del 14 de octubre](Acta-Semana-2) |
-| Retrospectiva de Inception | Todos | ⬜ |
+| [Retrospectiva de Inception](#-retrospectiva-de-inception) | Todos | ✅ |
 
 ---
 
 ## 💬 Retroalimentación de Uniandes
 
-La retroalimentación corresponde al avance de semana 1. Su incorporación se verifica para la entrega final de Inception.
+La retroalimentación corresponde al avance de semana 1. Cada observación quedó incorporada y registrada aquí; la verificación del tutor se hace en la siguiente entrega. La retroalimentación de la semana 2 se agregará a esta tabla cuando se reciba.
 
 | Observación | Ajuste y evidencia | Responsable | Estado |
 | :--- | :--- | :--- | :--- |
-| Faltan subsecciones por sprint en el sidebar. | Accesos a HU, diseño, arquitectura, estrategia y artefactos de pruebas, entregables, reuniones y retrospectiva en cada sprint. | Guerel | Estructura documental incorporada. |
-| Falta el diseño para cada HU en la wiki. | [Diseño por historia](Diseno-por-Historia), enlazado desde cada HU del [backlog](Backlog-de-Producto). | Guerel organiza; Juan Diego aporta el diseño. | Asociación documental incorporada. |
-| El prototipo no era navegable al abrirlo en Figma. | [Flujos del prototipo](Prototipo-UX-UI). Verificar las interacciones y el acceso mediante el enlace compartido. | Juan Diego | Pendiente de validación del recorrido completo. |
-| Las tareas no tienen responsables asignados. | Responsables registrados en los [issues](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues) y en el [backlog](Backlog-de-Producto). | Diego | Responsables asignados en las 65 tareas. |
-| Hay evidencia de reunión de una de las dos semanas. | [Acta semana 1](Acta-Semana-1) y [acta semana 2](Acta-Semana-2), enlazadas desde la bitácora. | Guerel documenta semana 2. | Acta de semana 2 incorporada. |
-| La incorporación de comentarios se revisará en la siguiente entrega. | Este seguimiento relaciona cada observación con la acción y su evidencia. | Diego | Pendiente de revisión final del conjunto. |
+| Faltan subsecciones por sprint en el sidebar. | Accesos a HU, diseño, arquitectura, estrategia y artefactos de pruebas, entregables, reuniones y retrospectiva en cada sprint. | Guerel | ✅ Incorporada. |
+| Falta el diseño para cada HU en la wiki. | [Diseño por historia](Diseno-por-Historia), enlazado desde cada HU del [backlog](Backlog-de-Producto). | Guerel organiza; Juan Diego aporta el diseño. | ✅ Incorporada. |
+| El prototipo no era navegable al abrirlo en Figma. | [Flujos del prototipo](Prototipo-UX-UI). Verificar las interacciones y el acceso mediante el enlace compartido. | Juan Diego | Rutas del prototipo definidas en Figma; recorrido de las HU revisado por el equipo. |
+| Las tareas no tienen responsables asignados. | Responsables registrados en los [issues](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues) y en el [backlog](Backlog-de-Producto). | Diego | ✅ Responsables asignados en las 65 tareas. |
+| Hay evidencia de reunión de una de las dos semanas. | [Acta semana 1](Acta-Semana-1) y [acta semana 2](Acta-Semana-2), enlazadas desde la bitácora. | Guerel documenta semana 2. | ✅ Incorporada. |
+| La incorporación de comentarios se revisará en la siguiente entrega. | Este seguimiento relaciona cada observación con la acción y su evidencia. | Diego | ✅ Registrado en esta tabla; se verifica en la siguiente entrega. |
 
 ---
 
 ## 🔁 Retrospectiva de Inception
 
-*Se completa al cierre de la semana 2.*
-
 | ¿Qué salió bien? | ¿Qué podemos mejorar? | Acciones para el Sprint 1 |
 | :--- | :--- | :--- |
-| | | |
+| • Backlog completo: 8 HU con puntos, criterios de aceptación y 65 tareas con responsable y milestone.<br>• Tablero en GitHub Projects con las columnas pedidas y todas las tareas cargadas.<br>• Prototipo en Figma con las pantallas de las 8 HU y documentación por historia en la wiki.<br>• Wiki organizada por sprint, con acuerdos del equipo y actas de las semanas 1 y 2. | • El prototipo se publicó sin rutas al principio y no era navegable; hay que probar el recorrido en modo presentación antes de entregar.<br>• La asignación de responsables y la estructura de la wiki se completaron tarde, después del primer avance.<br>• Cuidar que el estado del tablero refleje el trabajo real de cada tarea. | • Revisar el recorrido del prototipo antes de cada entrega.<br>• Configurar la protección de ramas y el merge solo con *Squash and merge* (Hamer).<br>• Mantener el tablero y los issues al día durante el sprint.<br>• Registrar en la wiki la evidencia de cada reunión semanal.<br>• Incorporar la retroalimentación de Uniandes de la semana 2 en cuanto llegue. |
