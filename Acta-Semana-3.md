@@ -21,6 +21,10 @@
 | 3 | Juan Diego Bolaños Peña | [@juandiego-uniandes](https://github.com/juandiego-uniandes) |
 | 4 | William Hamer Patarroyo | [@willihamer](https://github.com/willihamer) |
 
+**Evidencia de la sesión:** captura de Google Meet con los cuatro integrantes conectados (miércoles 21 de octubre de 2026, 9:05 p. m.).
+
+<img src="images/actas/semana-3-meet.png" width="800" alt="Captura de la reunión de la semana 3 en Google Meet con los cuatro integrantes">
+
 ## 2. Desarrollo de la reunión y participación
 
 | Integrante | Aporte a la reunión |
