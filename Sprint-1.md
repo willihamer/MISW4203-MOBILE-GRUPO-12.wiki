@@ -29,16 +29,18 @@ Pendiente de elaboración durante el Sprint 1. Esta sección recogerá el diseñ
 
 ## Estrategia de pruebas
 
-La estrategia del sprint se enfoca en **pruebas E2E manuales y automatizadas con Espresso** para HU01 y HU02. Está documentada en **[Estrategia de pruebas del Sprint 1](Estrategia-de-Pruebas-Sprint-1)**:
+La estrategia del sprint se enfoca en **pruebas E2E manuales y pruebas E2E automatizadas con Espresso** para HU01 y HU02. Está documentada en **[Estrategia de pruebas del Sprint 1](Estrategia-de-Pruebas-Sprint-1)**:
 
 | Componente | Dónde verlo |
 | :--- | :--- |
-| Aplicación bajo prueba, funcionalidades, diagramas y modelos | [Sección 1](Estrategia-de-Pruebas-Sprint-1#1-aplicación-bajo-pruebas) |
-| Objetivos, duración, recursos y presupuesto | [Sección 2](Estrategia-de-Pruebas-Sprint-1#2-contexto-de-la-estrategia-de-pruebas) |
-| Técnicas, niveles y tipos de prueba | [Sección 3](Estrategia-de-Pruebas-Sprint-1#3-tnt-técnicas-niveles-y-tipos-de-pruebas) |
-| Distribución de esfuerzo | [Sección 4](Estrategia-de-Pruebas-Sprint-1#4-distribución-de-esfuerzo) |
-| Escenarios E2E (15), trazabilidad, entorno y matriz de dispositivos | [Sección 5](Estrategia-de-Pruebas-Sprint-1#5-diseño-de-las-pruebas) |
-| Gestión de defectos y riesgos | [Secciones 6 y 7](Estrategia-de-Pruebas-Sprint-1#6-gestión-de-defectos) |
+| Aplicación bajo pruebas, funcionalidades core, diagramas y modelos | [1. Aplicación bajo pruebas](Estrategia-de-Pruebas-Sprint-1#1-aplicación-bajo-pruebas) |
+| Objetivos SMART, duración, jornada, recursos y presupuesto | [2. Contexto](Estrategia-de-Pruebas-Sprint-1#2-contexto-de-la-estrategia-de-pruebas) |
+| Técnicas, niveles y tipos de prueba | [3. TNT](Estrategia-de-Pruebas-Sprint-1#3-tnt-técnicas-niveles-y-tipos-de-pruebas) |
+| Distribución de esfuerzo y cronograma | [4. Distribución de esfuerzo](Estrategia-de-Pruebas-Sprint-1#4-distribución-de-esfuerzo) |
+| Entorno, datos, matriz de dispositivos, elementos de interacción, 15 escenarios automatizados, 6 casos manuales y trazabilidad | [5. Diseño de las pruebas](Estrategia-de-Pruebas-Sprint-1#5-diseño-de-las-pruebas) |
+| Convenciones, ejemplo y ejecución con Espresso | [6. Implementación con Espresso](Estrategia-de-Pruebas-Sprint-1#6-implementación-con-espresso) |
+| Reporte de defectos como issues y reporte de resultados | [7. Defectos y resultados](Estrategia-de-Pruebas-Sprint-1#7-gestión-de-defectos-y-reporte-de-resultados) |
+| Riesgos y supuestos | [8. Riesgos](Estrategia-de-Pruebas-Sprint-1#8-riesgos-y-supuestos) |
 
 <a id="artefactos-de-prueba"></a>
 
