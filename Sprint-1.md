@@ -29,7 +29,16 @@ Pendiente de elaboración durante el Sprint 1. Esta sección recogerá el diseñ
 
 ## Estrategia de pruebas
 
-Pendiente de elaboración durante el Sprint 1. Se documentarán el alcance de las pruebas, los escenarios de las HU, los dispositivos y versiones de Android, y los criterios de ejecución y resultado.
+La estrategia del sprint se enfoca en **pruebas E2E manuales y automatizadas con Espresso** para HU01 y HU02. Está documentada en **[Estrategia de pruebas del Sprint 1](Estrategia-de-Pruebas-Sprint-1)**:
+
+| Componente | Dónde verlo |
+| :--- | :--- |
+| Aplicación bajo prueba, funcionalidades, diagramas y modelos | [Sección 1](Estrategia-de-Pruebas-Sprint-1#1-aplicación-bajo-pruebas) |
+| Objetivos, duración, recursos y presupuesto | [Sección 2](Estrategia-de-Pruebas-Sprint-1#2-contexto-de-la-estrategia-de-pruebas) |
+| Técnicas, niveles y tipos de prueba | [Sección 3](Estrategia-de-Pruebas-Sprint-1#3-tnt-técnicas-niveles-y-tipos-de-pruebas) |
+| Distribución de esfuerzo | [Sección 4](Estrategia-de-Pruebas-Sprint-1#4-distribución-de-esfuerzo) |
+| Escenarios E2E (15), trazabilidad, entorno y matriz de dispositivos | [Sección 5](Estrategia-de-Pruebas-Sprint-1#5-diseño-de-las-pruebas) |
+| Gestión de defectos y riesgos | [Secciones 6 y 7](Estrategia-de-Pruebas-Sprint-1#6-gestión-de-defectos) |
 
 <a id="artefactos-de-prueba"></a>
 
@@ -44,7 +53,7 @@ Pendientes de producción durante el Sprint 1: inventario de casos, scripts de E
 | APK listo para instalar | Pendiente del sprint |
 | README con setup y dependencias | [README](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12#readme) |
 | Documentos de diseño y arquitectura | Pendiente del sprint |
-| Estrategia de pruebas | Pendiente del sprint |
+| Estrategia de pruebas | [Estrategia de pruebas del Sprint 1](Estrategia-de-Pruebas-Sprint-1) |
 | Inventario de pruebas | Pendiente del sprint |
 | Scripts de prueba | Pendiente del sprint |
 | Reportes de defectos | Pendiente del sprint |
