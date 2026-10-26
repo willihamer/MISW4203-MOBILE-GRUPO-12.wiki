@@ -5,6 +5,7 @@
 - [Bitácora semanal](Home#-bitácora-semanal)
 - [Acta semana 1](Acta-Semana-1)
 - [Acta semana 2](Acta-Semana-2)
+- [Acta semana 3](Acta-Semana-3)
 
 **[Inception](Inception)**
 - [Estado de los entregables](Inception#-estado-de-los-entregables)

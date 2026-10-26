@@ -32,7 +32,7 @@ Reunión obligatoria: **lunes, 8:30 p. m. - 9:30 p. m. (GMT-5), Google Meet**. R
 | Sprint | Semanas | Alcance | Estado |
 | :--- | :---: | :--- | :---: |
 | 📌 **[Inception](Inception)** | 1-2 | Backlog, planeación, tablero, prototipo UX/UI | ✅ Completo |
-| 🚀 **[Sprint 1](Sprint-1)** | 3-4 | HU01, HU02 + arquitectura base | ⚪ Pendiente |
+| 🚀 **[Sprint 1](Sprint-1)** | 3-4 | HU01, HU02 + arquitectura base | 🟡 En curso |
 | 🚀 **[Sprint 2](Sprint-2)** | 5-6 | HU03, HU04, HU05 + análisis de desempeño | ⚪ Pendiente |
 | 🚀 **[Sprint 3](Sprint-3)** | 7-8 | HU06, HU07, HU08 + análisis de desempeño, accesibilidad y pruebas de reconocimiento | ⚪ Pendiente |
 
@@ -46,7 +46,7 @@ Evidencia de las reuniones y documentos producidos cada semana.
 | :---: | :--- | :--- | :--- |
 | 1 | Inception | [Acta semana 1](Acta-Semana-1) | [Contrato de equipo](Acta-Semana-1#2-acuerdos-y-compromisos-del-equipo) · [Backlog](Backlog-de-Producto) · [Tablero, milestones y labels](Tablero-Milestones-y-Labels) |
 | 2 | Inception | [Acta semana 2](Acta-Semana-2) | [Prototipo UX/UI](Prototipo-UX-UI) · Retrospectiva de [Inception](Inception#-retrospectiva-de-inception) |
-| 3 | Sprint 1 | - | - |
+| 3 | Sprint 1 | [Acta semana 3](Acta-Semana-3) | [Planeación del Sprint 1](Acta-Semana-3#planeacion-sprint-1) · [Backlog](Backlog-de-Producto) |
 | 4 | Sprint 1 | - | - |
 | 5 | Sprint 2 | - | - |
 | 6 | Sprint 2 | - | - |

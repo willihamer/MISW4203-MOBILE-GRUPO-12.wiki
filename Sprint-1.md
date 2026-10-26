@@ -55,7 +55,7 @@ Pendientes de producción durante el Sprint 1: inventario de casos, scripts de E
 
 | Semana | Evidencia (acta o video) |
 | :---: | :--- |
-| 3 | Pendiente del sprint |
+| 3 | [Acta semana 3](Acta-Semana-3) · [Planeación del sprint](Acta-Semana-3#planeacion-sprint-1) |
 | 4 | Pendiente del sprint |
 
 <a id="retroalimentacion"></a>
