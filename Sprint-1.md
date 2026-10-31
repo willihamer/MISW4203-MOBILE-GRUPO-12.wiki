@@ -112,7 +112,9 @@ Retroalimentación del avance de la primera semana del sprint (revisión del cor
 
 **Participantes:** Diego Buitrago · Guerel García · Hamer Patarroyo · Juan Diego Bolaños.
 
-**Fuentes:** reunión de la semana 4 (30 de octubre de 2026), retroalimentación del avance, Pull Requests y release v1.0.0. Corte: 31 de octubre de 2026.
+**Fecha:** 31 de octubre de 2026, 2:00 p. m. (GMT-5).
+
+**Fuentes:** reunión de la semana 4 (30 de octubre de 2026), retroalimentación del avance, Pull Requests y release v1.0.0.
 
 **Valoración del equipo:** el sprint terminó con lo planeado integrado y probado, pero el trabajo se concentró al final. En el avance el código no estaba en `main`, y eso explica la nota de 25,5. La lección del sprint es la que nos dejó el tutor: **no dejar todo para lo último.** La prioridad para el Sprint 2 es **estar más pendientes de la gestión y la asignación de tareas en el backlog.**
 
