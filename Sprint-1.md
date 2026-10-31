@@ -145,15 +145,15 @@ Retroalimentación del avance de la primera semana del sprint (revisión del cor
 
 ### ✅ Decisiones para el Sprint 2
 
-| Decisión | Responsable | Fecha | Cómo se verifica |
-| :--- | :--- | :---: | :--- |
-| **Prioridad:** revisar la asignación y el estado de las tareas del backlog en cada reunión de los lunes; ninguna tarea sin responsable real ni con el estado desactualizado. | Diego lidera; todos mueven sus tarjetas | Semanal | Tablero y backlog al día. |
-| Revisar los entregables contra la rúbrica antes de cada corte. | Diego | 6 nov. | Lista revisada en la reunión previa al avance. |
-| Tener en `main` un release etiquetado con lo integrado antes del avance. | Por definir el 2 de noviembre | 8 nov. | Etiqueta y APK en GitHub. |
-| Abrir el PR de cada HU antes del fin de semana del cierre. | Autor de cada HU | 12 nov. | Fecha del PR. |
-| Aprobar cada PR por un compañero e integrarlo con *Squash and merge*. | Hamer y Guerel configuran; todos cumplen | 2 nov. | Reglas del repositorio y revisiones en cada PR. |
-| Reportar los defectos como issues con label `bug`. | Quien encuentre el defecto | Continuo | Issues enlazados en el informe de resultados. |
-| Publicar el acta de cada reunión en máximo 24 horas. | Encargado de cada acta | Semanal | Bitácora semanal. |
-| Confirmar con el equipo docente el soporte desde Android L. | Hamer | 2 nov. | Respuesta registrada en esta wiki. |
+| Decisión | Fecha | Cómo se verifica |
+| :--- | :---: | :--- |
+| **Prioridad:** revisar la asignación y el estado de las tareas del backlog en cada reunión de los lunes; ninguna tarea sin responsable real ni con el estado desactualizado. | Semanal | Tablero y backlog al día. |
+| Revisar los entregables contra la rúbrica antes de cada corte. | 6 nov. | Lista revisada en la reunión previa al avance. |
+| Tener en `main` un release etiquetado con lo integrado antes del avance. | 8 nov. | Etiqueta y APK en GitHub. |
+| Abrir el PR de cada HU antes del fin de semana del cierre. | 12 nov. | Fecha del PR. |
+| Aprobar cada PR por un compañero e integrarlo con *Squash and merge*. | 2 nov. | Reglas del repositorio y revisiones en cada PR. |
+| Reportar los defectos como issues con label `bug`. | Continuo | Issues enlazados en el informe de resultados. |
+| Publicar el acta de cada reunión en máximo 24 horas. | Semanal | Bitácora semanal. |
+| Confirmar con el equipo docente el soporte desde Android L. | 2 nov. | Respuesta registrada en esta wiki. |
 
 Estas decisiones se ratifican en la reunión del lunes 2 de noviembre de 2026.
