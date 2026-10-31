@@ -99,10 +99,10 @@ La retroalimentación corresponde al avance de semana 1. Cada observación qued�
 
 ### ✅ Decisiones para el Sprint 1
 
-| Decisión | Responsable | Cómo se verifica |
-| :--- | :--- | :--- |
-| Revisar la rúbrica antes de cada corte. | Diego | Lista revisada en la reunión previa a la entrega. |
-| Probar el prototipo en modo presentación antes de publicarlo. | Juan Diego | Recorrido de las 8 HU en Figma. |
-| Configurar la protección de ramas y *Squash and merge*. | Hamer y Guerel | Configuración del repositorio. |
-| Mantener el tablero y los issues al día. | Todos | Estado de las tarjetas en cada reunión. |
-| Registrar la evidencia de cada reunión semanal. | Encargado de cada acta | Bitácora semanal de la wiki. |
+| Decisión | Cómo se verifica |
+| :--- | :--- |
+| Revisar la rúbrica antes de cada corte. | Lista revisada en la reunión previa a la entrega. |
+| Probar el prototipo en modo presentación antes de publicarlo. | Recorrido de las 8 HU en Figma. |
+| Configurar la protección de ramas y *Squash and merge*. | Configuración del repositorio. |
+| Mantener el tablero y los issues al día. | Estado de las tarjetas en cada reunión. |
+| Registrar la evidencia de cada reunión semanal. | Bitácora semanal de la wiki. |
