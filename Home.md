@@ -10,7 +10,7 @@ Wiki del proyecto **Vinilos móvil**, desarrollado en el curso *MISW4203 - Ingen
 | **Tablero y backlog del equipo** | [GitHub Projects](https://github.com/users/willihamer/projects/5) · [Backlog en la wiki](Backlog-de-Producto) |
 | **Prototipo (Figma)** | [Vinilos APP en Figma](https://www.figma.com/design/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?node-id=0-1) · Prototipo navegable: [flujo visitante](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-2&starting-point-node-id=1%3A2) · [flujo coleccionista](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-228&starting-point-node-id=1%3A228) · [detalle del prototipo](Prototipo-UX-UI) |
 | **Backend (API REST)** | [BackVynils - TheSoftwareDesignLab](https://github.com/TheSoftwareDesignLab/BackVynils) |
-| **Arquitectura** | [MVVM · Repository · Service Adapter · Android Jetpack](Diseno-de-Arquitectura) |
+| **Arquitectura** | [MVVM · Repository · Service Adapter · Android Jetpack](Dise%C3%B1o-de-Arquitectura) |
 
 ---
 
@@ -47,7 +47,7 @@ Evidencia de las reuniones y documentos producidos cada semana.
 | 1 | Inception | [Acta semana 1](Acta-Semana-1) | [Contrato de equipo](Acta-Semana-1#2-acuerdos-y-compromisos-del-equipo) · [Backlog](Backlog-de-Producto) · [Tablero, milestones y labels](Tablero-Milestones-y-Labels) |
 | 2 | Inception | [Acta semana 2](Acta-Semana-2) | [Prototipo UX/UI](Prototipo-UX-UI) · Retrospectiva de [Inception](Inception#-retrospectiva-de-inception) |
 | 3 | Sprint 1 | [Acta semana 3](Acta-Semana-3) | [Planeación del Sprint 1](Acta-Semana-3#planeacion-sprint-1) · [Backlog](Backlog-de-Producto) |
-| 4 | Sprint 1 | - | [Diseño de arquitectura](Diseno-de-Arquitectura) · [Resultados de integración](Resultados-de-Pruebas-2026-10-31) |
+| 4 | Sprint 1 | - | [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) · [Resultados de integración](Resultados-de-Pruebas-2026-10-31) |
 | 5 | Sprint 2 | - | - |
 | 6 | Sprint 2 | - | - |
 | 7 | Sprint 3 | - | - |

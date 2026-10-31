@@ -20,7 +20,7 @@
 - [Historias de usuario](Sprint-1#historias-de-usuario)
 - [Diseño de UI](Sprint-1#diseno-de-ui)
 - [Arquitectura](Sprint-1#arquitectura)
-- [Diagramas y decisiones](Diseno-de-Arquitectura)
+- [Diagramas y decisiones](Dise%C3%B1o-de-Arquitectura)
 - [Estrategia de pruebas](Sprint-1#estrategia-de-pruebas)
 - [Artefactos de prueba](Sprint-1#artefactos-de-prueba)
 - [Resultados de integración — 31 oct.](Resultados-de-Pruebas-2026-10-31)

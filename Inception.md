@@ -59,12 +59,52 @@ La retroalimentación corresponde al avance de semana 1. Cada observación qued�
 | El prototipo no era navegable al abrirlo en Figma. | [Flujos del prototipo](Prototipo-UX-UI). Verificar las interacciones y el acceso mediante el enlace compartido. | Juan Diego | Rutas del prototipo definidas en Figma; recorrido de las HU revisado por el equipo. |
 | Las tareas no tienen responsables asignados. | Responsables registrados en los [issues](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues) y en el [backlog](Backlog-de-Producto). | Diego | ✅ Responsables asignados en las 65 tareas. |
 | Hay evidencia de reunión de una de las dos semanas. | [Acta semana 1](Acta-Semana-1) y [acta semana 2](Acta-Semana-2), enlazadas desde la bitácora. | Guerel documenta semana 2. | ✅ Incorporada. |
+| No se evidenciaba el aporte de cada integrante en la retrospectiva de Inception. | [Retrospectiva rehecha](#-retrospectiva-de-inception) con estrella del equipo, aporte por integrante y decisiones. | Diego | ✅ Incorporada. |
 | La incorporación de comentarios se revisará en la siguiente entrega. | Este seguimiento relaciona cada observación con la acción y su evidencia. | Diego | ✅ Registrado en esta tabla; se verifica en la siguiente entrega. |
 
 ---
 
 ## 🔁 Retrospectiva de Inception
 
-| ¿Qué salió bien? | ¿Qué podemos mejorar? | Acciones para el Sprint 1 |
+**Método:** estrella de mar (*starfish*): qué seguir haciendo, qué empezar, qué dejar, qué hacer más y qué hacer menos.
+
+**Participantes:** Diego Buitrago · Guerel García · Hamer Patarroyo · Juan Diego Bolaños.
+
+**Actualización:** se rehízo el 31 de octubre de 2026, por acuerdo del equipo en la reunión de la semana 4, porque el tutor indicó que no se evidenciaba el aporte de cada integrante. Se construyó con las [actas](Acta-Semana-2), la retroalimentación recibida y lo conversado en esa reunión.
+
+**Valoración del equipo:** Inception dejó lista la planeación (backlog, tablero, prototipo y wiki), pero varias piezas se completaron después del primer avance. El principal aprendizaje fue revisar la rúbrica antes de cada corte y no al final.
+
+### ⭐ Estrella del equipo
+
+| Eje | Qué concluimos | Lo planteó |
 | :--- | :--- | :--- |
-| • Backlog completo: 8 HU con puntos, criterios de aceptación y 65 tareas con responsable y milestone.<br>• Tablero en GitHub Projects con las columnas pedidas y todas las tareas cargadas.<br>• Prototipo en Figma con las pantallas de las 8 HU y documentación por historia en la wiki.<br>• Wiki organizada por sprint, con acuerdos del equipo y actas de las semanas 1 y 2. | • El prototipo se publicó sin rutas al principio y no era navegable; hay que probar el recorrido en modo presentación antes de entregar.<br>• La asignación de responsables y la estructura de la wiki se completaron tarde, después del primer avance.<br>• Cuidar que el estado del tablero refleje el trabajo real de cada tarea. | • Revisar el recorrido del prototipo antes de cada entrega.<br>• Configurar la protección de ramas y el merge solo con *Squash and merge* (Hamer).<br>• Mantener el tablero y los issues al día durante el sprint.<br>• Registrar en la wiki la evidencia de cada reunión semanal.<br>• Incorporar la retroalimentación de Uniandes de la semana 2 en cuanto llegue. |
+| 🟢 **Seguir haciendo** | Reunión semanal con acta y compromisos por persona. | Todos |
+| 🟢 **Seguir haciendo** | Dividir cada HU en tareas por capa (diseño, red, repositorio, ViewModel, vista y pruebas). | Diego |
+| 🔵 **Empezar** | Revisar los entregables contra la rúbrica antes de cada corte. | Diego |
+| 🔵 **Empezar** | Probar el prototipo en modo presentación antes de publicarlo. | Juan Diego |
+| 🔴 **Dejar de hacer** | Dejar tareas sin responsable hasta después del primer avance. | Diego |
+| 🔴 **Dejar de hacer** | Publicar secciones de la wiki sin revisarlas contra el árbol de entregables. | Guerel |
+| 🟣 **Hacer más** | Validar que los datos del diseño correspondan con los endpoints de la API. | Hamer |
+| 🟣 **Hacer más** | Repartir el trabajo para que todos participen en el desarrollo. | Hamer |
+| 🟠 **Hacer menos** | Cerrar entregables el último día. | Todos |
+
+### 👥 Aporte de cada integrante
+
+| Integrante | Qué aportó en la iteración | Qué funcionó | Qué mejoraría | Compromiso para el Sprint 1 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Diego Buitrago** | Backlog con puntos y tareas, tablero, milestones, labels e issues; revisión de la rúbrica. | La trazabilidad entre la wiki y el tablero. | Los responsables se asignaron tarde. | Asignar las tareas al iniciar cada sprint. |
+| **Guerel García** | Organización de la wiki según el árbol de entregables, diseño por historia y acta de la semana 2. | Tener cada sprint con la misma estructura. | El sidebar no tenía subsecciones en el primer avance. | Revisar la wiki contra la guía antes de cada entrega. |
+| **Hamer Patarroyo** | Repositorio con `main`, `develop` y `release`; revisión de los datos del diseño frente a la API. | Definir desde el inicio las ramas de GitFlow. | Dejar configuradas las reglas de integración del repositorio. | Preparar el flujo de Git para el desarrollo. |
+| **Juan Diego Bolaños** | Prototipo en Figma, capturas e inventario de pantallas, y secciones iniciales de la wiki. | El sistema de diseño común para todas las pantallas. | El prototipo no tenía rutas en el primer avance. | Probar el recorrido completo antes de publicar. |
+
+### ✅ Decisiones para el Sprint 1
+
+| Decisión | Responsable | Cómo se verifica |
+| :--- | :--- | :--- |
+| Revisar la rúbrica antes de cada corte. | Diego | Lista revisada en la reunión previa a la entrega. |
+| Probar el prototipo en modo presentación antes de publicarlo. | Juan Diego | Recorrido de las 8 HU en Figma. |
+| Configurar la protección de ramas y *Squash and merge*. | Hamer y Guerel | Configuración del repositorio. |
+| Mantener el tablero y los issues al día. | Todos | Estado de las tarjetas en cada reunión. |
+| Registrar la evidencia de cada reunión semanal. | Encargado de cada acta | Bitácora semanal de la wiki. |
+
+El cumplimiento de estas decisiones se revisa en la [retrospectiva del Sprint 1](Sprint-1#retrospectiva).

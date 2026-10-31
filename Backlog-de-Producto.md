@@ -8,8 +8,8 @@ Restricción del curso: **5 HU acumuladas al final del Sprint 2** y **8 HU al fi
 
 | ID | Historia de usuario | Rol | Puntos | Sprint | Responsable | Endpoints (BackVynils) |
 | :---: | :--- | :--- | :---: | :---: | :--- | :--- |
-| HU01 | Consultar catálogo de álbumes | Visitante | 5 | 1 | Guerel | `GET /albums` |
-| HU02 | Consultar detalle de un álbum | Visitante | 5 | 1 | Juan Diego | `GET /albums/{id}` |
+| HU01 | Consultar catálogo de álbumes | Visitante | 5 | 1 | Juan Diego | `GET /albums` |
+| HU02 | Consultar detalle de un álbum | Visitante | 5 | 1 | Guerel | `GET /albums/{id}` |
 | HU03 | Consultar listado de artistas | Visitante | 3 | 2 | Hamer | `GET /musicians`, `GET /bands` |
 | HU04 | Consultar detalle de un artista | Visitante | 5 | 2 | Diego | `GET /musicians/{id}`, `GET /bands/{id}` |
 | HU05 | Consultar listado de coleccionistas | Visitante | 3 | 2 | Guerel | `GET /collectors` |
@@ -124,7 +124,7 @@ Criterios de aceptación:
 
 Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. Todas las tareas de una historia, incluida su tarea de diseño, se hacen en el sprint de esa HU.
 
-> **Responsables:** cada historia de usuario (con sus 6 tareas) la implementa **una sola persona**. Las tareas de Inception ya tienen responsable. Las retrospectivas (TR-19, TR-20, TR-22) son de Diego y los releases (TR-10, TR-14, TR-18) de Juan Diego; las transversales del Sprint 1 (TR-01 a TR-06) también son de Juan Diego.
+> **Responsables:** cada historia de usuario (con sus 6 tareas) la implementa **una sola persona**. Las tareas de Inception ya tienen responsable. Las retrospectivas (TR-19, TR-20, TR-22) son de Diego y los releases (TR-10, TR-14, TR-18) de Juan Diego; las transversales del Sprint 1 (TR-01 a TR-06) también son de Juan Diego. En el Sprint 1, Juan Diego y Guerel intercambiaron HU01 y HU02.
 
 ### Tareas de Inception (Inception)
 
@@ -153,23 +153,23 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU01-01 | Diseño de la pantalla de catálogo | Diseño | Guerel |
-| HU01-02 | Modelo `Album` y servicio `GET /albums` | Red | Guerel |
-| HU01-03 | `AlbumRepository` con caché de la lista | Repositorio | Guerel |
-| HU01-04 | `AlbumListViewModel` (estados cargando / éxito / error) | ViewModel | Guerel |
-| HU01-05 | Fragment, layout y `RecyclerView` con carga de portadas | Vista | Guerel |
-| HU01-06 | Pruebas E2E en Espresso e inventario | Pruebas | Guerel |
+| HU01-01 | Diseño de la pantalla de catálogo | Diseño | Juan Diego |
+| HU01-02 | Modelo `Album` y servicio `GET /albums` | Red | Juan Diego |
+| HU01-03 | `AlbumRepository` con caché de la lista | Repositorio | Juan Diego |
+| HU01-04 | `AlbumListViewModel` (estados cargando / éxito / error) | ViewModel | Juan Diego |
+| HU01-05 | Fragment, layout y `RecyclerView` con carga de portadas | Vista | Juan Diego |
+| HU01-06 | Pruebas E2E en Espresso e inventario | Pruebas | Juan Diego |
 
 ### HU02 - Detalle de álbum (Sprint 1)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
-| HU02-01 | Diseño de la pantalla de detalle de álbum | Diseño | Juan Diego |
-| HU02-02 | Servicio `GET /albums/{id}` y modelos `Track` / `Performer` | Red | Juan Diego |
-| HU02-03 | Consulta por id en `AlbumRepository` | Repositorio | Juan Diego |
-| HU02-04 | `AlbumDetailViewModel` | ViewModel | Juan Diego |
-| HU02-05 | Fragment de detalle con listas de artistas y tracks | Vista | Juan Diego |
-| HU02-06 | Pruebas E2E en Espresso e inventario | Pruebas | Juan Diego |
+| HU02-01 | Diseño de la pantalla de detalle de álbum | Diseño | Guerel |
+| HU02-02 | Servicio `GET /albums/{id}` y modelos `Track` / `Performer` | Red | Guerel |
+| HU02-03 | Consulta por id en `AlbumRepository` | Repositorio | Guerel |
+| HU02-04 | `AlbumDetailViewModel` | ViewModel | Guerel |
+| HU02-05 | Fragment de detalle con listas de artistas y tracks | Vista | Guerel |
+| HU02-06 | Pruebas E2E en Espresso e inventario | Pruebas | Guerel |
 
 ### Transversales (Sprint 2)
 

@@ -24,7 +24,7 @@ Pantallas y recorridos de las historias del sprint: [HU03](Diseno-por-Historia#h
 
 ## Arquitectura
 
-El [diseño de arquitectura](Diseno-de-Arquitectura) incluye la implementación de HU03 y HU04 y su relación con el catálogo y detalle de álbum. El diseño de las demás historias se incorporará conforme avance el sprint.
+El [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) incluye la implementación de HU03 y HU04 y su relación con el catálogo y detalle de álbum. El diseño de las demás historias se incorporará conforme avance el sprint.
 
 <a id="estrategia-de-pruebas"></a>
 
