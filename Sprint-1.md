@@ -84,25 +84,25 @@ Retroalimentación del avance de la primera semana del sprint (revisión del cor
 
 **Causa principal:** en la fecha de revisión `main` solo tenía el commit inicial. El código estaba en `develop` y aún no había release, así que los criterios de construcción y calidad no se pudieron evaluar.
 
-### Seguimiento de las observaciones
+### Acciones frente a las observaciones
 
-| Criterio | Puntos | Ajuste y evidencia | Responsable | Estado |
-| :--- | :---: | :--- | :--- | :---: |
-| El APK está en el repositorio | 0 / 2 | [APK en el release v1.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v1.0.0), generado automáticamente. | Guerel | ✅ |
-| La versión aparece etiquetada como release | 0 / 2 | [Etiqueta `v1.0.0`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v1.0.0) sobre `main`. | Guerel | ✅ |
-| El código está en la rama principal | 0 / 2 | HU01 a HU04 integradas de `develop` a `release` y a [`main`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/main). | Guerel | ✅ |
-| Evidencia de las reuniones de las semanas 3 y 4 | 2 / 4 | Semana 3: [acta](Acta-Semana-3). Semana 4: reunión del 30 de octubre, acta por publicar. | Juan Diego y Hamer | ⏳ |
-| Retrospectiva de Inception | 1,5 / 3 | [Rehecha](Inception#-retrospectiva-de-inception) con estrella del equipo, aporte por integrante y decisiones. | Diego | ✅ |
-| Diseño arquitectónico en la wiki y sus diagramas | 0 / 7 | [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) con diagramas de componentes, paquetes, clases y secuencia. | Guerel | ✅ |
-| El diseño refleja la implementación y el código es coherente | 0 / 10 | Diseño actualizado con la implementación de HU01 a HU04. | Guerel | ✅ |
-| La app implementa MVVM, Repository y Service Adapter | 0 / 10 | Código en `main`, descrito en el [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura). | Todos | ✅ |
-| La app consume la API REST | 0 / 10 | Consumo de BackVynils desplegado en la nube por HTTPS, explicado en el README. | Guerel | ✅ |
-| El README permite construir la app | 0 / 5 | [README](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12#readme) actualizado con requisitos, ejecución y APK. | Guerel | ✅ |
-| La app implementa las HU de la iteración | 0 / 5 | HU01 y HU02 en `main`, además de HU03 y HU04. | Juan Diego, Guerel, Hamer y Diego | ✅ |
-| La app no genera errores desde Android L | 0 / 5 | 29 pruebas correctas en API 24, 27 y 37. El `minSdk` es API 24 por [decisión del equipo](Acta-Semana-3#4-decisiones-y-acuerdos), así que no cubre API 21 a 23: falta confirmarlo con el equipo docente. | Hamer | ⚠️ |
-| Cada HU tiene casos automatizados | 2 / 5 | [29 pruebas Espresso](Resultados-de-Pruebas-2026-10-31#inventario-automatizado) en [el repositorio](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/main/app/src/androidTest/java/co/edu/uniandes/vinilos). | Todos | ✅ |
-| Las pruebas E2E se ejecutan con éxito | 0 / 5 | [Resultados](Resultados-de-Pruebas-2026-10-31#resultados): 87 ejecuciones satisfactorias en tres niveles de API. | Guerel | ✅ |
-| Se reportan los resultados; los errores como issues | 0 / 5 | [Informe de resultados](Resultados-de-Pruebas-2026-10-31) publicado. Los defectos están en el informe, pero falta registrarlos como [issues con label `bug`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug). | Guerel y Juan Diego | ⏳ |
+| Criterio | Puntos | Acción y evidencia | Responsable |
+| :--- | :---: | :--- | :--- |
+| El APK está en el repositorio | 0 / 2 | [APK en el release v1.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v1.0.0), generado automáticamente. | Guerel |
+| La versión aparece etiquetada como release | 0 / 2 | [Etiqueta `v1.0.0`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v1.0.0) sobre `main`. | Guerel |
+| El código está en la rama principal | 0 / 2 | HU01 a HU04 integradas de `develop` a `release` y a [`main`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/main). | Guerel |
+| Evidencia de las reuniones de las semanas 3 y 4 | 2 / 4 | Publicar en la wiki las actas de las reuniones y enlazarlas en la bitácora: [semana 3](Acta-Semana-3) y semana 4 (30 de octubre). | Juan Diego y Hamer |
+| Retrospectiva de Inception | 1,5 / 3 | [Rehecha](Inception#-retrospectiva-de-inception) con estrella del equipo, aporte por integrante y decisiones. | Diego |
+| Diseño arquitectónico en la wiki y sus diagramas | 0 / 7 | [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) con diagramas de componentes, paquetes, clases y secuencia. | Guerel |
+| El diseño refleja la implementación y el código es coherente | 0 / 10 | Diseño actualizado con la implementación de HU01 a HU04. | Guerel |
+| La app implementa MVVM, Repository y Service Adapter | 0 / 10 | Código en `main`, descrito en el [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura). | Todos |
+| La app consume la API REST | 0 / 10 | Consumo de BackVynils desplegado en la nube por HTTPS, explicado en el README. | Guerel |
+| El README permite construir la app | 0 / 5 | [README](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12#readme) actualizado con requisitos, ejecución y APK. | Guerel |
+| La app implementa las HU de la iteración | 0 / 5 | HU01 y HU02 en `main`, además de HU03 y HU04. | Juan Diego, Guerel, Hamer y Diego |
+| La app no genera errores desde Android L | 0 / 5 | Ejecutar las pruebas en varias versiones de Android desde el `minSdk` del proyecto, API 24 por [decisión del equipo](Acta-Semana-3#4-decisiones-y-acuerdos), y consultar con el equipo docente el soporte desde Android L. | Hamer |
+| Cada HU tiene casos automatizados | 2 / 5 | [29 pruebas Espresso](Resultados-de-Pruebas-2026-10-31#inventario-automatizado) en [el repositorio](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/main/app/src/androidTest/java/co/edu/uniandes/vinilos). | Todos |
+| Las pruebas E2E se ejecutan con éxito | 0 / 5 | [Resultados](Resultados-de-Pruebas-2026-10-31#resultados): 87 ejecuciones satisfactorias en tres niveles de API. | Guerel |
+| Se reportan los resultados; los errores como issues | 0 / 5 | Publicar el [informe de resultados](Resultados-de-Pruebas-2026-10-31) y registrar los defectos como [issues con label `bug`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug). | Guerel y Juan Diego |
 
 <a id="retrospectiva"></a>
 
