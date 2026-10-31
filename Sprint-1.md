@@ -108,40 +108,31 @@ Retroalimentación del avance de la primera semana del sprint (revisión del cor
 
 ## 🔁 Retrospectiva
 
-**Método:** estrella de mar (*starfish*), el mismo de [Inception](Inception#-retrospectiva-de-inception), ahora con seguimiento de las decisiones anteriores.
+**Método:** estrella de mar (*starfish*), el mismo de [Inception](Inception#-retrospectiva-de-inception).
 
 **Participantes:** Diego Buitrago · Guerel García · Hamer Patarroyo · Juan Diego Bolaños.
 
 **Fuentes:** reunión de la semana 4 (30 de octubre de 2026), retroalimentación del avance, Pull Requests y release v1.0.0. Corte: 31 de octubre de 2026.
 
-**Valoración del equipo:** el sprint terminó con lo planeado integrado y probado, pero el trabajo se concentró al final. En el avance el código no estaba en `main`, y eso explica la nota de 25,5. La lección del sprint es la que nos dejó el tutor: **no dejar todo para lo último.**
-
-### 🔎 ¿Cumplimos lo que decidimos en Inception?
-
-| Decisión de Inception | Resultado | Qué pasó |
-| :--- | :---: | :--- |
-| Revisar la rúbrica antes de cada corte | ⚠️ Parcial | Se revisó después del avance, en la reunión del 30 de octubre. |
-| Probar el prototipo antes de publicarlo | ✅ Cumplida | El recorrido se validó antes de cerrar Inception. |
-| Configurar la protección de ramas y *Squash and merge* | ❌ No cumplida | Las ramas siguen sin protección y el repositorio permite otros tipos de merge. |
-| Mantener el tablero y los issues al día | ❌ No cumplida | Al 31 de octubre las tarjetas del Sprint 1 siguen en TO-DO. |
-| Registrar la evidencia de cada reunión | ⚠️ Parcial | La semana 3 está publicada; la semana 4 está pendiente. |
+**Valoración del equipo:** el sprint terminó con lo planeado integrado y probado, pero el trabajo se concentró al final. En el avance el código no estaba en `main`, y eso explica la nota de 25,5. La lección del sprint es la que nos dejó el tutor: **no dejar todo para lo último.** La prioridad para el Sprint 2 es **estar más pendientes de la gestión y la asignación de tareas en el backlog.**
 
 ### ⭐ Estrella del equipo
 
 | Eje | Qué concluimos | Lo planteó |
 | :--- | :--- | :--- |
-| 🟢 **Seguir haciendo** | Escribir las pruebas Espresso junto con cada HU. | Juan Diego |
-| 🟢 **Seguir haciendo** | Mantener una arquitectura común: nadie tuvo que cambiarla al construir su HU. | Hamer y Diego |
-| 🟢 **Seguir haciendo** | Definir la estrategia de pruebas al inicio del sprint: fue lo mejor evaluado del avance. | Diego |
-| 🔵 **Empezar** | Llevar a `main` con etiqueta lo integrado antes de cada corte, no solo al final. | Diego |
-| 🔵 **Empezar** | Reportar cada defecto como issue en cuanto aparece. | Juan Diego |
-| 🔵 **Empezar** | Aprobar cada Pull Request por un compañero antes de integrarlo. | Equipo |
-| 🔴 **Dejar de hacer** | Dejar la integración, el APK y la documentación para el último día. | Tutor y equipo |
-| 🔴 **Dejar de hacer** | Empezar una tarea sin confirmar antes a quién le corresponde. | Juan Diego |
-| 🟣 **Hacer más** | Documentar mientras se desarrolla: arquitectura y estrategia al ritmo del código. | Diego |
-| 🟣 **Hacer más** | Probar el flujo completo entre historias, no solo cada pantalla. | Guerel |
-| 🟠 **Hacer menos** | Concentrar el cierre en una sola persona. | Equipo |
-| 🟠 **Hacer menos** | Cambiar lo acordado sin actualizar el tablero ni la wiki. | Diego |
+| 🟢 **Keep doing** | Escribir las pruebas Espresso junto con cada HU. | Juan Diego |
+| 🟢 **Keep doing** | Mantener una arquitectura común: nadie tuvo que cambiarla al construir su HU. | Hamer y Diego |
+| 🟢 **Keep doing** | Definir la estrategia de pruebas al inicio del sprint: fue lo mejor evaluado del avance. | Diego |
+| 🔵 **Start** | Llevar a `main` con etiqueta lo integrado antes de cada corte, no solo al final. | Diego |
+| 🔵 **Start** | Reportar cada defecto como issue en cuanto aparece. | Juan Diego |
+| 🔵 **Start** | Aprobar cada Pull Request por un compañero antes de integrarlo. | Equipo |
+| 🔴 **Stop** | Dejar la integración, el APK y la documentación para el último día. | Tutor y equipo |
+| 🔴 **Stop** | Empezar una tarea sin confirmar antes a quién le corresponde. | Juan Diego |
+| 🟣 **More of** | **Prioridad:** estar más pendientes de la gestión y la asignación de tareas en el backlog. | Diego |
+| 🟣 **More of** | Documentar mientras se desarrolla: arquitectura y estrategia al ritmo del código. | Diego |
+| 🟣 **More of** | Probar el flujo completo entre historias, no solo cada pantalla. | Guerel |
+| 🟠 **Less of** | Concentrar el cierre en una sola persona. | Equipo |
+| 🟠 **Less of** | Cambiar lo acordado sin actualizar el tablero ni la wiki. | Diego |
 
 ### 👥 Aporte de cada integrante
 
@@ -156,11 +147,12 @@ Retroalimentación del avance de la primera semana del sprint (revisión del cor
 
 | Decisión | Responsable | Fecha | Cómo se verifica |
 | :--- | :--- | :---: | :--- |
+| **Prioridad:** revisar la asignación y el estado de las tareas del backlog en cada reunión de los lunes; ninguna tarea sin responsable real ni con el estado desactualizado. | Diego lidera; todos mueven sus tarjetas | Semanal | Tablero y backlog al día. |
+| Revisar los entregables contra la rúbrica antes de cada corte. | Diego | 6 nov. | Lista revisada en la reunión previa al avance. |
 | Tener en `main` un release etiquetado con lo integrado antes del avance. | Por definir el 2 de noviembre | 8 nov. | Etiqueta y APK en GitHub. |
 | Abrir el PR de cada HU antes del fin de semana del cierre. | Autor de cada HU | 12 nov. | Fecha del PR. |
 | Aprobar cada PR por un compañero e integrarlo con *Squash and merge*. | Hamer y Guerel configuran; todos cumplen | 2 nov. | Reglas del repositorio y revisiones en cada PR. |
 | Reportar los defectos como issues con label `bug`. | Quien encuentre el defecto | Continuo | Issues enlazados en el informe de resultados. |
-| Mover las tarjetas del tablero en cada reunión de los lunes. | Todos | Semanal | Estado del tablero. |
 | Publicar el acta de cada reunión en máximo 24 horas. | Encargado de cada acta | Semanal | Bitácora semanal. |
 | Confirmar con el equipo docente el soporte desde Android L. | Hamer | 2 nov. | Respuesta registrada en esta wiki. |
 

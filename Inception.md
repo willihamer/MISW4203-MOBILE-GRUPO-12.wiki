@@ -78,15 +78,15 @@ La retroalimentación corresponde al avance de semana 1. Cada observación qued�
 
 | Eje | Qué concluimos | Lo planteó |
 | :--- | :--- | :--- |
-| 🟢 **Seguir haciendo** | Reunión semanal con acta y compromisos por persona. | Todos |
-| 🟢 **Seguir haciendo** | Dividir cada HU en tareas por capa (diseño, red, repositorio, ViewModel, vista y pruebas). | Diego |
-| 🔵 **Empezar** | Revisar los entregables contra la rúbrica antes de cada corte. | Diego |
-| 🔵 **Empezar** | Probar el prototipo en modo presentación antes de publicarlo. | Juan Diego |
-| 🔴 **Dejar de hacer** | Dejar tareas sin responsable hasta después del primer avance. | Diego |
-| 🔴 **Dejar de hacer** | Publicar secciones de la wiki sin revisarlas contra el árbol de entregables. | Guerel |
-| 🟣 **Hacer más** | Validar que los datos del diseño correspondan con los endpoints de la API. | Hamer |
-| 🟣 **Hacer más** | Repartir el trabajo para que todos participen en el desarrollo. | Hamer |
-| 🟠 **Hacer menos** | Cerrar entregables el último día. | Todos |
+| 🟢 **Keep doing** | Reunión semanal con acta y compromisos por persona. | Todos |
+| 🟢 **Keep doing** | Dividir cada HU en tareas por capa (diseño, red, repositorio, ViewModel, vista y pruebas). | Diego |
+| 🔵 **Start** | Revisar los entregables contra la rúbrica antes de cada corte. | Diego |
+| 🔵 **Start** | Probar el prototipo en modo presentación antes de publicarlo. | Juan Diego |
+| 🔴 **Stop** | Dejar tareas sin responsable hasta después del primer avance. | Diego |
+| 🔴 **Stop** | Publicar secciones de la wiki sin revisarlas contra el árbol de entregables. | Guerel |
+| 🟣 **More of** | Validar que los datos del diseño correspondan con los endpoints de la API. | Hamer |
+| 🟣 **More of** | Repartir el trabajo para que todos participen en el desarrollo. | Hamer |
+| 🟠 **Less of** | Cerrar entregables el último día. | Todos |
 
 ### 👥 Aporte de cada integrante
 
@@ -106,5 +106,3 @@ La retroalimentación corresponde al avance de semana 1. Cada observación qued�
 | Configurar la protección de ramas y *Squash and merge*. | Hamer y Guerel | Configuración del repositorio. |
 | Mantener el tablero y los issues al día. | Todos | Estado de las tarjetas en cada reunión. |
 | Registrar la evidencia de cada reunión semanal. | Encargado de cada acta | Bitácora semanal de la wiki. |
-
-El cumplimiento de estas decisiones se revisa en la [retrospectiva del Sprint 1](Sprint-1#retrospectiva).
