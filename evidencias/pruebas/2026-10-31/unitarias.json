@@ -1,0 +1,136 @@
+[
+  {
+    "suite": "co.edu.uniandes.vinilos.data.network.mapper.MappersTest",
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "cases": [
+      "mapea BandDto a Artist Band",
+      "el detalle de un musico incluye sus albumes",
+      "convierte la fecha con hora del backend en LocalDate",
+      "campos ausentes no rompen el mapeo",
+      "mapea MusicianDto a Artist Musician",
+      "una fecha invalida o ausente da null",
+      "mapeo de artista tolera campos nulos",
+      "mapea el album con genero, sello, anio y artistas",
+      "el detalle de una banda incluye sus albumes e integrantes",
+      "un artista sin albumes ni integrantes queda con listas vacias"
+    ]
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.data.network.NetworkServiceAdapterTest",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "cases": [
+      "cualquier otra falla se traduce a Unknown",
+      "sin conexion se traduce a NoConnection",
+      "un error HTTP se traduce a Server con su codigo",
+      "getMusicians traduce errores de red a AppError",
+      "getBands mapea correctamente la respuesta de la API",
+      "getBands traduce errores de red a AppError",
+      "getMusicians mapea correctamente la respuesta de la API",
+      "el idling resource queda libre despues de cada llamada"
+    ]
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.data.repository.AlbumRepositoryTest",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "cases": [
+      "cache por id evita red y conserva albumes distintos",
+      "forzar refresco actualiza detalle almacenado",
+      "catalogo no reemplaza la consulta completa del detalle"
+    ]
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.data.repository.ArtistRepositoryTest",
+    "tests": 8,
+    "failures": 0,
+    "errors": 0,
+    "cases": [
+      "un artista inexistente propaga el error 404 del servidor",
+      "combina musicos y bandas y los ordena alfabeticamente",
+      "el detalle de un musico se consulta en su endpoint",
+      "usa cache en llamadas consecutivas sin forceRefresh",
+      "el detalle de una banda se consulta en su endpoint con sus integrantes",
+      "el detalle usa cache y reintentar vuelve a consultar la red",
+      "propaga AppError si falla la consulta",
+      "reintentar con forceRefresh vuelve a consultar la red"
+    ]
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ui.album.detail.AlbumDetailViewModelTest",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "cases": [
+      "carga datos y tracks del album solicitado",
+      "sin conexion permite reintentar",
+      "album inexistente muestra mensaje especifico",
+      "album sin tracks mantiene el detalle exitoso"
+    ]
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ui.album.list.AlbumListViewModelTest",
+    "tests": 10,
+    "failures": 0,
+    "errors": 0,
+    "cases": [
+      "sin conexion produce Error con su mensaje",
+      "catalogo vacio produce Empty",
+      "busca por artista sin importar tildes ni mayusculas",
+      "busqueda y genero se combinan",
+      "la segunda carga sin forzar usa la cache",
+      "reintentar fuerza la red y recupera el catalogo",
+      "filtra por genero y vuelve a Todos",
+      "carga el catalogo al crearse",
+      "sin coincidencias da Success con lista vacia y no Empty",
+      "busca por sello discografico"
+    ]
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ui.artist.detail.ArtistDetailViewModelTest",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "cases": [
+      "sin conexion produce Error con su mensaje",
+      "carga el detalle de la banda con sus albumes e integrantes",
+      "un artista inexistente produce el mensaje de no encontrado",
+      "carga el detalle del musico con sus albumes",
+      "reintentar despues de un error carga el artista"
+    ]
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ui.artist.list.ArtistListViewModelTest",
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "cases": [
+      "sin conexion produce Error con su mensaje",
+      "listado vacio produce Empty",
+      "busca por nombre sin importar tildes ni mayusculas",
+      "busqueda y filtro de tipo se combinan",
+      "la segunda carga sin forzar usa la cache",
+      "vuelve a Todos al seleccionar null",
+      "reintentar fuerza la red y recupera los artistas",
+      "carga el listado de artistas al crearse",
+      "sin coincidencias da Success con lista vacia y no Empty",
+      "filtra por tipo musicos",
+      "filtra por tipo bandas"
+    ]
+  },
+  {
+    "suite": "co.edu.uniandes.vinilos.ui.common.AvatarsTest",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "cases": [
+      "iniciales de las dos primeras palabras",
+      "la busqueda ignora tildes y mayusculas",
+      "nombre corto con la inicial del apellido"
+    ]
+  }
+]

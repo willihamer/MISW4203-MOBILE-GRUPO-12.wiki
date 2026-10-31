@@ -24,7 +24,7 @@ Pantallas y recorridos de las historias del sprint: [HU03](Diseno-por-Historia#h
 
 ## Arquitectura
 
-Pendiente de elaboración durante el Sprint 2. Esta sección recogerá el diseño y las decisiones de arquitectura de las historias implementadas, usando como referencia la organización prevista en MVVM, Repository y Service Adapter.
+El [diseño de arquitectura](Diseno-de-Arquitectura) incluye la implementación de HU03 y HU04 y su relación con el catálogo y detalle de álbum. El diseño de las demás historias se incorporará conforme avance el sprint.
 
 <a id="estrategia-de-pruebas"></a>
 
@@ -36,7 +36,7 @@ Pendiente de elaboración durante el Sprint 2. Se documentarán el alcance de la
 
 ## Artefactos de prueba
 
-Pendientes de producción durante el Sprint 2: inventario de casos, scripts de Espresso y reportes de defectos, junto con el análisis de desempeño. Los resultados se vincularán aquí cuando se ejecuten las pruebas.
+Para HU03 y HU04 está disponible el [informe de integración del 31 de octubre de 2026](Resultados-de-Pruebas-2026-10-31), con resultados y evidencias por API. Los artefactos de las demás historias y el análisis de desempeño se incorporarán durante el sprint.
 
 ## Entregables
 

@@ -23,7 +23,7 @@ Pantallas y recorridos de las historias del sprint: [HU01](Diseno-por-Historia#h
 
 ## Arquitectura
 
-Pendiente de elaboración durante el Sprint 1. Esta sección recogerá el diseño y las decisiones de arquitectura de las historias implementadas, usando como referencia la organización prevista en MVVM, Repository y Service Adapter.
+El [diseño de arquitectura](Diseno-de-Arquitectura) documenta MVVM, Repository y Service Adapter con diagramas de clases, paquetes, componentes y secuencia. Incluye la base de HU01 y HU02 y su integración con HU03 y HU04. La revisión del equipo y la integración de la versión siguen pendientes.
 
 <a id="estrategia-de-pruebas"></a>
 
@@ -46,7 +46,7 @@ La estrategia del sprint se enfoca en **pruebas E2E manuales y pruebas E2E autom
 
 ## Artefactos de prueba
 
-Pendientes de producción durante el Sprint 1: inventario de casos, scripts de Espresso y reportes de defectos. Los resultados se vincularán aquí cuando se ejecuten las pruebas.
+El [informe de resultados del 31 de octubre de 2026](Resultados-de-Pruebas-2026-10-31) reúne el inventario automatizado, la trazabilidad con la estrategia, los resultados por API y las evidencias de ejecución. Cubre HU01 y HU02 y los recorridos integrados con HU03 y HU04. Los casos manuales pendientes se distinguen de las pruebas automatizadas ejecutadas.
 
 ## Entregables
 
@@ -54,13 +54,13 @@ Pendientes de producción durante el Sprint 1: inventario de casos, scripts de E
 | :--- | :--- |
 | APK listo para instalar | Pendiente del sprint |
 | README con setup y dependencias | [README](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12#readme) |
-| Documentos de diseño y arquitectura | Pendiente del sprint |
+| Documentos de diseño y arquitectura | [Diseño de arquitectura](Diseno-de-Arquitectura) |
 | Estrategia de pruebas | [Estrategia de pruebas del Sprint 1](Estrategia-de-Pruebas-Sprint-1) |
-| Inventario de pruebas | Pendiente del sprint |
+| Inventario de pruebas | [Inventario automatizado](Resultados-de-Pruebas-2026-10-31#inventario-automatizado) |
 | Scripts de prueba | Pendiente del sprint |
 | Reportes de defectos | Pendiente del sprint |
-| Diseño arquitectónico (MVVM, Repository, Service Adapter) | Pendiente del sprint |
-| Pruebas E2E en Espresso | Pendiente del sprint |
+| Diseño arquitectónico (MVVM, Repository, Service Adapter) | [Diagramas y decisiones](Diseno-de-Arquitectura) |
+| Pruebas E2E en Espresso | [Resultados y evidencias](Resultados-de-Pruebas-2026-10-31#resultados) |
 
 ## Reuniones
 

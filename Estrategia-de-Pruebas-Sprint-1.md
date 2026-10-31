@@ -453,6 +453,8 @@ Cuando se corrige un defecto, el PR lo cierra con `Closes #<n>` y el escenario a
 
 ### 7.2 Reporte de resultados
 
+La [ejecución de integración del 31 de octubre de 2026](Resultados-de-Pruebas-2026-10-31) incluye la trazabilidad de los escenarios de HU01 y HU02, además de comprobaciones de HU03 y HU04. El informe distingue resultados automatizados, evidencias y casos manuales pendientes.
+
 Al cierre del sprint los resultados se publican en la wiki, en la sección de [artefactos de prueba del Sprint 1](Sprint-1#artefactos-de-prueba):
 - **Inventario de pruebas:** cada escenario y caso con su resultado por dispositivo (✅ pasa, ❌ falla con el enlace a su issue).
 - **Resumen:** escenarios ejecutados, porcentaje de éxito por dispositivo y defectos encontrados por severidad y por estado (abiertos o cerrados).

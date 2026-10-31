@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-31",
+  "espresso": [
+    {
+      "api": 24,
+      "tests": 29,
+      "failures": 0,
+      "evidence": "espresso-api24.txt"
+    },
+    {
+      "api": 27,
+      "tests": 29,
+      "failures": 0,
+      "evidence": "espresso-api27.txt"
+    },
+    {
+      "api": 37,
+      "tests": 29,
+      "failures": 0,
+      "evidence": "espresso-api37.txt"
+    }
+  ],
+  "unitTests": 62,
+  "lint": {
+    "errors": 0,
+    "warnings": 37
+  },
+  "apkSha256": "86dabc4ce2159ea19daa76d9cb6e7d8d95c2c2d068f9f67184f14d536971ad88",
+  "testApkSha256": "d5de33f2fbce07af5b95d60eb7b46ee13d87ceabf8b8f207c1599d3fc44735ff"
+}
