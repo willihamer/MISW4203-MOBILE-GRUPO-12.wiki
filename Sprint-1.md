@@ -67,7 +67,7 @@ El [informe de resultados del 31 de octubre de 2026](Resultados-de-Pruebas-2026-
 | Semana | Evidencia (acta o video) |
 | :---: | :--- |
 | 3 | [Acta semana 3](Acta-Semana-3) · [Planeación del sprint](Acta-Semana-3#planeacion-sprint-1) |
-| 4 | Pendiente del sprint |
+| 4 | [Acta semana 4](Acta-Semana-4) · [Revisión de la retroalimentación](Acta-Semana-4#4-revisión-de-la-retroalimentación-del-avance) |
 
 <a id="retroalimentacion"></a>
 
