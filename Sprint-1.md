@@ -23,7 +23,7 @@ Pantallas y recorridos de las historias del sprint: [HU01](Diseno-por-Historia#h
 
 ## Arquitectura
 
-El [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) documenta MVVM, Repository y Service Adapter con diagramas de clases, paquetes, componentes y secuencia. Incluye la base de HU01 y HU02 y su integración con HU03 y HU04. La revisión del equipo y la integración de la versión siguen pendientes.
+El [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) documenta MVVM, Repository y Service Adapter con diagramas de clases, paquetes, componentes y secuencia. Incluye la base de HU01 y HU02 y su integración con HU03 y HU04. Corresponde a la versión publicada en el [release v1.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v1.0.0).
 
 <a id="estrategia-de-pruebas"></a>
 
@@ -91,7 +91,7 @@ Retroalimentación del avance de la primera semana del sprint (revisión del cor
 | El APK está en el repositorio | 0 / 2 | [APK en el release v1.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v1.0.0), generado automáticamente. | Guerel |
 | La versión aparece etiquetada como release | 0 / 2 | [Etiqueta `v1.0.0`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v1.0.0) sobre `main`. | Guerel |
 | El código está en la rama principal | 0 / 2 | HU01 a HU04 integradas de `develop` a `release` y a [`main`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/main). | Guerel |
-| Evidencia de las reuniones de las semanas 3 y 4 | 2 / 4 | Publicar en la wiki las actas de las reuniones y enlazarlas en la bitácora: [semana 3](Acta-Semana-3) y semana 4 (30 de octubre). | Juan Diego y Hamer |
+| Evidencia de las reuniones de las semanas 3 y 4 | 2 / 4 | Actas de las reuniones en la wiki, enlazadas en la [bitácora](Home#-bitácora-semanal): [semana 3](Acta-Semana-3) y [semana 4](Acta-Semana-4). | Juan Diego y Hamer |
 | Retrospectiva de Inception | 1,5 / 3 | [Rehecha](Inception#-retrospectiva-de-inception) con estrella del equipo, aporte por integrante y decisiones. | Diego |
 | Diseño arquitectónico en la wiki y sus diagramas | 0 / 7 | [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) con diagramas de componentes, paquetes, clases y secuencia. | Guerel |
 | El diseño refleja la implementación y el código es coherente | 0 / 10 | Diseño actualizado con la implementación de HU01 a HU04. | Guerel |
@@ -114,7 +114,7 @@ Retroalimentación del avance de la primera semana del sprint (revisión del cor
 
 **Fecha:** 31 de octubre de 2026, 2:00 p. m. (GMT-5).
 
-**Fuentes:** reunión de la semana 4 (30 de octubre de 2026), retroalimentación del avance, Pull Requests y release v1.0.0.
+**Fuentes:** [acta de la semana 4](Acta-Semana-4) (30 de octubre de 2026), retroalimentación del avance, Pull Requests y release v1.0.0.
 
 **Valoración del equipo:** el sprint terminó con lo planeado integrado y probado, pero el trabajo se concentró al final. En el avance el código no estaba en `main`, y eso explica la nota de 25,5. La lección del sprint es la que nos dejó el tutor: **no dejar todo para lo último.** La prioridad para el Sprint 2 es **estar más pendientes de la gestión y la asignación de tareas en el backlog.**
 
