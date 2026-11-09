@@ -1,6 +1,6 @@
 # 🚀 Sprint 2 (semanas 5-6)
 
-**Objetivo:** HU03, HU04 y HU05 (5 HU acumuladas), más análisis de desempeño.
+**Objetivo:** HU05 a HU08 (8 HU acumuladas), más análisis de desempeño.
 
 **Peso en la nota:** 20 % · **Milestone:** Sprint 2 · **Detalle de tareas:** [Backlog de producto](Backlog-de-Producto)
 
@@ -8,23 +8,27 @@
 
 ## Historias de usuario
 
-| ID | Historia | Puntos | Estado |
-| :---: | :--- | :---: | :---: |
-| HU03 | Consultar listado de artistas | 3 | ⬜ |
-| HU04 | Consultar detalle de un artista | 5 | ⬜ |
-| HU05 | Consultar listado de coleccionistas | 3 | ⬜ |
+**Alcance ampliado por la capacidad del equipo.** El plan original del Sprint 2 era HU03, HU04 y HU05. Como el equipo tenía capacidad, HU03 y HU04 se adelantaron y se entregaron en el Sprint 1, en el [release v1.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v1.0.0). Así, el Sprint 2 pudo aumentar su alcance: además de la HU05, adelanta HU06 a HU08 del Sprint 3, con una historia por integrante. El reparto se acordó en el [acta de la semana 5](Acta-Semana-5#4-asignación-de-historias-de-usuario).
+
+| ID | Historia | Puntos | Responsable | Estado |
+| :---: | :--- | :---: | :--- | :---: |
+| HU05 | Consultar listado de coleccionistas | 3 | Guerel García | ✅ |
+| HU06 | Consultar detalle de un coleccionista | 5 | Juan Diego Bolaños | ⬜ |
+| HU07 | Crear un álbum | 8 | Hamer Patarroyo | ⬜ |
+| HU08 | Asociar tracks a un álbum | 5 | Diego Buitrago | ⬜ |
+| | **Total** | **21** | | |
 
 <a id="diseno-de-ui"></a>
 
 ## Diseño de UI
 
-Pantallas y recorridos de las historias del sprint: [HU03](Diseno-por-Historia#hu03) · [HU04](Diseno-por-Historia#hu04) · [HU05](Diseno-por-Historia#hu05). El [prototipo general](Prototipo-UX-UI) reúne los componentes y las transiciones.
+Pantallas y recorridos de las historias del sprint: [HU05](Diseno-por-Historia#hu05) · [HU06](Diseno-por-Historia#hu06) · [HU07](Diseno-por-Historia#hu07) · [HU08](Diseno-por-Historia#hu08). El [prototipo general](Prototipo-UX-UI) reúne los componentes y las transiciones.
 
 <a id="arquitectura"></a>
 
 ## Arquitectura
 
-El [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) incluye la implementación de HU03 y HU04 y su relación con el catálogo y detalle de álbum. También incluye HU05: listado, búsqueda y selección de coleccionistas.
+El [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) incluye HU05: listado, búsqueda y selección de coleccionistas. HU06 a HU08 se documentan al cierre del sprint, con los modelos nuevos. HU03 y HU04 quedaron documentadas en el Sprint 1.
 
 <a id="estrategia-de-pruebas"></a>
 
@@ -36,7 +40,7 @@ El alcance, inventario y criterios de ejecución de HU05 están en [Pruebas de H
 
 ## Artefactos de prueba
 
-Para HU03 y HU04 está disponible el [informe de integración del 31 de octubre de 2026](Resultados-de-Pruebas-2026-10-31), con resultados y evidencias por API. Para HU05, consultar los [resultados del 8 de noviembre de 2026](Resultados-de-Pruebas-2026-11-08). El análisis de desempeño sigue pendiente.
+Para HU05, consultar los [resultados del 8 de noviembre de 2026](Resultados-de-Pruebas-2026-11-08). Los resultados de HU06 a HU08 y el análisis de desempeño siguen pendientes. Las pruebas de HU03 y HU04, entregadas en el Sprint 1, están en el [informe de integración del 31 de octubre de 2026](Resultados-de-Pruebas-2026-10-31).
 
 ## Entregables
 
