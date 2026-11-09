@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="37" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-11-09T01:01:15" hostname="localhost">
+  <testsuite name="co.edu.uniandes.vinilos.AlbumErrorFlowTest" tests="5" failures="0" errors="0" skipped="0" time="12.328" timestamp="2026-11-09T01:01:15" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="muestraCargaMientrasEsperaLaRespuesta" classname="co.edu.uniandes.vinilos.AlbumErrorFlowTest" time="3.087" />
+    <testcase name="detalle404MuestraMensajeSinCerrarLaApp" classname="co.edu.uniandes.vinilos.AlbumErrorFlowTest" time="2.694" />
+    <testcase name="detalleErrorPermiteReintentar" classname="co.edu.uniandes.vinilos.AlbumErrorFlowTest" time="2.438" />
+    <testcase name="catalogoError500PermiteReintentar" classname="co.edu.uniandes.vinilos.AlbumErrorFlowTest" time="1.563" />
+    <testcase name="catalogoVacioMuestraEstadoVacio" classname="co.edu.uniandes.vinilos.AlbumErrorFlowTest" time="2.546" />
+  </testsuite>
+  <testsuite name="co.edu.uniandes.vinilos.HU01AlbumCatalogTest" tests="6" failures="0" errors="0" skipped="0" time="23.872" timestamp="2026-11-09T01:01:15" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="muestraLaBarraDeNavegacionConLasTresPestanas" classname="co.edu.uniandes.vinilos.HU01AlbumCatalogTest" time="11.472" />
+    <testcase name="informaCuandoNingunAlbumCoincide" classname="co.edu.uniandes.vinilos.HU01AlbumCatalogTest" time="2.578" />
+    <testcase name="muestraElCatalogoConNombreArtistaAnioYGenero" classname="co.edu.uniandes.vinilos.HU01AlbumCatalogTest" time="2.194" />
+    <testcase name="buscaPorArtistaSinTildes" classname="co.edu.uniandes.vinilos.HU01AlbumCatalogTest" time="2.726" />
+    <testcase name="filtraPorGenero" classname="co.edu.uniandes.vinilos.HU01AlbumCatalogTest" time="2.419" />
+    <testcase name="recorreLosCuatroAlbumesDelCatalogo" classname="co.edu.uniandes.vinilos.HU01AlbumCatalogTest" time="2.483" />
+  </testsuite>
+  <testsuite name="co.edu.uniandes.vinilos.HU02AlbumDetailTest" tests="6" failures="0" errors="0" skipped="0" time="21.223" timestamp="2026-11-09T01:01:15" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="abrirAlbumDesdeArtistaYVolver" classname="co.edu.uniandes.vinilos.HU02AlbumDetailTest" time="4.782" />
+    <testcase name="abrirArtistaYVolverConservaElAlbum" classname="co.edu.uniandes.vinilos.HU02AlbumDetailTest" time="3.948" />
+    <testcase name="albumSinTracksMuestraMensaje" classname="co.edu.uniandes.vinilos.HU02AlbumDetailTest" time="3.173" />
+    <testcase name="recrearActivityConservaElDetalle" classname="co.edu.uniandes.vinilos.HU02AlbumDetailTest" time="3.154" />
+    <testcase name="cerrarRegresaAlCatalogo" classname="co.edu.uniandes.vinilos.HU02AlbumDetailTest" time="3.143" />
+    <testcase name="muestraInformacionCompletaYTracks" classname="co.edu.uniandes.vinilos.HU02AlbumDetailTest" time="3.023" />
+  </testsuite>
+  <testsuite name="co.edu.uniandes.vinilos.HU03ArtistListTest" tests="5" failures="0" errors="0" skipped="0" time="17.166" timestamp="2026-11-09T01:01:15" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="navegaEntreCatalogoDeAlbumesYArtistas" classname="co.edu.uniandes.vinilos.HU03ArtistListTest" time="3.510" />
+    <testcase name="muestraElListadoDeArtistasConMusicosYBandas" classname="co.edu.uniandes.vinilos.HU03ArtistListTest" time="3.113" />
+    <testcase name="buscaPorNombreDeArtistaSinTildes" classname="co.edu.uniandes.vinilos.HU03ArtistListTest" time="3.348" />
+    <testcase name="informaCuandoNingunArtistaCoincide" classname="co.edu.uniandes.vinilos.HU03ArtistListTest" time="3.434" />
+    <testcase name="filtraPorTipoMusicosYBandas" classname="co.edu.uniandes.vinilos.HU03ArtistListTest" time="3.761" />
+  </testsuite>
+  <testsuite name="co.edu.uniandes.vinilos.HU04ArtistDetailTest" tests="4" failures="0" errors="0" skipped="0" time="17.411" timestamp="2026-11-09T01:01:15" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="muestraElDetalleDeLaBandaConSusAlbumesEIntegrantes" classname="co.edu.uniandes.vinilos.HU04ArtistDetailTest" time="4.039" />
+    <testcase name="elBotonVolverRegresaAlListadoDeArtistas" classname="co.edu.uniandes.vinilos.HU04ArtistDetailTest" time="4.546" />
+    <testcase name="muestraElDetalleDelMusicoConSusAlbumes" classname="co.edu.uniandes.vinilos.HU04ArtistDetailTest" time="4.265" />
+    <testcase name="laTeclaAtrasDelSistemaRegresaAlListadoDeArtistas" classname="co.edu.uniandes.vinilos.HU04ArtistDetailTest" time="4.561" />
+  </testsuite>
+  <testsuite name="co.edu.uniandes.vinilos.HU05CollectorListTest" tests="8" failures="0" errors="0" skipped="0" time="24.279" timestamp="2026-11-09T01:01:15" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="permiteReintentarDespuesDeUnErrorDelServidor" classname="co.edu.uniandes.vinilos.HU05CollectorListTest" time="2.414" />
+    <testcase name="muestraNombresYCorreosDelListado" classname="co.edu.uniandes.vinilos.HU05CollectorListTest" time="1.846" />
+    <testcase name="muestraCargaMientrasEsperaLaRespuesta" classname="co.edu.uniandes.vinilos.HU05CollectorListTest" time="1.871" />
+    <testcase name="informaBusquedaSinResultadosYPermiteOtraConsulta" classname="co.edu.uniandes.vinilos.HU05CollectorListTest" time="2.961" />
+    <testcase name="conservaLaBusquedaAlRecrearLaPantalla" classname="co.edu.uniandes.vinilos.HU05CollectorListTest" time="5.079" />
+    <testcase name="abreElColeccionistaSeleccionadoYConservaBusquedaAlVolver" classname="co.edu.uniandes.vinilos.HU05CollectorListTest" time="3.659" />
+    <testcase name="buscaSinTildesYRecuperaElListadoAlLimpiar" classname="co.edu.uniandes.vinilos.HU05CollectorListTest" time="3.574" />
+    <testcase name="muestraEstadoVacioCuandoNoHayColeccionistas" classname="co.edu.uniandes.vinilos.HU05CollectorListTest" time="2.875" />
+  </testsuite>
+  <testsuite name="co.edu.uniandes.vinilos.ProfileSelectionTest" tests="3" failures="0" errors="0" skipped="0" time="9.821" timestamp="2026-11-09T01:01:15" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elColeccionistaEscogeSuPerfilYContinua" classname="co.edu.uniandes.vinilos.ProfileSelectionTest" time="3.937" />
+    <testcase name="elVisitanteEntraAlCatalogo" classname="co.edu.uniandes.vinilos.ProfileSelectionTest" time="2.832" />
+    <testcase name="elChipDePerfilPermiteCambiarDePerfil" classname="co.edu.uniandes.vinilos.ProfileSelectionTest" time="3.052" />
+  </testsuite>
+</testsuites>

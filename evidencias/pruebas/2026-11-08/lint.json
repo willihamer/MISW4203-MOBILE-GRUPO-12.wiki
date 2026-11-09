@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ObsoleteLintCustomCheck",
+    "severity": "Warning",
+    "message": "Library lint checks reference invalid APIs; these checks **will be skipped**!\n\nLint found an issue registry (`androidx.lifecycle.lint.LifecycleRuntimeIssueRegistry`)\nwhich contains some references to invalid API:\norg.jetbrains.kotlin.asJava.elements.KtLightModifierList#getKotlinOrigin(): org.jetbrains.kotlin.psi.KtModifierList\n(Referenced from androidx/lifecycle/lint/LifecycleWhenChecksKt.class)\n\nTherefore, this lint check library is **not** included\nin analysis. This affects the following lint checks:\n`UnsafeLifecycleWhenUsage`,`RepeatOnLifecycleWrongUsage`\n\nTo use this lint check, upgrade to a more recent version\nof the library.",
+    "file": "lint.jar"
+  },
+  {
+    "id": "UnusedAttribute",
+    "severity": "Warning",
+    "message": "Attribute `accessibilityHeading` is only used in API level 28 and higher (current min is 24)",
+    "file": "app\\src\\main\\res\\layout\\fragment_album_list.xml"
+  },
+  {
+    "id": "UnusedAttribute",
+    "severity": "Warning",
+    "message": "Attribute `accessibilityHeading` is only used in API level 28 and higher (current min is 24)",
+    "file": "app\\src\\main\\res\\layout\\fragment_artist_detail.xml"
+  },
+  {
+    "id": "UnusedAttribute",
+    "severity": "Warning",
+    "message": "Attribute `accessibilityHeading` is only used in API level 28 and higher (current min is 24)",
+    "file": "app\\src\\main\\res\\layout\\fragment_artist_list.xml"
+  },
+  {
+    "id": "UnusedAttribute",
+    "severity": "Warning",
+    "message": "Attribute `accessibilityHeading` is only used in API level 28 and higher (current min is 24)",
+    "file": "app\\src\\main\\res\\layout\\fragment_coming_soon.xml"
+  },
+  {
+    "id": "UnusedAttribute",
+    "severity": "Warning",
+    "message": "Attribute `accessibilityHeading` is only used in API level 28 and higher (current min is 24)",
+    "file": "app\\src\\main\\res\\layout\\sheet_collector_picker.xml"
+  },
+  {
+    "id": "AndroidGradlePluginVersion",
+    "severity": "Warning",
+    "message": "A newer version of com.android.application than 9.5.0 is available: 9.5.1",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "GradleDependency",
+    "severity": "Warning",
+    "message": "A newer version of androidx.core:core-ktx than 1.17.0 is available: 1.19.1",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "GradleDependency",
+    "severity": "Warning",
+    "message": "A newer version of androidx.appcompat:appcompat than 1.7.1 is available: 1.8.0",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "GradleDependency",
+    "severity": "Warning",
+    "message": "A newer version of com.google.android.material:material than 1.13.0 is available: 1.14.0",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "GradleDependency",
+    "severity": "Warning",
+    "message": "A newer version of androidx.constraintlayout:constraintlayout than 2.2.1 is available: 2.2.2",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "GradleDependency",
+    "severity": "Warning",
+    "message": "A newer version of androidx.fragment:fragment-ktx than 1.8.9 is available: 1.9.1",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "GradleDependency",
+    "severity": "Warning",
+    "message": "A newer version of androidx.lifecycle:lifecycle-livedata-ktx than 2.9.4 is available: 2.11.0",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "GradleDependency",
+    "severity": "Warning",
+    "message": "A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.9.4 is available: 2.11.0",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "GradleDependency",
+    "severity": "Warning",
+    "message": "A newer version of androidx.navigation:navigation-fragment-ktx than 2.9.5 is available: 2.10.2",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "GradleDependency",
+    "severity": "Warning",
+    "message": "A newer version of androidx.navigation:navigation-ui-ktx than 2.9.5 is available: 2.10.2",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "NewerVersionAvailable",
+    "severity": "Warning",
+    "message": "A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.10.2 is available: 1.11.0",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "NewerVersionAvailable",
+    "severity": "Warning",
+    "message": "A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-test than 1.10.2 is available: 1.11.0",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "NewerVersionAvailable",
+    "severity": "Warning",
+    "message": "A newer version of com.squareup.retrofit2:converter-gson than 2.11.0 is available: 3.0.0",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "NewerVersionAvailable",
+    "severity": "Warning",
+    "message": "A newer version of com.squareup.retrofit2:retrofit than 2.11.0 is available: 3.0.0",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "NewerVersionAvailable",
+    "severity": "Warning",
+    "message": "A newer version of com.squareup.okhttp3:logging-interceptor than 4.12.0 is available: 5.5.1",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "NewerVersionAvailable",
+    "severity": "Warning",
+    "message": "A newer version of com.squareup.okhttp3:mockwebserver than 4.12.0 is available: 5.5.1",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "NewerVersionAvailable",
+    "severity": "Warning",
+    "message": "A newer version of com.github.bumptech.glide:glide than 4.16.0 is available: 5.0.9",
+    "file": "gradle\\libs.versions.toml"
+  },
+  {
+    "id": "Typos",
+    "severity": "Warning",
+    "message": "\"momento\" is a common misspelling; did you mean \"memento\"?",
+    "file": "app\\src\\main\\res\\values\\strings.xml"
+  },
+  {
+    "id": "UseCompoundDrawables",
+    "severity": "Warning",
+    "message": "This tag and its children can be replaced by one `<TextView/>` and a compound drawable",
+    "file": "app\\src\\main\\res\\layout\\activity_main.xml"
+  },
+  {
+    "id": "UseCompoundDrawables",
+    "severity": "Warning",
+    "message": "This tag and its children can be replaced by one `<TextView/>` and a compound drawable",
+    "file": "app\\src\\main\\res\\layout\\activity_main.xml"
+  },
+  {
+    "id": "UseCompoundDrawables",
+    "severity": "Warning",
+    "message": "This tag and its children can be replaced by one `<TextView/>` and a compound drawable",
+    "file": "app\\src\\main\\res\\layout\\activity_main.xml"
+  },
+  {
+    "id": "DisableBaselineAlignment",
+    "severity": "Warning",
+    "message": "Set `android:baselineAligned=\"false\"` on this element for better performance",
+    "file": "app\\src\\main\\res\\layout\\fragment_collector_list.xml"
+  },
+  {
+    "id": "UnusedResources",
+    "severity": "Warning",
+    "message": "The resource `R.color.vn_primary_light` appears to be unused",
+    "file": "app\\src\\main\\res\\values\\colors.xml"
+  },
+  {
+    "id": "UnusedResources",
+    "severity": "Warning",
+    "message": "The resource `R.color.vn_success` appears to be unused",
+    "file": "app\\src\\main\\res\\values\\colors.xml"
+  },
+  {
+    "id": "UnusedResources",
+    "severity": "Warning",
+    "message": "The resource `R.color.vn_scrim` appears to be unused",
+    "file": "app\\src\\main\\res\\values\\colors.xml"
+  },
+  {
+    "id": "UnusedResources",
+    "severity": "Warning",
+    "message": "The resource `R.string.album_meta` appears to be unused",
+    "file": "app\\src\\main\\res\\values\\strings.xml"
+  },
+  {
+    "id": "UnusedResources",
+    "severity": "Warning",
+    "message": "The resource `R.string.artists_search` appears to be unused",
+    "file": "app\\src\\main\\res\\values\\strings.xml"
+  },
+  {
+    "id": "UnusedResources",
+    "severity": "Warning",
+    "message": "The resource `R.string.error_artists_title` appears to be unused",
+    "file": "app\\src\\main\\res\\values\\strings.xml"
+  },
+  {
+    "id": "UnusedResources",
+    "severity": "Warning",
+    "message": "The resource `R.string.coming_soon_artists` appears to be unused",
+    "file": "app\\src\\main\\res\\values\\strings.xml"
+  },
+  {
+    "id": "UnusedResources",
+    "severity": "Warning",
+    "message": "The resource `R.string.coming_soon_collectors` appears to be unused",
+    "file": "app\\src\\main\\res\\values\\strings.xml"
+  },
+  {
+    "id": "ContentDescription",
+    "severity": "Warning",
+    "message": "Missing `contentDescription` attribute on image",
+    "file": "app\\src\\main\\res\\layout\\fragment_artist_detail.xml"
+  },
+  {
+    "id": "SetTextI18n",
+    "severity": "Warning",
+    "message": "Number formatting does not take into account locale settings. Consider using `String.format` instead.",
+    "file": "app\\src\\main\\java\\co\\edu\\uniandes\\vinilos\\ui\\artist\\detail\\ArtistAlbumAdapter.kt"
+  },
+  {
+    "id": "SetTextI18n",
+    "severity": "Warning",
+    "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+    "file": "app\\src\\main\\java\\co\\edu\\uniandes\\vinilos\\ui\\profile\\CollectorPickerBottomSheet.kt"
+  },
+  {
+    "id": "SetTextI18n",
+    "severity": "Warning",
+    "message": "Do not concatenate text displayed with `setText`. Use resource string with placeholders.",
+    "file": "app\\src\\main\\java\\co\\edu\\uniandes\\vinilos\\ui\\profile\\CollectorPickerBottomSheet.kt"
+  }
+]

@@ -83,7 +83,7 @@ Las acciones de HU09 en adelante que aparecen en algunas capturas son una explor
 
 **Recorrido previsto:** Desde la navegación inferior, abrir P06; seleccionar un coleccionista.
 
-**Componentes:** Listado de coleccionistas y acceso a su detalle.
+**Componentes:** Listado con iniciales, nombre y correo; búsqueda por nombre; estados de carga, vacío, sin coincidencias y error con reintento. Al seleccionar un coleccionista se navega a su detalle y se conserva la búsqueda al regresar.
 
 [Abrir flujo en Figma](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-2&starting-point-node-id=1%3A2) · [Ver criterios y tareas](Backlog-de-Producto)
 

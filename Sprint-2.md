@@ -24,19 +24,19 @@ Pantallas y recorridos de las historias del sprint: [HU03](Diseno-por-Historia#h
 
 ## Arquitectura
 
-El [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) incluye la implementación de HU03 y HU04 y su relación con el catálogo y detalle de álbum. El diseño de las demás historias se incorporará conforme avance el sprint.
+El [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) incluye la implementación de HU03 y HU04 y su relación con el catálogo y detalle de álbum. También incluye HU05: listado, búsqueda y selección de coleccionistas.
 
 <a id="estrategia-de-pruebas"></a>
 
 ## Estrategia de pruebas
 
-Pendiente de elaboración durante el Sprint 2. Se documentarán el alcance de las pruebas, los escenarios de las HU, los dispositivos y versiones de Android, y los criterios de ejecución y resultado.
+El alcance, inventario y criterios de ejecución de HU05 están en [Pruebas de HU05](Pruebas-HU05). La estrategia general del Sprint 2 y el análisis de desempeño siguen pendientes.
 
 <a id="artefactos-de-prueba"></a>
 
 ## Artefactos de prueba
 
-Para HU03 y HU04 está disponible el [informe de integración del 31 de octubre de 2026](Resultados-de-Pruebas-2026-10-31), con resultados y evidencias por API. Los artefactos de las demás historias y el análisis de desempeño se incorporarán durante el sprint.
+Para HU03 y HU04 está disponible el [informe de integración del 31 de octubre de 2026](Resultados-de-Pruebas-2026-10-31), con resultados y evidencias por API. Para HU05, consultar los [resultados del 8 de noviembre de 2026](Resultados-de-Pruebas-2026-11-08). El análisis de desempeño sigue pendiente.
 
 ## Entregables
 

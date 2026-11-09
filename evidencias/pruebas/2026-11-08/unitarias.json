@@ -1,0 +1,72 @@
+[
+  {
+    "name": "co.edu.uniandes.vinilos.data.network.mapper.MappersTest",
+    "tests": "10",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "co.edu.uniandes.vinilos.data.network.NetworkServiceAdapterTest",
+    "tests": "8",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "co.edu.uniandes.vinilos.data.repository.AlbumRepositoryTest",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "co.edu.uniandes.vinilos.data.repository.ArtistRepositoryTest",
+    "tests": "8",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "co.edu.uniandes.vinilos.ui.album.detail.AlbumDetailViewModelTest",
+    "tests": "4",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "co.edu.uniandes.vinilos.ui.album.list.AlbumListViewModelTest",
+    "tests": "10",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "co.edu.uniandes.vinilos.ui.artist.detail.ArtistDetailViewModelTest",
+    "tests": "5",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "co.edu.uniandes.vinilos.ui.artist.list.ArtistListViewModelTest",
+    "tests": "11",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "co.edu.uniandes.vinilos.ui.collector.CollectorViewModelsTest",
+    "tests": "9",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "co.edu.uniandes.vinilos.ui.common.AvatarsTest",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  }
+]
