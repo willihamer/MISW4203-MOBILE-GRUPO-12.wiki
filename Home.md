@@ -48,7 +48,7 @@ Evidencia de las reuniones y documentos producidos cada semana.
 | 2 | Inception | [Acta semana 2](Acta-Semana-2) | [Prototipo UX/UI](Prototipo-UX-UI) · Retrospectiva de [Inception](Inception#-retrospectiva-de-inception) |
 | 3 | Sprint 1 | [Acta semana 3](Acta-Semana-3) | [Planeación del Sprint 1](Acta-Semana-3#planeacion-sprint-1) · [Backlog](Backlog-de-Producto) |
 | 4 | Sprint 1 | [Acta semana 4](Acta-Semana-4) | [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) · [Resultados de integración](Resultados-de-Pruebas-2026-10-31) |
-| 5 | Sprint 2 | - | - |
+| 5 | Sprint 2 | [Acta semana 5](Acta-Semana-5) | [Asignación de HU05 a HU08](Acta-Semana-5#4-asignación-de-historias-de-usuario) · [Pruebas de HU05](Pruebas-HU05) · [Resultados de pruebas](Resultados-de-Pruebas-2026-11-08) |
 | 6 | Sprint 2 | - | - |
 | 7 | Sprint 3 | - | - |
 | 8 | Sprint 3 | - | - |

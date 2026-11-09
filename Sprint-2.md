@@ -56,7 +56,7 @@ Para HU03 y HU04 está disponible el [informe de integración del 31 de octubre 
 
 | Semana | Evidencia (acta o video) |
 | :---: | :--- |
-| 5 | Pendiente del sprint |
+| 5 | [Acta semana 5](Acta-Semana-5) |
 | 6 | Pendiente del sprint |
 
 <a id="retroalimentacion"></a>
