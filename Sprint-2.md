@@ -34,7 +34,7 @@ El [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) incluye HU05: listado,
 
 ## Estrategia de pruebas
 
-La [estrategia de pruebas del Sprint 2](Estrategia-de-Pruebas-Sprint-2) mantiene la del [Sprint 1](Estrategia-de-Pruebas-Sprint-1) y cubre HU01 a HU08: escenarios E2E con Espresso de las historias nuevas, regresión de las anteriores, casos manuales y la descripción del [análisis de desempeño](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño) en dispositivos físicos. El detalle de HU05 está en [Pruebas de HU05](Pruebas-HU05).
+La [estrategia de pruebas del Sprint 2](Estrategia-de-Pruebas-Sprint-2), cubre HU01 a HU08: escenarios E2E con Espresso de las historias nuevas, regresión de las anteriores, casos manuales y la descripción del [análisis de desempeño](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño) en dispositivos físicos. El detalle de HU05 está en [Pruebas de HU05](Pruebas-HU05).
 
 <a id="artefactos-de-prueba"></a>
 
