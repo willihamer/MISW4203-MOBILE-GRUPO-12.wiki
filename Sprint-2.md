@@ -34,7 +34,21 @@ El [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) incluye HU05: listado,
 
 ## Estrategia de pruebas
 
-La [estrategia de pruebas del Sprint 2](Estrategia-de-Pruebas-Sprint-2), cubre HU01 a HU08: escenarios E2E con Espresso de las historias nuevas, regresión de las anteriores, casos manuales y la descripción del [análisis de desempeño](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño) en dispositivos físicos. El detalle de HU05 está en [Pruebas de HU05](Pruebas-HU05).
+La estrategia del sprint mantiene la del [Sprint 1](Estrategia-de-Pruebas-Sprint-1): **pruebas E2E manuales y pruebas E2E automatizadas con Espresso**, ahora para HU01 a HU08. Suma la **regresión** de las historias anteriores y el **análisis de desempeño** en dispositivos físicos. Está documentada en **[Estrategia de pruebas del Sprint 2](Estrategia-de-Pruebas-Sprint-2)**:
+
+| Componente | Dónde verlo |
+| :--- | :--- |
+| Aplicación bajo pruebas, funcionalidades core, diagramas y modelos | [1. Aplicación bajo pruebas](Estrategia-de-Pruebas-Sprint-2#1-aplicación-bajo-pruebas) |
+| Objetivos SMART, duración, jornada, recursos y presupuesto | [2. Contexto](Estrategia-de-Pruebas-Sprint-2#2-contexto-de-la-estrategia-de-pruebas) |
+| Técnicas, niveles y tipos de prueba | [3. TNT](Estrategia-de-Pruebas-Sprint-2#3-tnt-técnicas-niveles-y-tipos-de-pruebas) |
+| Distribución de esfuerzo y cronograma | [4. Distribución de esfuerzo](Estrategia-de-Pruebas-Sprint-2#4-distribución-de-esfuerzo) |
+| Entorno, datos, matriz de dispositivos, elementos de interacción, 60 escenarios automatizados, 11 casos manuales y trazabilidad | [5. Diseño de las pruebas](Estrategia-de-Pruebas-Sprint-2#5-diseño-de-las-pruebas) |
+| Convenciones, ejemplo y ejecución con Espresso | [6. Implementación con Espresso](Estrategia-de-Pruebas-Sprint-2#6-implementación-con-espresso) |
+| Dispositivos, escenarios, métricas, procedimiento y criterios del perfilamiento | [7. Análisis de desempeño](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño) |
+| Reporte de defectos como issues y reporte de resultados | [8. Defectos y resultados](Estrategia-de-Pruebas-Sprint-2#8-gestión-de-defectos-y-reporte-de-resultados) |
+| Riesgos y supuestos | [9. Riesgos](Estrategia-de-Pruebas-Sprint-2#9-riesgos-y-supuestos) |
+
+El inventario y la ejecución de HU05 están en [Pruebas de HU05](Pruebas-HU05).
 
 <a id="artefactos-de-prueba"></a>
 
