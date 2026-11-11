@@ -48,8 +48,6 @@ La estrategia del sprint mantiene la del [Sprint 1](Estrategia-de-Pruebas-Sprint
 | Reporte de defectos como issues y reporte de resultados | [8. Defectos y resultados](Estrategia-de-Pruebas-Sprint-2#8-gestión-de-defectos-y-reporte-de-resultados) |
 | Riesgos y supuestos | [9. Riesgos](Estrategia-de-Pruebas-Sprint-2#9-riesgos-y-supuestos) |
 
-El inventario y la ejecución de HU05 están en [Pruebas de HU05](Pruebas-HU05).
-
 <a id="artefactos-de-prueba"></a>
 
 ## Artefactos de prueba

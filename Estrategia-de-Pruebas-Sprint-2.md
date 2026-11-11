@@ -8,7 +8,7 @@ Estrategia de pruebas continuas de la iteración 2 de **Vinilos móvil**. Mantie
 | **Historias bajo prueba** | **Regresión:** HU01 Catálogo de álbumes · HU02 Detalle de álbum · HU03 Listado de artistas · HU04 Detalle de artista. **Nuevas:** HU05 Listado de coleccionistas · HU06 Detalle de coleccionista · HU07 Crear álbum · HU08 Asociar tracks a un álbum |
 | **Herramientas** | Espresso (`espresso-core`, `espresso-contrib` e *idling resources*) con AndroidX Test y JUnit 4, MockWebServer, pruebas unitarias JVM, Android Lint y Android Studio Profiler |
 | **Responsable de la estrategia** | Diego Buitrago (ver [acta de la semana 5](Acta-Semana-5#6-decisiones-y-acuerdos)) |
-| **Relacionado** | [Estrategia del Sprint 1](Estrategia-de-Pruebas-Sprint-1) · [Backlog](Backlog-de-Producto) · [Diseño por historia](Diseno-por-Historia) · [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) · [Pruebas de HU05](Pruebas-HU05) · [Defectos reportados](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug) |
+| **Relacionado** | [Estrategia del Sprint 1](Estrategia-de-Pruebas-Sprint-1) · [Backlog](Backlog-de-Producto) · [Diseño por historia](Diseno-por-Historia) · [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) · [Defectos reportados](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug) |
 
 **Contenido:** [1. Aplicación bajo pruebas](#1-aplicación-bajo-pruebas) · [2. Contexto](#2-contexto-de-la-estrategia-de-pruebas) · [3. TNT](#3-tnt-técnicas-niveles-y-tipos-de-pruebas) · [4. Distribución de esfuerzo](#4-distribución-de-esfuerzo) · [5. Diseño de las pruebas](#5-diseño-de-las-pruebas) · [6. Implementación con Espresso](#6-implementación-con-espresso) · [7. Análisis de desempeño](#7-análisis-de-desempeño) · [8. Defectos y resultados](#8-gestión-de-defectos-y-reporte-de-resultados) · [9. Riesgos](#9-riesgos-y-supuestos) · [10. Artefactos](#10-artefactos-de-prueba)
 
@@ -187,7 +187,7 @@ La estrategia dura las **2 semanas del Sprint 2** (del 2 al 15 de noviembre de 2
 **Fase 1: preparación y regresión base (semana 5, del 2 al 8 de noviembre)**
 - **Enfoque:** actualizar la estrategia, definir los escenarios y los elementos de interacción de HU05 a HU08, ejecutar la regresión de HU01 a HU04 sobre `develop` como línea base, e implementar las pruebas de las historias que se integren en la semana.
 - **Responsables:** responsable de la estrategia y autores de las historias.
-- **Entregables:** esta estrategia, el inventario de escenarios y las pruebas de HU05 ([Pruebas de HU05](Pruebas-HU05)).
+- **Entregables:** esta estrategia, el inventario de escenarios y las pruebas de las historias integradas en la semana.
 
 **Fase 2: implementación y ejecución (semana 6, del 9 al 12 de noviembre)**
 - **Enfoque:** implementar las pruebas de HU06, HU07 y HU08 en el PR de cada historia, correr la regresión en cada PR, ejecutar los casos manuales y las sesiones exploratorias cruzadas, y perfilar cada historia en los dispositivos físicos.
@@ -426,7 +426,7 @@ Tipo: **P** positivo, **N** negativo, **M** mixto (falla y luego se recupera). D
 | PE-HU04-03 | HU04 | El botón volver regresa al listado de artistas. | P | Real | `HU04ArtistDetailTest.elBotonVolverRegresaAlListadoDeArtistas` |
 | PE-HU04-04 | HU04 | La tecla atrás del sistema regresa al listado de artistas. | P | Real | `HU04ArtistDetailTest.laTeclaAtrasDelSistemaRegresaAlListadoDeArtistas` |
 
-**HU05 Listado de coleccionistas** (detalle en [Pruebas de HU05](Pruebas-HU05))
+**HU05 Listado de coleccionistas**
 
 | ID | Historia | Escenario | Tipo | Datos | Clase · método |
 | :--- | :---: | :--- | :---: | :---: | :--- |
@@ -707,7 +707,7 @@ Cuando se corrige un defecto, el PR lo cierra con `Closes #<n>` y el escenario a
 
 ### 8.2 Reporte de resultados
 
-Los resultados de cada ejecución se publican en la wiki y se enlazan en los [artefactos de prueba del Sprint 2](Sprint-2#artefactos-de-prueba). El primero es el de [resultados del 8 de noviembre de 2026](Resultados-de-Pruebas-2026-11-08), con HU05 y la regresión de las historias anteriores. Cada reporte incluye:
+Los resultados se reportan en conjunto: cada reporte corresponde a una ejecución de la suite completa (HU01 a HU08) sobre la misma versión de la app, no a una historia aislada. Se publican en la wiki y se enlazan en los [artefactos de prueba del Sprint 2](Sprint-2#artefactos-de-prueba). Cada reporte incluye:
 - **Inventario de pruebas:** cada escenario y caso con su resultado por nivel de API (✅ pasa, ❌ falla con el enlace a su issue).
 - **Resumen:** escenarios ejecutados, porcentaje de éxito por dispositivo y defectos por severidad y por estado.
 - **Evidencia de ejecución:** reporte JUnit o HTML de Gradle y capturas.
@@ -737,7 +737,6 @@ Los resultados de cada ejecución se publican en la wiki y se enlazan en los [ar
 | :--- | :--- |
 | Estrategia de pruebas | Esta página |
 | Estrategia del Sprint 1 | [Estrategia de pruebas del Sprint 1](Estrategia-de-Pruebas-Sprint-1) |
-| Inventario y pruebas de HU05 | [Pruebas de HU05](Pruebas-HU05) |
 | Reportes de resultados | [Artefactos de prueba del Sprint 2](Sprint-2#artefactos-de-prueba) |
 | Scripts y casos en Espresso | `app/src/androidTest/java/co/edu/uniandes/vinilos/` en el repositorio |
 | Pruebas unitarias | `app/src/test/java/co/edu/uniandes/vinilos/` en el repositorio |
