@@ -34,7 +34,7 @@ El [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) incluye HU05: listado,
 
 ## Estrategia de pruebas
 
-El alcance, inventario y criterios de ejecución de HU05 están en [Pruebas de HU05](Pruebas-HU05). La estrategia general del Sprint 2 y el análisis de desempeño siguen pendientes.
+La [estrategia de pruebas del Sprint 2](Estrategia-de-Pruebas-Sprint-2) mantiene la del [Sprint 1](Estrategia-de-Pruebas-Sprint-1) y cubre HU01 a HU08: escenarios E2E con Espresso de las historias nuevas, regresión de las anteriores, casos manuales y la descripción del [análisis de desempeño](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño) en dispositivos físicos. El detalle de HU05 está en [Pruebas de HU05](Pruebas-HU05).
 
 <a id="artefactos-de-prueba"></a>
 
@@ -49,7 +49,7 @@ Para HU05, consultar los [resultados del 8 de noviembre de 2026](Resultados-de-P
 | APK listo para instalar | Pendiente del sprint |
 | README con setup y dependencias | [README](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12#readme) |
 | Documentos de diseño y arquitectura | Pendiente del sprint |
-| Estrategia de pruebas | Pendiente del sprint |
+| Estrategia de pruebas | [Estrategia de pruebas del Sprint 2](Estrategia-de-Pruebas-Sprint-2) |
 | Inventario de pruebas | Pendiente del sprint |
 | Scripts de prueba | Pendiente del sprint |
 | Reportes de defectos | Pendiente del sprint |
