@@ -73,7 +73,7 @@ Para HU05, consultar los [resultados del 8 de noviembre de 2026](Resultados-de-P
 | Semana | Evidencia (acta o video) |
 | :---: | :--- |
 | 5 | [Acta semana 5](Acta-Semana-5) |
-| 6 | Pendiente del sprint |
+| 6 | [Acta semana 6](Acta-Semana-6) |
 
 <a id="retroalimentacion"></a>
 
