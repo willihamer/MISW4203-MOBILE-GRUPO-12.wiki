@@ -1,6 +1,6 @@
 # 🚀 Sprint 3 (semanas 7-8)
 
-**Objetivo:** HU06, HU07 y HU08 (8 HU acumuladas), más análisis de desempeño, accesibilidad y pruebas de reconocimiento.
+**Objetivo:** HU09 a HU12 (12 HU acumuladas), más análisis de desempeño, accesibilidad y pruebas de reconocimiento.
 
 **Peso en la nota:** 25 % · **Milestone:** Sprint 3 · **Detalle de tareas:** [Backlog de producto](Backlog-de-Producto)
 
@@ -8,17 +8,21 @@
 
 ## Historias de usuario
 
-| ID | Historia | Puntos | Estado |
-| :---: | :--- | :---: | :---: |
-| HU06 | Consultar detalle de un coleccionista | 5 | ⬜ |
-| HU07 | Crear un álbum | 8 | ⬜ |
-| HU08 | Asociar tracks a un álbum | 5 | ⬜ |
+HU06 a HU08 se adelantaron al [Sprint 2](Sprint-2#historias-de-usuario). El Sprint 3 continúa con las historias del coleccionista; los criterios de aceptación están en el [backlog de producto](Backlog-de-Producto#hu09---comentar-un-álbum).
+
+| ID | Historia | Puntos | Responsable | Tareas |
+| :---: | :--- | :---: | :--- | :--- |
+| HU09 | Comentar un álbum | 5 | Guerel García | [#95 a #100](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=is%3Aissue+label%3AHU09) |
+| HU10 | Agregar artistas favoritos | 3 | Juan Diego Bolaños | [#101 a #106](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=is%3Aissue+label%3AHU10) |
+| HU11 | Agregar álbum a coleccionista | 5 | Hamer Patarroyo | [#107 a #112](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=is%3Aissue+label%3AHU11) |
+| HU12 | Agregar músicos a una banda | 3 | Diego Buitrago | [#113 a #118](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=is%3Aissue+label%3AHU12) |
+| | **Total** | **16** | | |
 
 <a id="diseno-de-ui"></a>
 
 ## Diseño de UI
 
-Pantallas y recorridos de las historias del sprint: [HU06](Diseno-por-Historia#hu06) · [HU07](Diseno-por-Historia#hu07) · [HU08](Diseno-por-Historia#hu08). El [prototipo general](Prototipo-UX-UI) reúne los componentes y las transiciones.
+Las pantallas de HU09 a HU12 se diseñan en la primera tarea de cada historia (HU09-01, HU10-01, HU11-01 y HU12-01) y se agregan a [Diseño por historia](Diseno-por-Historia), siguiendo los componentes del [prototipo general](Prototipo-UX-UI).
 
 <a id="arquitectura"></a>
 

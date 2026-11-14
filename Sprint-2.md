@@ -92,9 +92,33 @@ La iteración pide, para las historias de las iteraciones 1 y 2, evitar los erro
 
 ## 💬 Retroalimentación de Uniandes
 
-| Fecha | Comentario | Acción | Issue |
-| :--- | :--- | :--- | :--- |
-| | | | |
+Retroalimentación del avance del Sprint 2. **Resultado del avance: 66 / 100.**
+
+| Dimensión | Puntos | Comentario del tutor |
+| :--- | :---: | :--- |
+| Prácticas ágiles | 5 / 12 | *Bien!* La retrospectiva cumple los criterios. Faltaban el APK, el release y el código en `main`, y había evidencia de la reunión de una sola semana. |
+| Documentación | 3 / 12 | *No dejen todo para lo último.* Faltaban la gráfica de velocidad, el detalle de las microoptimizaciones y el reporte del perfilamiento: "No vi las gráficas del profiler y el análisis". |
+| Diseño y construcción | 30 / 48 | *Van por buen camino.* ANR, consumo de la API y README con la nota completa. Observaciones sobre UML, interfaces de repositorio, microoptimizaciones y memoria. |
+| Calidad | 28 / 28 | *Van bien!* Estrategia de pruebas, cinco historias, ejecución desde Android L, Espresso y resultados con la nota completa. |
+
+**Causa principal:** en la fecha de revisión, `main` no tenía lo del Sprint 2 ni un release nuevo con su APK, y la wiki aún no documentaba el desempeño (velocidad, microoptimizaciones y perfilamiento). Las observaciones del Sprint 1 sobre Android L, las pruebas E2E y los resultados sí quedaron resueltas: Calidad obtuvo la nota completa.
+
+### Acciones frente a las observaciones
+
+| Criterio | Puntos | Acción y evidencia | Responsable |
+| :--- | :---: | :--- | :--- |
+| El APK está en el repositorio | 0 / 2 | Release del Sprint 2 con el APK que genera la Action del repositorio, en [Releases](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases). | Juan Diego |
+| La versión aparece etiquetada como release | 0 / 2 | Etiqueta del release del Sprint 2 sobre `main` ([TR-14](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/26)). | Juan Diego |
+| El código está en la rama principal | 0 / 2 | Integrar `develop` en `release` y en [`main`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/main) con HU05 a HU08 y las mejoras de desempeño. | Juan Diego |
+| Evidencia de las reuniones de las semanas 5 y 6 | 1 / 2 | Actas de las [semana 5](Acta-Semana-5) y [semana 6](Acta-Semana-6), enlazadas en la [bitácora](Home#-bitácora-semanal). | Juan Diego |
+| La wiki incluye la gráfica de velocidad | 0 / 3 | Gráfica de velocidad y *burndown* de los Sprints 1 y 2, con los datos del [tablero](https://github.com/users/willihamer/projects/5). | Diego |
+| La wiki incluye un detalle de las microoptimizaciones | 0 / 3 | [Microoptimizaciones](Concurrencia-y-Microoptimizaciones#2-microoptimizaciones) y [análisis con Android Lint](Concurrencia-y-Microoptimizaciones#3-análisis-con-android-lint), con los avisos antes y después. | Diego |
+| La wiki incluye un reporte del perfilamiento | 0 / 3 | Gráficas del Android Studio Profiler y su análisis por historia en al menos tres dispositivos, según la [sección 7 de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño). | Juan Diego |
+| Diagramas de clases, paquetes y componentes para 5 HU | 2 / 3 | Diagrama de paquetes en notación UML en el [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura). | Guerel |
+| El código es coherente con el diseño arquitectónico | 4 / 5 | Diagrama de componentes en UML, específico para la app y redactado solo en español. | Guerel |
+| La app implementa MVVM, Repository y Service Adapter | 4 / 5 | Repositorios como interfaz con su implementación, y ViewModels que dependen de la interfaz ([PR #93](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/93)). | Hamer |
+| La app evidencia el uso de microoptimizaciones | 0 / 5 | Correcciones de Lint ([PR #92](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/92)) y microoptimizaciones del capítulo 12 ([PR #94](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/94)), detalladas en [Concurrencia y microoptimizaciones](Concurrencia-y-Microoptimizaciones). | Hamer y Diego |
+| La app evidencia buenas prácticas para el consumo de memoria | 0 / 10 | "Revisen los recursos de caching dados en el curso": aplicar las técnicas de los codelabs de caché, como `LruCache` en los repositorios y `DiskCacheStrategy` en Glide, y documentarlas en la wiki. | Juan Diego |
 
 <a id="retrospectiva"></a>
 

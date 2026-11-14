@@ -10,7 +10,7 @@
 
 | Página | Contenido |
 | :--- | :--- |
-| [Backlog de producto](Backlog-de-Producto) | HU01-HU08, criterios de aceptación, puntos, tareas y asignación a sprints |
+| [Backlog de producto](Backlog-de-Producto) | HU01-HU12, criterios de aceptación, puntos, tareas y asignación a sprints. HU01-HU08 se planearon en Inception; HU09-HU12 se agregaron para el Sprint 3. |
 | [Tablero, milestones y labels](Tablero-Milestones-y-Labels) | Columnas del tablero, milestones con fechas, labels |
 | [Prototipo UX/UI](Prototipo-UX-UI) | Enlace a Figma, inventario de pantallas, componentes y transiciones |
 | [Equipo y acuerdos](Equipo-y-Acuerdos) | Franja de los lunes, reglas de trabajo, GitFlow, DoD |

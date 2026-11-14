@@ -33,8 +33,8 @@ Reunión obligatoria: **lunes, 8:30 p. m. - 9:30 p. m. (GMT-5), Google Meet**. R
 | :--- | :---: | :--- | :---: |
 | 📌 **[Inception](Inception)** | 1-2 | Backlog, planeación, tablero, prototipo UX/UI | ✅ Completo |
 | 🚀 **[Sprint 1](Sprint-1)** | 3-4 | HU01, HU02 + arquitectura base | ✅ Completo |
-| 🚀 **[Sprint 2](Sprint-2)** | 5-6 | HU03, HU04, HU05 + análisis de desempeño | 🟡 En curso |
-| 🚀 **[Sprint 3](Sprint-3)** | 7-8 | HU06, HU07, HU08 + análisis de desempeño, accesibilidad y pruebas de reconocimiento | ⚪ Pendiente |
+| 🚀 **[Sprint 2](Sprint-2)** | 5-6 | HU05 a HU08 + análisis de desempeño | 🟡 En curso |
+| 🚀 **[Sprint 3](Sprint-3)** | 7-8 | HU09 a HU12 + análisis de desempeño, accesibilidad y pruebas de reconocimiento | ⚪ Pendiente |
 
 ---
 
@@ -55,7 +55,7 @@ Evidencia de las reuniones y documentos producidos cada semana.
 
 ---
 
-## 📋 Alcance del MVP
+## 📋 Alcance del proyecto
 
 | ID | Historia de usuario | Rol | Puntos | Sprint |
 | :---: | :--- | :--- | :---: | :---: |
@@ -64,8 +64,12 @@ Evidencia de las reuniones y documentos producidos cada semana.
 | HU03 | Consultar listado de artistas | Visitante | 3 | 2 |
 | HU04 | Consultar detalle de un artista | Visitante | 5 | 2 |
 | HU05 | Consultar listado de coleccionistas | Visitante | 3 | 2 |
-| HU06 | Consultar detalle de un coleccionista | Visitante | 5 | 3 |
-| HU07 | Crear un álbum | Coleccionista | 8 | 3 |
-| HU08 | Asociar tracks a un álbum | Coleccionista | 5 | 3 |
+| HU06 | Consultar detalle de un coleccionista | Visitante | 5 | 2 |
+| HU07 | Crear un álbum | Coleccionista | 8 | 2 |
+| HU08 | Asociar tracks a un álbum | Coleccionista | 5 | 2 |
+| HU09 | Comentar un álbum | Coleccionista | 5 | 3 |
+| HU10 | Agregar artistas favoritos | Coleccionista | 3 | 3 |
+| HU11 | Agregar álbum a coleccionista | Coleccionista | 5 | 3 |
+| HU12 | Agregar músicos a una banda | Coleccionista | 3 | 3 |
 
 Detalle, criterios de aceptación y tareas: **[Backlog de producto](Backlog-de-Producto)**. Pantallas y recorridos: **[Diseño por historia](Diseno-por-Historia)**.

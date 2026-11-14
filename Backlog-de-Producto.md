@@ -1,6 +1,6 @@
 # 📋 Backlog de producto
 
-El MVP comprende las historias **HU01-HU08**. Las HU01-HU06 son del **visitante** y las HU07-HU08 del **coleccionista**. Las historias HU09-HU15 quedan fuera del alcance.
+El alcance comprende las historias **HU01-HU12**. Las HU01-HU06 son del **visitante** y las HU07-HU12 del **coleccionista**. Las historias HU13-HU15 quedan fuera del alcance.
 
 Restricción del curso: **5 HU acumuladas al final del Sprint 2** y **8 HU al final del Sprint 3**.
 
@@ -13,14 +13,18 @@ Restricción del curso: **5 HU acumuladas al final del Sprint 2** y **8 HU al fi
 | HU03 | Consultar listado de artistas | Visitante | 3 | 2 | Hamer | `GET /musicians`, `GET /bands` |
 | HU04 | Consultar detalle de un artista | Visitante | 5 | 2 | Diego | `GET /musicians/{id}`, `GET /bands/{id}` |
 | HU05 | Consultar listado de coleccionistas | Visitante | 3 | 2 | Guerel | `GET /collectors` |
-| HU06 | Consultar detalle de un coleccionista | Visitante | 5 | 3 | Juan Diego | `GET /collectors/{id}`, `GET /collectors/{id}/albums` |
-| HU07 | Crear un álbum | Coleccionista | 8 | 3 | Hamer | `POST /albums` |
-| HU08 | Asociar tracks a un álbum | Coleccionista | 5 | 3 | Diego | `POST /albums/{id}/tracks` |
-| | **Total** | | **39** | | | |
+| HU06 | Consultar detalle de un coleccionista | Visitante | 5 | 2 | Juan Diego | `GET /collectors/{id}`, `GET /collectors/{id}/albums` |
+| HU07 | Crear un álbum | Coleccionista | 8 | 2 | Hamer | `POST /albums` |
+| HU08 | Asociar tracks a un álbum | Coleccionista | 5 | 2 | Diego | `POST /albums/{id}/tracks` |
+| HU09 | Comentar un álbum | Coleccionista | 5 | 3 | Guerel | `POST /albums/{id}/comments` |
+| HU10 | Agregar artistas favoritos | Coleccionista | 3 | 3 | Juan Diego | `POST /collectors/{id}/musicians/{id}`, `POST /collectors/{id}/bands/{id}` |
+| HU11 | Agregar álbum a coleccionista | Coleccionista | 5 | 3 | Hamer | `POST /collectors/{id}/albums/{id}` |
+| HU12 | Agregar músicos a una banda | Coleccionista | 3 | 3 | Diego | `POST /bands/{id}/musicians/{id}` |
+| | **Total** | | **55** | | | |
 
-**Por sprint:** Sprint 1 = 10 pts (+ arquitectura base) · Sprint 2 = 11 pts · Sprint 3 = 18 pts.
+**Por sprint:** Sprint 1 = 10 pts (+ arquitectura base) · Sprint 2 = 29 pts · Sprint 3 = 16 pts. HU03 y HU04 se entregaron en el release del Sprint 1; HU06 a HU08 se adelantaron al Sprint 2.
 
-> La estimación se hizo en puntos de historia (escala Fibonacci). Las HU de escritura (HU07, HU08) pesan más porque incluyen formularios, validaciones y manejo de errores del servidor.
+> La estimación se hizo en puntos de historia (escala Fibonacci). Las HU de escritura pesan más porque incluyen formularios, validaciones y manejo de errores del servidor: HU07 tiene el formulario más grande (8); HU08, HU09 y HU11 tienen formularios cortos (5); HU10 y HU12 son una acción sobre un artista ya existente (3).
 
 ---
 
@@ -118,6 +122,46 @@ Criterios de aceptación:
 - Al guardar con éxito, el track aparece en el detalle del álbum.
 - La opción solo está disponible en modo coleccionista.
 
+### HU09 - Comentar un álbum
+
+**Como** coleccionista **quiero** comentar un álbum **para** dar a conocer mi opinión.
+
+Criterios de aceptación:
+- Desde el detalle del álbum se abre un formulario con el comentario y una calificación de 1 a 5; ambos son obligatorios.
+- El comentario se registra a nombre del coleccionista con el que se ingresó a la app.
+- Al guardar con éxito, el comentario aparece en el detalle del álbum con su calificación.
+- La opción solo está disponible en modo coleccionista.
+
+### HU10 - Agregar artistas favoritos
+
+**Como** coleccionista **quiero** agregar mis artistas favoritos **para** que los demás usuarios conozcan mis gustos musicales.
+
+Criterios de aceptación:
+- Desde el detalle de un artista, el coleccionista puede marcarlo como favorito; funciona para músicos y para bandas.
+- Al agregarlo con éxito, el artista aparece entre los favoritos del detalle del coleccionista (HU06).
+- Si el artista ya es favorito, se indica y no se vuelve a agregar.
+- La opción solo está disponible en modo coleccionista.
+
+### HU11 - Agregar álbum a coleccionista
+
+**Como** coleccionista **quiero** agregar un álbum **para** poder venderlo o intercambiarlo.
+
+Criterios de aceptación:
+- Desde el detalle del álbum se abre un formulario con el precio y el estado (activo o inactivo); ambos son obligatorios y el precio debe ser un número mayor que cero.
+- Al guardar con éxito, el álbum aparece en la colección del coleccionista (HU06).
+- Si el álbum ya está en su colección, se informa y no se vuelve a agregar.
+- La opción solo está disponible en modo coleccionista.
+
+### HU12 - Agregar músicos a una banda
+
+**Como** coleccionista **quiero** agregar músicos a una banda **para** actualizar su información.
+
+Criterios de aceptación:
+- Desde el detalle de una banda se abre la lista de músicos para escoger uno.
+- La lista no incluye a los músicos que ya pertenecen a la banda.
+- Al agregarlo con éxito, el músico aparece entre los integrantes de la banda (HU04).
+- La opción solo está disponible en modo coleccionista.
+
 ---
 
 ## Tareas por historia
@@ -211,14 +255,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | HU05-05 | Fragment y `RecyclerView` de coleccionistas | Vista | Guerel |
 | HU05-06 | Pruebas E2E en Espresso e inventario | Pruebas | Guerel |
 
-### Transversales (Sprint 3)
-
-| ID | Tarea | Capa | Responsable |
-| :--- | :--- | :--- | :--- |
-| TR-22 | Retrospectiva del Sprint 3 y cierre de la wiki (entregables, actas de las semanas 7 y 8, retroalimentación) | Documentación | Diego |
-| TR-18 | Release del Sprint 3, con README, arquitectura, estrategia de pruebas, reporte de defectos y APK | Pruebas | Juan Diego |
-
-### HU06 - Detalle de coleccionista (Sprint 3)
+### HU06 - Detalle de coleccionista (Sprint 2)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
@@ -229,7 +266,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | HU06-05 | Fragment de detalle (artistas favoritos y álbumes) | Vista | Juan Diego |
 | HU06-06 | Pruebas E2E en Espresso e inventario | Pruebas | Juan Diego |
 
-### HU07 - Crear álbum (Sprint 3)
+### HU07 - Crear álbum (Sprint 2)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
@@ -240,7 +277,7 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | HU07-05 | Fragment del formulario (selector de fecha y listas de género y sello) | Vista | Hamer |
 | HU07-06 | Pruebas E2E en Espresso e inventario | Pruebas | Hamer |
 
-### HU08 - Asociar tracks (Sprint 3)
+### HU08 - Asociar tracks (Sprint 2)
 
 | ID | Tarea | Capa | Responsable |
 | :--- | :--- | :--- | :--- |
@@ -250,3 +287,54 @@ Cada tarea es un **issue** en el tablero, con milestone, labels y responsable. T
 | HU08-04 | `AddTrackViewModel` con validación de duración | ViewModel | Diego |
 | HU08-05 | Fragment del formulario de track | Vista | Diego |
 | HU08-06 | Pruebas E2E en Espresso e inventario | Pruebas | Diego |
+
+### Transversales (Sprint 3)
+
+| ID | Tarea | Capa | Responsable |
+| :--- | :--- | :--- | :--- |
+| TR-22 | Retrospectiva del Sprint 3 y cierre de la wiki (entregables, actas de las semanas 7 y 8, retroalimentación) | Documentación | Diego |
+| TR-18 | Release del Sprint 3, con README, arquitectura, estrategia de pruebas, reporte de defectos y APK | Pruebas | Juan Diego |
+
+### HU09 - Comentar un álbum (Sprint 3)
+
+| ID | Tarea | Capa | Responsable |
+| :--- | :--- | :--- | :--- |
+| HU09-01 | Diseño del formulario de comentario y de la lista de comentarios del álbum | Diseño | Guerel |
+| HU09-02 | Modelo `Comment` y servicio `POST /albums/{id}/comments` | Red | Guerel |
+| HU09-03 | Creación de comentario en `AlbumRepository` y actualización del detalle | Repositorio | Guerel |
+| HU09-04 | `AddCommentViewModel` con validación de comentario y calificación | ViewModel | Guerel |
+| HU09-05 | Formulario de comentario desde el detalle del álbum y lista de comentarios | Vista | Guerel |
+| HU09-06 | Pruebas E2E en Espresso e inventario | Pruebas | Guerel |
+
+### HU10 - Agregar artistas favoritos (Sprint 3)
+
+| ID | Tarea | Capa | Responsable |
+| :--- | :--- | :--- | :--- |
+| HU10-01 | Diseño de la acción para marcar un artista como favorito | Diseño | Juan Diego |
+| HU10-02 | Servicios `POST /collectors/{id}/musicians/{id}` y `POST /collectors/{id}/bands/{id}` | Red | Juan Diego |
+| HU10-03 | Agregar favorito en `CollectorRepository` y actualizar el detalle del coleccionista | Repositorio | Juan Diego |
+| HU10-04 | Estado de favorito en el ViewModel del detalle de artista | ViewModel | Juan Diego |
+| HU10-05 | Botón de favorito en el detalle de artista | Vista | Juan Diego |
+| HU10-06 | Pruebas E2E en Espresso e inventario | Pruebas | Juan Diego |
+
+### HU11 - Agregar álbum a coleccionista (Sprint 3)
+
+| ID | Tarea | Capa | Responsable |
+| :--- | :--- | :--- | :--- |
+| HU11-01 | Diseño del formulario para agregar un álbum a la colección | Diseño | Hamer |
+| HU11-02 | Servicio `POST /collectors/{id}/albums/{id}` | Red | Hamer |
+| HU11-03 | Agregar álbum en `CollectorRepository` y actualizar la colección | Repositorio | Hamer |
+| HU11-04 | `AddCollectorAlbumViewModel` con validación de precio y estado | ViewModel | Hamer |
+| HU11-05 | Formulario de precio y estado desde el detalle del álbum | Vista | Hamer |
+| HU11-06 | Pruebas E2E en Espresso e inventario | Pruebas | Hamer |
+
+### HU12 - Agregar músicos a una banda (Sprint 3)
+
+| ID | Tarea | Capa | Responsable |
+| :--- | :--- | :--- | :--- |
+| HU12-01 | Diseño del selector de músicos de una banda | Diseño | Diego |
+| HU12-02 | Servicio `POST /bands/{id}/musicians/{id}` | Red | Diego |
+| HU12-03 | Agregar integrante en `ArtistRepository` y actualizar el detalle de la banda | Repositorio | Diego |
+| HU12-04 | `AddBandMemberViewModel` con los músicos disponibles | ViewModel | Diego |
+| HU12-05 | Selector de músicos desde el detalle de la banda | Vista | Diego |
+| HU12-06 | Pruebas E2E en Espresso e inventario | Pruebas | Diego |
