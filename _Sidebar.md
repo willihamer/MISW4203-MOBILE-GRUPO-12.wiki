@@ -38,6 +38,8 @@
 - [Arquitectura](Sprint-2#arquitectura)
 - [Estrategia de pruebas](Sprint-2#estrategia-de-pruebas)
 - [Artefactos de prueba](Sprint-2#artefactos-de-prueba)
+- [Desempeño](Sprint-2#desempeno)
+- [Concurrencia y microoptimizaciones](Concurrencia-y-Microoptimizaciones)
 - [Entregables y APK](Sprint-2#entregables)
 - [Reuniones](Sprint-2#reuniones)
 - [Retroalimentación](Sprint-2#retroalimentacion)
