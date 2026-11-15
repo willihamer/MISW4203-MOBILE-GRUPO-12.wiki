@@ -4,11 +4,11 @@ Vinilos utiliza Kotlin, Fragments, layouts XML y componentes de Android Jetpack.
 
 ## 1. Alcance
 
-El diseño comprende HU01–HU05: catálogo y detalle de álbumes, listado y detalle de artistas y listado de coleccionistas. Incluye las vistas de componentes, paquetes y clases, así como la construcción de objetos y el manejo del estado de pantalla.
+El diseño comprende HU01-HU05: catálogo y detalle de álbumes, listado y detalle de artistas y listado de coleccionistas. Incluye las vistas de componentes, paquetes y clases, así como la construcción de objetos y el manejo del estado de pantalla.
 
 ## 2. Notación y reglas de lectura
 
-Se emplea la notación de [OMG UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/). Esta tabla resume los símbolos usados:
+Se emplea la notación UML 2.5.1. Esta tabla resume los símbolos usados:
 
 | Elemento | Representación y significado |
 | --- | --- |
@@ -75,7 +75,7 @@ En todas las filas, el acceso HTTP atraviesa la implementación del repositorio,
 
 ## 6. Clases por funcionalidad
 
-### 6.1 Álbumes — HU01 y HU02
+### 6.1 Álbumes - HU01 y HU02
 
 ![03. Clases de álbumes](https://raw.githubusercontent.com/wiki/willihamer/MISW4203-MOBILE-GRUPO-12/images/arquitectura-sprint-2/03.png)
 
@@ -85,7 +85,7 @@ AlbumListViewModel administra búsqueda y género seleccionado. Precalcula clave
 
 Las asociaciones apuntan a las referencias que conserva cada instancia: Fragment → ViewModel, ViewModel → contrato, implementación → adaptador, adaptador → API. La realización conecta AlbumRepositoryImpl con AlbumRepository.
 
-### 6.2 Artistas — HU03 y HU04
+### 6.2 Artistas - HU03 y HU04
 
 ![04. Clases de artistas](https://raw.githubusercontent.com/wiki/willihamer/MISW4203-MOBILE-GRUPO-12/images/arquitectura-sprint-2/04.png)
 
@@ -93,7 +93,7 @@ ArtistListViewModel administra la consulta y ArtistType seleccionado. ArtistRepo
 
 El detalle requiere `artistId` y `artistType`; el tipo decide qué recurso se consulta. La clave de caché es el par `(ArtistType, Int)`, porque músicos y bandas pueden tener identificadores numéricos iguales. ArtistDetailFragment representa los álbumes y, para una banda, sus integrantes, mediante adaptadores específicos.
 
-### 6.3 Coleccionistas — HU05
+### 6.3 Coleccionistas - HU05
 
 ![05. Clases de coleccionistas](https://raw.githubusercontent.com/wiki/willihamer/MISW4203-MOBILE-GRUPO-12/images/arquitectura-sprint-2/05.png)
 
@@ -128,11 +128,3 @@ ProfileViewModel permite compartir el perfil entre pantallas; ProfileRepositoryI
 ### Caché y actualización
 
 Los repositorios conservan listados y detalles en memoria durante la ejecución. `forceRefresh` permite consultar de nuevo la API. Esta caché se pierde al finalizar el proceso y actualmente carece de expiración temporal y límite configurable de entradas.
-
-## 9. Referencias
-
-- [Diagramas editables en Lucidchart](https://lucid.app/lucidchart/8d85b7f2-3270-4d79-9b3e-0573fef96ecd/edit).
-- [Trazabilidad de arquitectura y enlaces al código](Trazabilidad-de-Arquitectura).
-- [OMG UML 2.5.1](https://www.omg.org/spec/UML/2.5.1/).
-- [Guía de arquitectura de aplicaciones Android](https://developer.android.com/jetpack/guide?hl=es-419).
-- [MVVM, Repository y Service Adapter](https://thesoftwaredesignlab.github.io/SE4MACodelabs/repository-service-adapter-kotlin/index.html#0).
