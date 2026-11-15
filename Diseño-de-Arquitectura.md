@@ -6,46 +6,19 @@ Vinilos utiliza Kotlin, Fragments, layouts XML y componentes de Android Jetpack.
 
 El diseño comprende HU01-HU05: catálogo y detalle de álbumes, listado y detalle de artistas y listado de coleccionistas. Incluye las vistas de componentes, paquetes y clases, así como la construcción de objetos y el manejo del estado de pantalla.
 
-## 2. Notación y reglas de lectura
-
-Se emplea la notación UML 2.5.1. Esta tabla resume los símbolos usados:
-
-| Elemento | Representación y significado |
-| --- | --- |
-| Componente | Rectángulo con icono UML; unidad modular con responsabilidad definida. |
-| Paquete | Rectángulo con pestaña; agrupa elementos por espacio de nombres. |
-| Clase | Compartimentos de nombre, atributos y operaciones. |
-| Interfaz en clases | Clasificador marcado `«interface»`; especifica un contrato. |
-| Interfaz proporcionada | Círculo conectado al componente que implementa el contrato. |
-| Interfaz requerida | Semicírculo conectado al componente que necesita el contrato. |
-| Ensamblaje de interfaces | Unión del círculo y el semicírculo mediante conexión continua; muestra que el contrato requerido se satisface. Conexión sin punta de flecha. |
-| Dependencia | Línea discontinua y flecha abierta del cliente al proveedor. |
-| Asociación navegable | Línea continua y flecha abierta hacia el objeto referenciado. |
-| Generalización | Línea continua y triángulo hueco hacia la superclase. |
-| Realización | Línea discontinua y triángulo hueco hacia la interfaz implementada. |
-| Multiplicidad | `1`: uno; `0..1`: opcional; `0..*`: colección posiblemente vacía. |
-| Miembro | `+` público; `−` privado; `/` propiedad derivada. |
-| Comentario | Nota con esquina doblada; enlace discontinuo sin flecha. |
-
-**Convenciones del proyecto.** Los tipos conservan la sintaxis Kotlin para que puedan compararse con el código: `List<T>`, `LiveData<T>` y `T?`. Las anotaciones entre llaves, como `{sealed}`, `{data class}`, `{data object}` y `{suspend}`, expresan características de Kotlin. Los colores ayudan a distinguir responsabilidades y no añaden semántica UML.
-
-Las flechas expresan relaciones estructurales. Las multiplicidades indican cuántos objetos pueden referenciarse en el extremo de destino.
-
-## 3. Vista de componentes
+## 2. Vista de componentes
 
 ![Diagrama de componentes](https://raw.githubusercontent.com/wiki/willihamer/MISW4203-MOBILE-GRUPO-12/images/arquitectura-sprint-2/01.png)
 
-La capa UI reúne los Fragments, los layouts XML y los ViewModels. Los Fragments capturan las acciones del usuario y observan el estado publicado mediante LiveData. Los ViewModels gestionan las consultas y el estado de cada pantalla. La capa de datos agrupa los repositorios, los modelos y el acceso a la API REST.
+La capa UI reúne los Fragments, los layouts XML y los ViewModels. Los Fragments capturan las acciones del usuario y observan el estado publicado mediante LiveData. Los ViewModels gestionan las consultas y el estado de cada pantalla. La capa de datos agrupa los repositorios, los modelos y el acceso a la API REST. Las vistas presentan estados de carga, contenido y error con reintento.
 
-Los ViewModels requieren los contratos AlbumRepository, ArtistRepository y CollectorRepository, proporcionados por sus implementaciones. Los repositorios mantienen una caché en memoria y utilizan NetworkServiceAdapter para consultar la red. El adaptador transforma DTO en modelos y traduce los errores; requiere VinilosApi, cuya implementación genera Retrofit para comunicarse con BackVynils.
+Los ViewModels requieren los contratos AlbumRepository, ArtistRepository y CollectorRepository, proporcionados por sus implementaciones. Los repositorios mantienen una caché en memoria y utilizan NetworkServiceAdapter para consultar la red. El adaptador transforma DTO en modelos y traduce los errores; requiere VinilosApi, cuya implementación genera Retrofit para comunicarse con BackVynils. El adaptador conserva la cancelación de corrutinas y los repositorios ejecutan las consultas fuera del hilo principal.
 
-**Notación.** El rectángulo con icono representa un componente. El círculo indica una interfaz proporcionada y el semicírculo una interfaz requerida; su unión representa un ensamblaje. Las flechas discontinuas señalan dependencias del componente que utiliza al que proporciona la funcionalidad.
-
-## 4. Vista de paquetes
+## 3. Vista de paquetes
 
 ![02. Paquetes UML](https://raw.githubusercontent.com/wiki/willihamer/MISW4203-MOBILE-GRUPO-12/images/arquitectura-sprint-2/02.png)
 
-El espacio de nombres base es `co.edu.uniandes.vinilos`.
+El espacio de nombres base es `co.edu.uniandes.vinilos`. `MainActivity` aloja el grafo de navegación y `ui.profile` conserva la selección de visitante o coleccionista.
 
 | Paquete | Contenido representativo |
 | --- | --- |
@@ -61,7 +34,7 @@ Las dependencias corresponden a las importaciones entre paquetes. Por ejemplo, `
 
 Dentro de UI, las funcionalidades utilizan `ui.common`, mientras ViewModelFactory conoce sus ViewModels. Esta colaboración genera dependencias en ambos sentidos entre esos subpaquetes.
 
-## 5. Cobertura de historias de usuario
+## 4. Cobertura de historias de usuario
 
 | HU | Funcionalidad | Pantalla y ViewModel | Contrato y método principal | Recurso de red | Láminas |
 | --- | --- | --- | --- | --- | --- |
@@ -73,19 +46,17 @@ Dentro de UI, las funcionalidades utilizan `ui.common`, mientras ViewModelFactor
 
 En todas las filas, el acceso HTTP atraviesa la implementación del repositorio, NetworkServiceAdapter y VinilosApi.
 
-## 6. Clases por funcionalidad
+## 5. Clases por funcionalidad
 
-### 6.1 Álbumes - HU01 y HU02
+### 5.1 Álbumes - HU01 y HU02
 
 ![03. Clases de álbumes](https://raw.githubusercontent.com/wiki/willihamer/MISW4203-MOBILE-GRUPO-12/images/arquitectura-sprint-2/03.png)
 
 AlbumListFragment y AlbumDetailFragment mantienen referencias a sus ViewModels y observan el estado con `viewLifecycleOwner`. Los ViewModels heredan de `androidx.lifecycle.ViewModel`, reciben AlbumRepository y publican estados tipados para una lista o un álbum.
 
-AlbumListViewModel administra búsqueda y género seleccionado. Precalcula claves de búsqueda sobre nombre, sello y artistas. El detalle recibe `albumId` mediante SavedStateHandle. AlbumRepositoryImpl conserva cachés separadas para el catálogo y los detalles; `forceRefresh` permite omitir la caché. La propiedad `isCatalogCacheValid` y `refreshIfInvalidated()` coordinan la recarga del catálogo cuando este se invalida. `refreshFromCache()` del detalle reutiliza el método del repositorio, que puede consultar la red si no existe un dato almacenado.
+AlbumListViewModel administra búsqueda y género seleccionado. Precalcula claves de búsqueda sobre nombre, sello y artistas. El detalle recibe `albumId` mediante SavedStateHandle. AlbumRepositoryImpl conserva cachés separadas para el catálogo y los detalles. Una respuesta resumida del catálogo conserva su ámbito y el detalle consulta la información completa con pistas; `forceRefresh` permite omitir la caché. La propiedad `isCatalogCacheValid` y `refreshIfInvalidated()` coordinan la recarga del catálogo cuando este se invalida. `refreshFromCache()` del detalle reutiliza el método del repositorio, que puede consultar la red si no existe un dato almacenado.
 
-Las asociaciones apuntan a las referencias que conserva cada instancia: Fragment → ViewModel, ViewModel → contrato, implementación → adaptador, adaptador → API. La realización conecta AlbumRepositoryImpl con AlbumRepository.
-
-### 6.2 Artistas - HU03 y HU04
+### 5.2 Artistas - HU03 y HU04
 
 ![04. Clases de artistas](https://raw.githubusercontent.com/wiki/willihamer/MISW4203-MOBILE-GRUPO-12/images/arquitectura-sprint-2/04.png)
 
@@ -93,7 +64,7 @@ ArtistListViewModel administra la consulta y ArtistType seleccionado. ArtistRepo
 
 El detalle requiere `artistId` y `artistType`; el tipo decide qué recurso se consulta. La clave de caché es el par `(ArtistType, Int)`, porque músicos y bandas pueden tener identificadores numéricos iguales. ArtistDetailFragment representa los álbumes y, para una banda, sus integrantes, mediante adaptadores específicos.
 
-### 6.3 Coleccionistas - HU05
+### 5.3 Coleccionistas - HU05
 
 ![05. Clases de coleccionistas](https://raw.githubusercontent.com/wiki/willihamer/MISW4203-MOBILE-GRUPO-12/images/arquitectura-sprint-2/05.png)
 
@@ -101,9 +72,7 @@ CollectorListViewModel carga el listado y guarda la consulta en SavedStateHandle
 
 La navegación existente conduce a CollectorDetailFragment y CollectorDetailViewModel. Este último obtiene `collectorId`, solicita `getCollectors(forceRefresh)` y selecciona el elemento con ese identificador. Si no lo encuentra, publica un error. La consulta de detalle reutiliza el listado. Collector contiene la identificación y los datos de contacto.
 
-Las tres vistas omiten constructores sintéticos, accesores generados, callbacks de Android y métodos ajenos al alcance. Los tipos de los atributos y las operaciones seleccionadas se conservan; las asociaciones explican las referencias principales.
-
-## 7. Modelo de dominio
+## 6. Modelo de dominio
 
 ![06. Modelo de dominio](https://raw.githubusercontent.com/wiki/willihamer/MISW4203-MOBILE-GRUPO-12/images/arquitectura-sprint-2/06.png)
 
@@ -111,9 +80,9 @@ Album referencia cero o más Performer y Track. Su Genre es opcional y `releaseY
 
 Artist es una clase sellada con las especializaciones Artist.Musician y Artist.Band. Ambas heredan los atributos comunes y la colección de álbumes. Band incorpora una colección de Musician. ArtistType identifica MUSICIAN o BAND. Performer representa la información reducida de un intérprete que llega dentro de un álbum; no hereda de Artist.
 
-Las listas justifican multiplicidad `0..*` en el destino y los tipos anulables justifican `0..1`. Collector contiene propiedades escalares de identificación y contacto.
+Collector contiene propiedades escalares de identificación y contacto.
 
-## 8. Construcción de objetos y estado de pantalla
+## 7. Construcción de objetos y estado de pantalla
 
 ![07. Construcción y estado](https://raw.githubusercontent.com/wiki/willihamer/MISW4203-MOBILE-GRUPO-12/images/arquitectura-sprint-2/07.png)
 
@@ -121,10 +90,79 @@ VinilosApplication crea AppContainer en `onCreate()`. AppContainer construye OkH
 
 ViewModelFactory implementa ViewModelProvider.Factory. Recibe los contratos de repositorio y ofrece un constructor auxiliar que los extrae de AppContainer. Su variante de `create` con CreationExtras produce SavedStateHandle para los ViewModels que lo requieren. Esta es inyección manual por constructor.
 
-UiState es una interfaz sellada con cuatro variantes: Loading, Empty, Success<T> y Error. Error contiene un identificador de recurso de texto. Los ViewModels mantienen MutableLiveData internamente y exponen LiveData para observación. Las variantes realizan la interfaz; la lámina utiliza triángulos huecos con líneas discontinuas.
+UiState es una interfaz sellada con cuatro variantes: Loading, Empty, Success<T> y Error. Error contiene un identificador de recurso de texto. Los ViewModels mantienen MutableLiveData internamente y exponen LiveData para observación.
 
 ProfileViewModel permite compartir el perfil entre pantallas; ProfileRepositoryImpl usa SharedPreferences. La selección del perfil se conserva entre sesiones.
 
 ### Caché y actualización
 
 Los repositorios conservan listados y detalles en memoria durante la ejecución. `forceRefresh` permite consultar de nuevo la API. Esta caché se pierde al finalizar el proceso y actualmente carece de expiración temporal y límite configurable de entradas.
+
+## 8. Consulta y navegación del detalle
+
+```mermaid
+sequenceDiagram
+    actor Usuario
+    participant Vista as AlbumDetailFragment
+    participant VM as AlbumDetailViewModel
+    participant Repo as AlbumRepository
+    participant Red as NetworkServiceAdapter
+    Usuario->>Vista: Abrir álbum desde catálogo o artista
+    Vista->>VM: albumId mediante SavedStateHandle
+    VM->>Vista: UiState.Loading
+    VM->>Repo: getAlbum(id)
+    alt Detalle en caché
+        Repo-->>VM: Album
+    else Consulta al servidor
+        Repo->>Red: getAlbum(id)
+        Red-->>Repo: Album o AppError
+        Repo-->>VM: Resultado
+    end
+    VM-->>Vista: Success o Error
+    Usuario->>Vista: Cerrar / atrás
+    Vista-->>Usuario: Pantalla de origen
+```
+
+El detalle tiene aspecto de sheet y desplazamiento vertical, siguiendo P03 del prototipo. Se implementa como Fragment para preservar la pila catálogo → álbum → artista y artista → álbum. Las fechas se interpretan como fecha de calendario, sin conversión horaria que altere el día.
+
+## 9. Listado y selección de coleccionistas
+
+`CollectorListFragment` presenta P06 mediante un `RecyclerView` con `ListAdapter`: iniciales, nombre, correo y acceso al coleccionista. Reutiliza el chip de perfil, los avatares y los estados de carga, vacío y error de la aplicación.
+
+`CollectorListViewModel` filtra por nombre sin distinguir mayúsculas ni tildes. La consulta se guarda en `SavedStateHandle`; volver del detalle o recrear la pantalla conserva el filtro. Una respuesta vacía del servidor se diferencia de una búsqueda sin coincidencias. El reintento fuerza la consulta a red.
+
+`CollectorRepository`, `NetworkServiceAdapter`, `CollectorDto` y `Collector` son los componentes compartidos con la selección de perfil. La caché mantiene la respuesta de `GET /collectors` en memoria; la búsqueda no realiza consultas adicionales.
+
+```mermaid
+sequenceDiagram
+    actor Usuario
+    participant Lista as CollectorListFragment
+    participant VM as CollectorListViewModel
+    participant Repo as CollectorRepository
+    participant Red as NetworkServiceAdapter
+    participant Detalle as CollectorDetailFragment
+    participant VMDetalle as CollectorDetailViewModel
+    Usuario->>Lista: Abrir Coleccionistas
+    Lista->>VM: Observar estado
+    VM->>Repo: getCollectors()
+    alt Sin caché
+        Repo->>Red: GET /collectors
+        Red-->>Repo: List<Collector> o AppError
+    end
+    Repo-->>VM: Resultado
+    VM-->>Lista: Contenido, vacío o error
+    Usuario->>Lista: Buscar por nombre
+    Lista->>VM: onQueryChanged(text)
+    VM-->>Lista: Lista filtrada
+    Usuario->>Lista: Seleccionar coleccionista
+    Lista->>Detalle: collectorId
+    Detalle->>VMDetalle: Observar estado del coleccionista
+    VMDetalle->>Repo: getCollectors()
+    Repo-->>VMDetalle: Listado de coleccionistas
+    VMDetalle->>VMDetalle: Seleccionar collectorId
+    VMDetalle-->>Detalle: Nombre y correo
+    Usuario->>Detalle: Volver
+    Detalle-->>Lista: Listado y búsqueda conservados
+```
+
+La navegación entrega `collectorId` a `CollectorDetailViewModel` mediante `SavedStateHandle`. El destino muestra nombre y correo y permite regresar al listado. Si el proceso perdió la caché, vuelve a consultar el listado y busca el mismo identificador; si ya no existe, muestra un error.
