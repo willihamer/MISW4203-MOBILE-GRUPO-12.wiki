@@ -50,6 +50,16 @@ Los dos dispositivos difieren en versión de Android (9 y 17), en fabricante, en
 
 ![CPU y memoria por historia en el Huawei Y9 2019](images/perfilamiento/huawei-y9-2019-cpu-memoria.svg)
 
+**Android Studio Profiler (*View Live Telemetry*) de la misma sesión.** El Profiler empezó unos 15 s antes que el video, así que sus tiempos van 15 s por delante de los de la tabla.
+
+![Línea de tiempo del Android Studio Profiler en el Huawei Y9 2019](images/perfilamiento/huawei-y9-2019-profiler-timeline.png)
+
+Cómo leer la captura:
+- **Arriba:** `MainActivity` activa durante toda la sesión, y cada círculo es un toque del usuario.
+- **LIVE_CPU:** la línea punteada es el número de hilos de la app. Se estabiliza tras la primera carga y no crece con la navegación: no se quedan hilos abiertos.
+- **MEMORY:** la memoria apilada por tipo (Java, nativa, gráficos, código y otros) se mantiene por debajo de 256 MB toda la sesión.
+- **Papeleras:** cada ícono es una recolección de basura, seguida de una caída de la memoria. Coinciden con la salida de los detalles en HU06 y HU07, alrededor de 1:50 y 2:35 en el Profiler, y con el cierre de la sesión. La memoria se libera al salir de las pantallas y no crece de forma sostenida.
+
 | Historia | Tramo del video | CPU promedio | CPU máxima | Memoria al entrar | Memoria al salir | Memoria máxima |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
 | HU01 | 0:05–0:25 | 40 % | 83 % | 133 MB | 176 MB | 177 MB |
