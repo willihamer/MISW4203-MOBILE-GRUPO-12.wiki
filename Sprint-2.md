@@ -52,7 +52,7 @@ La estrategia del sprint mantiene la del [Sprint 1](Estrategia-de-Pruebas-Sprint
 
 ## Artefactos de prueba
 
-Para HU05, consultar los [resultados del 8 de noviembre de 2026](Resultados-de-Pruebas-2026-11-08). Los resultados de HU06 a HU08 y el análisis de desempeño siguen pendientes. Las pruebas de HU03 y HU04, entregadas en el Sprint 1, están en el [informe de integración del 31 de octubre de 2026](Resultados-de-Pruebas-2026-10-31).
+Para HU05, consultar los [resultados del 8 de noviembre de 2026](Resultados-de-Pruebas-2026-11-08). La suite completa de HU01 a HU08 (57 pruebas E2E con Espresso y 108 unitarias, 0 fallos) se ejecutó para el [release v2.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v2.0.0), y el análisis de desempeño está en [Perfilamiento del Sprint 2](Perfilamiento-Sprint-2). Las pruebas de HU03 y HU04, entregadas en el Sprint 1, están en el [informe de integración del 31 de octubre de 2026](Resultados-de-Pruebas-2026-10-31).
 
 <a id="desempeno"></a>
 
