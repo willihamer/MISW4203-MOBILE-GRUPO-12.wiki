@@ -140,7 +140,7 @@ El primer intento, con la letra del sistema al 130 %, no se pudo completar: el e
 
 La tabla y la gráfica son de una segunda sesión con la letra al 85 %, sin cambiar el tamaño de letra durante el recorrido. Al pasar de HU02 a HU04 la memoria baja de 253 a 222 MB, y los picos de CPU coinciden con la carga de portadas y con guardar el álbum.
 
-**Android Studio Profiler (*View Live Telemetry*)** en el Moto g41, entre 1:43 y 2:12 de la sesión. Exportación completa: [moto-g41-profiler-live-view.asdb](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/wiki/evidencias/perfilamiento/moto-g41-profiler-live-view.asdb).
+**Android Studio Profiler (*View Live Telemetry*)** en el Moto g41, entre 1:43 y 2:12 de la sesión. Exportaciones completas: [primera sesión](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/wiki/evidencias/perfilamiento/moto-g41-profiler-live-view.asdb) y [segunda sesión](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/wiki/evidencias/perfilamiento/moto-g41-profiler-live-view-sesion-2.asdb), la de la gráfica.
 
 ![Línea de tiempo del Android Studio Profiler en el Moto g41](images/perfilamiento/moto-g41-profiler-timeline.png)
 
