@@ -128,6 +128,18 @@ En este recorrido, HU03 y HU04, y HU05 y HU06, se hicieron seguidas y en pocos s
 
 El primer intento, con la letra del sistema al 130 %, no se pudo completar: el encabezado del catálogo ocupaba toda la pantalla y tapaba los álbumes ([#123](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/123)). La sesión medida se hizo con la letra al 85 % y con el Android Studio Profiler conectado.
 
+![CPU y memoria por historia en el Moto g41](images/perfilamiento/moto-g41-cpu-memoria.svg)
+
+| Historia | Tramo del video | CPU promedio | CPU máxima | Memoria al entrar | Memoria al salir | Memoria máxima |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| HU01 y HU02 | 0:00–0:32 | 37 % | 99 % | 171 MB | 253 MB | 253 MB |
+| HU03 y HU04 | 0:32–0:44 | 40 % | 76 % | 243 MB | 222 MB | 243 MB |
+| HU05 y HU06 | 0:44–1:04 | 36 % | 65 % | 229 MB | 253 MB | 253 MB |
+| HU07 | 1:04–1:46 | 31 % | 111 % | 257 MB | 257 MB | 280 MB |
+| HU08 | 1:46–1:53 | 19 % | 120 % | 272 MB | 262 MB | 272 MB |
+
+La tabla y la gráfica son de una segunda sesión con la letra al 85 %, sin cambiar el tamaño de letra durante el recorrido. Al pasar de HU02 a HU04 la memoria baja de 253 a 222 MB, y los picos de CPU coinciden con la carga de portadas y con guardar el álbum.
+
 **Android Studio Profiler (*View Live Telemetry*)** en el Moto g41, entre 1:43 y 2:12 de la sesión. Exportación completa: [moto-g41-profiler-live-view.asdb](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/wiki/evidencias/perfilamiento/moto-g41-profiler-live-view.asdb).
 
 ![Línea de tiempo del Android Studio Profiler en el Moto g41](images/perfilamiento/moto-g41-profiler-timeline.png)
@@ -148,7 +160,7 @@ En este tramo la memoria apilada se mantiene plana, por debajo de 160 MB, y el n
 - **Arranque:** es el más rápido de los tres teléfonos.
 - **Memoria:** termina la sesión con la memoria total más baja de los tres (120 MB).
 - **Fluidez:** el 66 % de cuadros lentos supera el umbral de 50 %. La medición se hizo con el Profiler y el grabador de pantalla corriendo a la vez, que consumen GPU y CPU en un procesador de gama media (Helio G85) con pantalla 1080 × 2400. Se debe repetir sin las dos herramientas para confirmar si la app cumple el umbral en este teléfono.
-- **Muestreo continuo:** el de CPU y memoria se interrumpió al cambiar el tamaño de letra, porque Android reinicia la app. Por eso este teléfono no tiene la gráfica de muestreo, y sus datos son los del Profiler, `meminfo` y `gfxinfo`.
+- **Muestreo continuo:** en la primera sesión se interrumpió al cambiar el tamaño de letra, porque Android reinicia la app. Por eso se repitió el recorrido sin cambiar la letra; esa segunda sesión es la de la gráfica.
 
 ### 3.4 Emulador Medium Phone API 37
 
