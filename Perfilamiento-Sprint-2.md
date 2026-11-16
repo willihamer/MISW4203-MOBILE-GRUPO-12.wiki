@@ -43,6 +43,7 @@ Se perfiló en **tres teléfonos físicos** de fabricantes y versiones de Androi
 **Videos de las sesiones:**
 - [Huawei Y9 2019](https://youtu.be/OUs7CQbDo-w)
 - [Honor X5d](https://youtube.com/shorts/pBzmK_bjrtw)
+- [Moto g41](https://youtube.com/shorts/gZlmY3Od-TE)
 - [Emulador API 37](https://youtube.com/shorts/uL6xzqBjqj0)
 
 ## 3. Resultados por dispositivo
