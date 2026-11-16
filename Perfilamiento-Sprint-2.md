@@ -38,6 +38,8 @@ Los dos dispositivos difieren en versión de Android (9 y 17), en fabricante, en
 5. El **arranque en frío** se midió con `adb shell am start -W` tres veces, forzando el cierre de la app antes de cada medición.
 6. Las **peticiones HTTP** se contaron en el registro de OkHttp del APK de depuración, para verificar la caché.
 
+**Sesión del Android Studio Profiler en el Huawei:** [huawei-y9-2019-profiler-live-view.asdb](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/wiki/evidencias/perfilamiento/huawei-y9-2019-profiler-live-view.asdb). Es la exportación de *View Live Telemetry* del mismo recorrido del video, con CPU, memoria, recolección de basura, hilos y red. Se abre en Android Studio desde Profiler → *Past Recordings* → importar.
+
 **Videos de las sesiones:**
 - [Huawei Y9 2019](https://youtu.be/OUs7CQbDo-w)
 - [Emulador API 37](https://youtube.com/shorts/uL6xzqBjqj0)
