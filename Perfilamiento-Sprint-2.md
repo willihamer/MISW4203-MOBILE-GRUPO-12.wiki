@@ -193,7 +193,7 @@ La prueba real en el Huawei, con la letra del sistema al 130 %, encontró cuatro
 
 | Issue | Defecto | Severidad |
 | :--- | :--- | :--- |
-| [#123](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/123) | Los títulos de las pantallas principales se parten a mitad de palabra | Baja |
+| [#123](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/123) | Los títulos de las pantallas principales se parten a mitad de palabra (Huawei y Honor) | Media |
 | [#124](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/124) | Textos recortados: "Nuevo álbum" y la pestaña "Coleccionistas" | Baja |
 | [#125](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/125) | Enter en la descripción agrega líneas vacías y no cierra el teclado | Baja |
 | [#126](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/126) | El teclado tapa el campo de descripción | Media |
