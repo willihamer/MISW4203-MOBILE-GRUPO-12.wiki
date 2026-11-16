@@ -73,6 +73,12 @@ Pendientes de producción durante el Sprint 3: inventario de casos, scripts de E
 | :--- | :--- | :--- | :--- |
 | | | | |
 
+<a id="velocidad"></a>
+
+## 📈 Velocidad del equipo
+
+La gráfica de avance del tablero y la reflexión de la estimación del Sprint 3 se publican al cierre del sprint, con la misma estructura del [Sprint 1](Sprint-1#velocidad) y el [Sprint 2](Sprint-2#velocidad).
+
 <a id="retrospectiva"></a>
 
 ## 🔁 Retrospectiva

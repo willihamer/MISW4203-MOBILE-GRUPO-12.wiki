@@ -104,6 +104,37 @@ Retroalimentación del avance de la primera semana del sprint (revisión del cor
 | Las pruebas E2E se ejecutan con éxito | 0 / 5 | [Resultados](Resultados-de-Pruebas-2026-10-31#resultados): 87 ejecuciones satisfactorias en tres niveles de API. | Guerel |
 | Se reportan los resultados; los errores como issues | 0 / 5 | Publicar el [informe de resultados](Resultados-de-Pruebas-2026-10-31) y registrar los defectos como [issues con label `bug`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug). | Guerel y Juan Diego |
 
+<a id="velocidad"></a>
+
+## 📈 Velocidad del equipo
+
+Las gráficas salen de los *insights* del [tablero del proyecto](https://github.com/users/willihamer/projects/5) y cuentan tareas (issues). En la gráfica por tiempo, la línea morada es el trabajo **completado** y la verde el total de tareas, con las **abiertas** en su etiqueta; la distancia entre las dos es el trabajo pendiente, que es lo que muestra un *burndown*. La gráfica por sprint acumula las tareas completadas al cierre de cada milestone.
+
+**Por tiempo** (12 al 31 de octubre de 2026):
+
+<img src="images/velocidad/sprint-1-por-tiempo.png" width="640" alt="Gráfica de avance del tablero del 12 al 31 de octubre: 65 tareas en total; 5 completadas el 18 de octubre, 10 el 30 y 23 el 31">
+
+**Por sprint** (tareas completadas acumuladas):
+
+<img src="images/velocidad/sprint-1-por-sprint.png" width="420" alt="Tareas completadas acumuladas: 5 en Inception y 20 en el Sprint 1">
+
+### Lectura de las gráficas
+
+- El tablero arrancó con **65 tareas**: las de Inception y las de las 8 historias del MVP, repartidas en tres sprints.
+- Las 5 tareas de Inception se cerraron el 18 de octubre. Las del Sprint 1 se cerraron casi todas el **30 y el 31 de octubre**, al final del sprint: la línea morada sube en escalón y no de forma gradual.
+- El Sprint 1 cerró sus **20 tareas**.
+
+### Reflexión de la estimación
+
+| | Planeado | Real |
+| :--- | :--- | :--- |
+| Historias | HU01 y HU02 ([planeación](Acta-Semana-3#planeacion-sprint-1)) | HU01, HU02, HU03 y HU04 en el [release v1.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v1.0.0) |
+| Puntos de historia | 10 | 18 |
+
+- **La estimación fue conservadora.** Con una sola historia por integrante, el equipo entregó casi el doble de puntos de los planeados: HU03 y HU04, previstas para el Sprint 2, se adelantaron y salieron en el mismo release.
+- **El ritmo no fue parejo.** El trabajo se concentró en los últimos dos días, y en el avance el código todavía no estaba en `main`. Por eso la nota del avance fue baja aunque al final se entregó más de lo planeado, y de ahí la lección de la [retrospectiva](#retrospectiva): no dejar todo para lo último.
+- **Consecuencia para la planeación:** la velocidad real del equipo era mayor a la estimada. Esto llevó a ampliar el alcance en el [Sprint 2](Sprint-2#velocidad).
+
 <a id="retrospectiva"></a>
 
 ## 🔁 Retrospectiva

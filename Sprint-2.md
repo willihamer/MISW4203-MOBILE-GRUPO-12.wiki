@@ -121,6 +121,51 @@ Retroalimentación del avance del Sprint 2. **Resultado del avance: 66 / 100.**
 | La app evidencia el uso de microoptimizaciones | 0 / 5 | Correcciones de Lint ([PR #92](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/92)) y microoptimizaciones del capítulo 12 ([PR #94](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/94)), detalladas en [Concurrencia y microoptimizaciones](Concurrencia-y-Microoptimizaciones). | Hamer y Diego |
 | La app evidencia buenas prácticas para el consumo de memoria | 0 / 10 | "Revisen los recursos de caching dados en el curso": aplicar las técnicas de los codelabs de caché, como `LruCache` en los repositorios y `DiskCacheStrategy` en Glide, y documentarlas en la wiki. Hecho en el [PR #120](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/120) y documentado en [Buenas prácticas de memoria](Buenas-Practicas-de-Memoria). | Juan Diego |
 
+<a id="velocidad"></a>
+
+## 📈 Velocidad del equipo
+
+Las gráficas salen de los *insights* del [tablero del proyecto](https://github.com/users/willihamer/projects/5) y cuentan tareas (issues). En la gráfica por tiempo, la línea morada es el trabajo **completado** y la verde el total de tareas, con las **abiertas** en su etiqueta; la distancia entre las dos es el trabajo pendiente, que es lo que muestra un *burndown*. La gráfica por sprint acumula las tareas completadas al cierre de cada milestone.
+
+**Por tiempo** (12 de octubre al 16 de noviembre de 2026):
+
+<img src="images/velocidad/sprint-2-por-tiempo.png" width="760" alt="Gráfica de avance del tablero del 12 de octubre al 16 de noviembre: completadas 29 el 3 de noviembre, 35 el 11, 36 el 14 y 63 el 16; las tareas abiertas suben de 30 a 54 el 14 de noviembre">
+
+**Por sprint** (tareas completadas acumuladas):
+
+<img src="images/velocidad/sprint-2-por-sprint.png" width="560" alt="Tareas completadas acumuladas: 5 en Inception, 20 en el Sprint 1 y 38 en el Sprint 2">
+
+### Lectura de las gráficas
+
+- El Sprint 2 cerró sus **38 tareas**: las de HU03 a HU08 y las transversales del sprint. HU03 y HU04 están en este milestone aunque se entregaron en el release del Sprint 1.
+- Del 3 al 14 de noviembre la línea morada casi no sube, aunque en ese tiempo se integraron HU05 a HU08 en `develop`. Las tarjetas se movieron a *Done* el 16 de noviembre, al cerrar el sprint. **El tablero no reflejó el avance real día a día**, y por eso la [retrospectiva](#retrospectiva) pone como prioridad estar más pendientes del tablero.
+- El 14 de noviembre las tareas abiertas suben de 30 a 54: son las **24 tareas nuevas de HU09 a HU12** para el Sprint 3.
+
+### Reflexión de la estimación
+
+| | Plan de Inception | Plan ajustado en la [semana 5](Acta-Semana-5#4-asignación-de-historias-de-usuario) | Real |
+| :--- | :--- | :--- | :--- |
+| Historias | HU03, HU04 y HU05 | HU05, HU06, HU07 y HU08, una por integrante | HU05 a HU08 integradas y entregadas en el release del Sprint 2 |
+| Puntos de historia | 11 | 21 | 21 |
+
+- **La estimación ajustada se cumplió.** Con la velocidad que mostró el Sprint 1, el equipo planeó una historia por integrante y entregó las cuatro, además del trabajo de desempeño: Lint, interfaces de repositorio, microoptimizaciones y migración a Android 5.
+- **El MVP se completó un sprint antes.** El MVP planeado en Inception era de 8 historias (HU01 a HU08, 39 puntos), y al cierre del Sprint 2 quedaron las 8 entregadas.
+
+### Decisión: ampliar el alcance a 12 historias
+
+Al ver que la velocidad del equipo era mayor a la necesaria para desarrollar las 8 historias del MVP, **el equipo decidió en conjunto desarrollar 4 historias más** en el Sprint 3, para un alcance final de **12 historias (55 puntos)**:
+
+| ID | Historia | Puntos | Responsable |
+| :---: | :--- | :---: | :--- |
+| HU09 | Comentar un álbum | 5 | Guerel García |
+| HU10 | Agregar artistas favoritos | 3 | Juan Diego Bolaños |
+| HU11 | Agregar álbum a coleccionista | 5 | Hamer Patarroyo |
+| HU12 | Agregar músicos a una banda | 3 | Diego Buitrago |
+
+Por esta decisión:
+- las tareas de HU06 a HU08 se movieron del milestone Sprint 3 al Sprint 2;
+- se crearon las 24 tareas de HU09 a HU12 en el milestone Sprint 3, con sus criterios de aceptación en el [backlog de producto](Backlog-de-Producto#hu09---comentar-un-álbum).
+
 <a id="retrospectiva"></a>
 
 ## 🔁 Retrospectiva

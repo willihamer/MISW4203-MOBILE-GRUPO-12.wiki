@@ -30,6 +30,7 @@
 - [Entregables y APK](Sprint-1#entregables)
 - [Reuniones](Sprint-1#reuniones)
 - [Retroalimentación](Sprint-1#retroalimentacion)
+- [Velocidad del equipo](Sprint-1#velocidad)
 - [Retrospectiva](Sprint-1#retrospectiva)
 
 **[Sprint 2](Sprint-2)**
@@ -44,6 +45,7 @@
 - [Entregables y APK](Sprint-2#entregables)
 - [Reuniones](Sprint-2#reuniones)
 - [Retroalimentación](Sprint-2#retroalimentacion)
+- [Velocidad del equipo](Sprint-2#velocidad)
 - [Retrospectiva](Sprint-2#retrospectiva)
 
 **[Sprint 3](Sprint-3)**
@@ -55,6 +57,7 @@
 - [Entregables y APK](Sprint-3#entregables)
 - [Reuniones](Sprint-3#reuniones)
 - [Retroalimentación](Sprint-3#retroalimentacion)
+- [Velocidad del equipo](Sprint-3#velocidad)
 - [Retrospectiva](Sprint-3#retrospectiva)
 
 **Enlaces**
