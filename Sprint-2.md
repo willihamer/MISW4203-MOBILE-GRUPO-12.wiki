@@ -64,6 +64,7 @@ La iteración pide, para las historias de las iteraciones 1 y 2, evitar los erro
 | :--- | :---: | :--- |
 | La aplicación evidencia el uso de buenas prácticas para evitar ANRs | 10 | [Concurrencia para evitar ANR](Concurrencia-y-Microoptimizaciones#1-concurrencia-para-evitar-anr): flujo de una consulta, prácticas aplicadas con su ubicación en el código y cómo se verifican |
 | La aplicación evidencia el uso de micro-optimizaciones | 5 | [Microoptimizaciones](Concurrencia-y-Microoptimizaciones#2-microoptimizaciones): las del diseño de la app, las corregidas con Lint y las de la revisión contra el capítulo 12 |
+| La aplicación evidencia el uso de buenas prácticas para el consumo de memoria | 10 | [Buenas prácticas de memoria](Buenas-Practicas-de-Memoria): `LruCache` en los repositorios, Glide con caché y tamaño de la vista, y liberación de vistas en `onDestroyView` |
 | La wiki incluye un detalle de las micro-optimizaciones realizadas | 3 | [Microoptimizaciones](Concurrencia-y-Microoptimizaciones#2-microoptimizaciones) y [Análisis con Android Lint](Concurrencia-y-Microoptimizaciones#3-análisis-con-android-lint), con los avisos antes y después |
 | La estrategia de pruebas incluye la descripción del análisis de desempeño | 3 | [Estrategia de pruebas, sección 7](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño) |
 
@@ -71,7 +72,7 @@ La iteración pide, para las historias de las iteraciones 1 y 2, evitar los erro
 
 | Entregable | Enlace |
 | :--- | :--- |
-| APK listo para instalar | Pendiente del sprint |
+| APK listo para instalar | [Release v2.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v2.0.0) con `vinilos-debug.apk` |
 | README con setup y dependencias | [README](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12#readme) |
 | Documentos de diseño y arquitectura | Pendiente del sprint |
 | Estrategia de pruebas | [Estrategia de pruebas del Sprint 2](Estrategia-de-Pruebas-Sprint-2) |
@@ -118,7 +119,7 @@ Retroalimentación del avance del Sprint 2. **Resultado del avance: 66 / 100.**
 | El código es coherente con el diseño arquitectónico | 4 / 5 | Diagrama de componentes en UML, específico para la app y redactado solo en español. | Guerel |
 | La app implementa MVVM, Repository y Service Adapter | 4 / 5 | Repositorios como interfaz con su implementación, y ViewModels que dependen de la interfaz ([PR #93](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/93)). | Hamer |
 | La app evidencia el uso de microoptimizaciones | 0 / 5 | Correcciones de Lint ([PR #92](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/92)) y microoptimizaciones del capítulo 12 ([PR #94](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/94)), detalladas en [Concurrencia y microoptimizaciones](Concurrencia-y-Microoptimizaciones). | Hamer y Diego |
-| La app evidencia buenas prácticas para el consumo de memoria | 0 / 10 | "Revisen los recursos de caching dados en el curso": aplicar las técnicas de los codelabs de caché, como `LruCache` en los repositorios y `DiskCacheStrategy` en Glide, y documentarlas en la wiki. | Juan Diego |
+| La app evidencia buenas prácticas para el consumo de memoria | 0 / 10 | "Revisen los recursos de caching dados en el curso": aplicar las técnicas de los codelabs de caché, como `LruCache` en los repositorios y `DiskCacheStrategy` en Glide, y documentarlas en la wiki. Hecho en el [PR #120](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/120) y documentado en [Buenas prácticas de memoria](Buenas-Practicas-de-Memoria). | Juan Diego |
 
 <a id="retrospectiva"></a>
 

@@ -40,6 +40,7 @@
 - [Artefactos de prueba](Sprint-2#artefactos-de-prueba)
 - [Desempeño](Sprint-2#desempeno)
 - [Concurrencia y microoptimizaciones](Concurrencia-y-Microoptimizaciones)
+- [Buenas prácticas de memoria](Buenas-Practicas-de-Memoria)
 - [Entregables y APK](Sprint-2#entregables)
 - [Reuniones](Sprint-2#reuniones)
 - [Retroalimentación](Sprint-2#retroalimentacion)

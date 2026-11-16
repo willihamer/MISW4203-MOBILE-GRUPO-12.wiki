@@ -8,6 +8,8 @@ Cómo Vinilos evita los errores *Application Not Responding* (ANR) y qué microo
 | La aplicación evidencia el uso de micro-optimizaciones | 5 | [2. Microoptimizaciones](#2-microoptimizaciones) |
 | La wiki incluye un detalle de las micro-optimizaciones realizadas | 3 | [2. Microoptimizaciones](#2-microoptimizaciones) y [3. Análisis con Lint](#3-análisis-con-android-lint) |
 
+Las prácticas de consumo de memoria están en [Buenas prácticas de memoria](Buenas-Practicas-de-Memoria).
+
 **Código relacionado:** [PR #91](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/91) (Android 5 y pantallas pequeñas) · [PR #92](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/92) (correcciones de Lint) · [PR #94](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/94) (microoptimizaciones y cancelación de cargas repetidas)
 
 ---
@@ -49,7 +51,7 @@ Mientras la red responde, el hilo principal queda libre: la interfaz muestra la 
 | **Repositorios *main-safe*.** Toda consulta de red corre dentro de `withContext(Dispatchers.IO)`, el *dispatcher* para entrada y salida. | [`AlbumRepositoryImpl`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/main/java/co/edu/uniandes/vinilos/data/repository/AlbumRepositoryImpl.kt), [`ArtistRepositoryImpl`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/main/java/co/edu/uniandes/vinilos/data/repository/ArtistRepositoryImpl.kt), [`CollectorRepositoryImpl`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/main/java/co/edu/uniandes/vinilos/data/repository/CollectorRepositoryImpl.kt) | Bloquear el hilo principal mientras se espera la red. Los ViewModels pueden llamar al repositorio sin preocuparse por el hilo. |
 | **Funciones `suspend` de Retrofit**, sin *callbacks*. | [`VinilosApi`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/main/java/co/edu/uniandes/vinilos/data/network/VinilosApi.kt) (9 endpoints) | Código secuencial y legible, que se suspende en lugar de bloquear el hilo. |
 | **Corrutinas lanzadas desde `viewModelScope`.** | Los 9 ViewModels que consultan datos | Trabajo huérfano: si el usuario sale de la pantalla y el ViewModel se destruye, sus corrutinas se cancelan solas. |
-| **Peticiones en paralelo.** El listado de artistas (HU03) pide músicos y bandas a la vez con `async` y las espera con `await` dentro de `coroutineScope`. | [`ArtistRepositoryImpl.getArtists`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/main/java/co/edu/uniandes/vinilos/data/repository/ArtistRepositoryImpl.kt) | Esperar dos peticiones seguidas: el tiempo total es el de la más lenta, no la suma de ambas. |
+| **Peticiones en paralelo.** El listado de artistas (HU03) pide músicos y bandas a la vez, y el detalle del coleccionista (HU06) pide su contacto y sus álbumes a la vez. Las dos usan `async` y las esperan con `await` dentro de `coroutineScope`. | [`ArtistRepositoryImpl.getArtists`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/main/java/co/edu/uniandes/vinilos/data/repository/ArtistRepositoryImpl.kt), [`CollectorRepositoryImpl.getCollector`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/main/java/co/edu/uniandes/vinilos/data/repository/CollectorRepositoryImpl.kt) | Esperar dos peticiones seguidas: el tiempo total es el de la más lenta, no la suma de ambas. |
 | **Un reintento cancela la carga anterior.** Cada ViewModel guarda el `Job` de su carga y lo cancela antes de lanzar otra. | Detalle de álbum, listado y detalle de coleccionistas y, con el [PR #94](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/94), catálogo de álbumes, listado y detalle de artistas | Peticiones duplicadas y que una respuesta lenta pise a la más reciente. |
 | **Sin doble envío en los formularios.** Mientras se guarda, un segundo toque en "Guardar" o "Agregar" no lanza otra petición. | [`CreateAlbumViewModel`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/main/java/co/edu/uniandes/vinilos/ui/album/create/CreateAlbumViewModel.kt) (HU07), [`AddTrackViewModel`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/main/java/co/edu/uniandes/vinilos/ui/album/track/AddTrackViewModel.kt) (HU08) | Crear dos veces el mismo álbum o track. |
 | **Cancelación cooperativa.** El Service Adapter traduce los errores de red a `AppError`, pero vuelve a lanzar `CancellationException`. | [`NetworkServiceAdapter`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/main/java/co/edu/uniandes/vinilos/data/network/NetworkServiceAdapter.kt) | Que una corrutina cancelada se trate como un error y siga trabajando. |
@@ -65,7 +67,7 @@ Mientras la red responde, el hilo principal queda libre: la interfaz muestra la 
 override suspend fun getAlbum(id: Int, forceRefresh: Boolean): Album = withContext(dispatcher) {
     val cached = detailCache[id]
     if (cached != null && !forceRefresh) cached
-    else network.getAlbum(id).also { detailCache[id] = it }
+    else network.getAlbum(id).also { detailCache.put(id, it) }
 }
 ```
 
