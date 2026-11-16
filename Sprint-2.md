@@ -125,6 +125,46 @@ Retroalimentación del avance del Sprint 2. **Resultado del avance: 66 / 100.**
 
 ## 🔁 Retrospectiva
 
-| ¿Qué salió bien? | ¿Qué podemos mejorar? | Acciones para el siguiente sprint |
+**Método:** estrella de mar (*starfish*), el mismo de [Inception](Inception#-retrospectiva-de-inception) y del [Sprint 1](Sprint-1#retrospectiva).
+
+**Participantes:** Diego Buitrago · Guerel García · Hamer Patarroyo · Juan Diego Bolaños.
+
+**Fecha:** domingo 15 de noviembre de 2026.
+
+**Fuentes:** actas de las [semana 5](Acta-Semana-5) y [semana 6](Acta-Semana-6), [retroalimentación del avance](#retroalimentacion), Pull Requests #88 a #94 y el [tablero del proyecto](https://github.com/users/willihamer/projects/5).
+
+**Valoración del equipo:** mejoramos. El avance pasó de 25,5 a **66 / 100**. Calidad obtuvo la nota completa (28 / 28), las buenas prácticas para evitar ANR 10 / 10, y la app ya funciona desde Android 5 con todas sus pruebas E2E. Las cinco historias exigidas quedaron integradas, y además HU06 a HU08. Lo que nos sigue costando es lo que no es código: el tablero no reflejaba el avance real, el release no llegó a `main` antes del corte y el desempeño se documentó tarde. La prioridad para el Sprint 3 es **estar más pendientes del tablero del proyecto**.
+
+### ⭐ Estrella del equipo
+
+| Eje | Qué concluimos | Lo planteó |
 | :--- | :--- | :--- |
-| | | |
+| 🟢 **Keep doing** | Escribir las pruebas Espresso con cada HU y correr la suite completa antes de integrar. | Guerel |
+| 🟢 **Keep doing** | Repartir el trabajo transversal por temas: Lint, interfaces de repositorio, microoptimizaciones y perfilamiento. | Hamer |
+| 🔵 **Start** | Mover la tarjeta en el tablero el mismo día en que se avanza o se integra una tarea. | Diego |
+| 🔵 **Start** | Probar cada historia en el emulador Nexus 5 con Android 5 antes de abrir su PR. | Juan Diego |
+| 🔴 **Stop** | Dejar el release y la documentación del desempeño para después del corte. | Equipo |
+| 🟣 **More of** | **Prioridad:** revisar el tablero en cada reunión; ninguna tarjeta terminada en TO-DO. | Diego |
+| 🟣 **More of** | Pedir la aprobación de un compañero en cada PR. | Hamer |
+| 🟠 **Less of** | Esperar a la retroalimentación para revisar la rúbrica. | Juan Diego |
+
+### 👥 Aporte de cada integrante
+
+| Integrante | Qué aportó en el sprint | Compromiso para el Sprint 3 |
+| :--- | :--- | :--- |
+| **Diego Buitrago** | HU08, estrategia de pruebas del Sprint 2, migración a Android 5, microoptimizaciones y su documentación, retroalimentación y planeación del Sprint 3. | HU12, gráfica de velocidad y retrospectiva del Sprint 3. |
+| **Guerel García** | HU05 con sus pruebas y resultados, y arquitectura de HU05. | HU09 y diagramas de paquetes y componentes en UML. |
+| **Hamer Patarroyo** | HU07, revisión con Lint e interfaces de repositorio. | HU11 y revisión de los PR del equipo. |
+| **Juan Diego Bolaños** | Actas de las semanas 5 y 6, diseño de UI del sprint y HU06. | HU10, prácticas de memoria, perfilamiento y release del Sprint 2. |
+
+### ✅ Decisiones para el Sprint 3
+
+| Decisión | Fecha | Cómo se verifica |
+| :--- | :---: | :--- |
+| **Prioridad:** revisar el tablero en cada reunión y mover cada tarjeta el día en que cambia su estado. | Semanal | Tablero sin tarjetas terminadas en TO-DO. |
+| Publicar el release del Sprint 2 en `main` con su APK antes de empezar las historias del Sprint 3. | 16 nov. | Etiqueta y APK en GitHub. |
+| Tener en `main` un release con lo integrado antes del corte de la semana 7. | 22 nov. | Etiqueta y APK en GitHub. |
+| Documentar el desempeño (memoria y perfilamiento) mientras se implementa, no al cierre. | 22 nov. | Páginas en la wiki antes del corte. |
+| Revisar los entregables contra la rúbrica al inicio de cada semana. | Semanal | Lista revisada en la reunión. |
+
+Estas decisiones se ratifican en la reunión de inicio del Sprint 3.
