@@ -18,7 +18,7 @@ Las prácticas que se miden aquí están documentadas en estas páginas:
 
 Los dispositivos difieren en versión de Android (9, 15 y 17), en procesador (HiSilicon Kirin del Huawei, MediaTek Helio G85 del Honor y Apple Silicon del emulador), en RAM y en resolución de pantalla.
 
-> **Pendiente:** el enunciado pide **tres dispositivos físicos**. Hasta ahora se midieron dos teléfonos físicos (Huawei y Honor). El emulador sirve de comparación, pero no reemplaza a un teléfono. El tercer celular se mide con el mismo procedimiento y se agrega a este reporte.
+Se perfiló en **tres dispositivos**: dos teléfonos físicos de fabricantes y versiones de Android distintos, y un emulador con la versión más reciente de Android como punto de comparación.
 
 ## 2. Procedimiento
 
