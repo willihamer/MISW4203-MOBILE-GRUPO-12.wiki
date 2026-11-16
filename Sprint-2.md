@@ -66,6 +66,7 @@ La iteración pide, para las historias de las iteraciones 1 y 2, evitar los erro
 | La aplicación evidencia el uso de micro-optimizaciones | 5 | [Microoptimizaciones](Concurrencia-y-Microoptimizaciones#2-microoptimizaciones): las del diseño de la app, las corregidas con Lint y las de la revisión contra el capítulo 12 |
 | La aplicación evidencia el uso de buenas prácticas para el consumo de memoria | 10 | [Buenas prácticas de memoria](Buenas-Practicas-de-Memoria): `LruCache` en los repositorios, Glide con caché y tamaño de la vista, y liberación de vistas en `onDestroyView` |
 | La wiki incluye un detalle de las micro-optimizaciones realizadas | 3 | [Microoptimizaciones](Concurrencia-y-Microoptimizaciones#2-microoptimizaciones) y [Análisis con Android Lint](Concurrencia-y-Microoptimizaciones#3-análisis-con-android-lint), con los avisos antes y después |
+| La wiki incluye un reporte del perfilamiento | 3 | [Perfilamiento del Sprint 2](Perfilamiento-Sprint-2): CPU, memoria, fluidez, arranque y red por historia, con gráficas y videos |
 | La estrategia de pruebas incluye la descripción del análisis de desempeño | 3 | [Estrategia de pruebas, sección 7](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño) |
 
 ## Entregables
@@ -78,8 +79,8 @@ La iteración pide, para las historias de las iteraciones 1 y 2, evitar los erro
 | Estrategia de pruebas | [Estrategia de pruebas del Sprint 2](Estrategia-de-Pruebas-Sprint-2) |
 | Inventario de pruebas | Pendiente del sprint |
 | Scripts de prueba | Pendiente del sprint |
-| Reportes de defectos | Pendiente del sprint |
-| Análisis de desempeño: CPU y memoria | Pendiente del sprint |
+| Reportes de defectos | [Issues con label `bug`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug) · [Defectos del perfilamiento](Perfilamiento-Sprint-2#6-defectos-encontrados) |
+| Análisis de desempeño: CPU y memoria | [Perfilamiento del Sprint 2](Perfilamiento-Sprint-2) |
 | Análisis estático y dinámico | Análisis estático: [Análisis con Android Lint](Concurrencia-y-Microoptimizaciones#3-análisis-con-android-lint) |
 
 ## Reuniones
@@ -114,7 +115,7 @@ Retroalimentación del avance del Sprint 2. **Resultado del avance: 66 / 100.**
 | Evidencia de las reuniones de las semanas 5 y 6 | 1 / 2 | Actas de las [semana 5](Acta-Semana-5) y [semana 6](Acta-Semana-6), enlazadas en la [bitácora](Home#-bitácora-semanal). | Juan Diego |
 | La wiki incluye la gráfica de velocidad | 0 / 3 | Gráficas de avance del [tablero](https://github.com/users/willihamer/projects/5) por tiempo y por sprint, con su lectura y la reflexión de la estimación: [Sprint 1](Sprint-1#velocidad) y [Sprint 2](Sprint-2#velocidad). | Diego |
 | La wiki incluye un detalle de las microoptimizaciones | 0 / 3 | [Microoptimizaciones](Concurrencia-y-Microoptimizaciones#2-microoptimizaciones) y [análisis con Android Lint](Concurrencia-y-Microoptimizaciones#3-análisis-con-android-lint), con los avisos antes y después. | Diego |
-| La wiki incluye un reporte del perfilamiento | 0 / 3 | Gráficas del Android Studio Profiler y su análisis por historia en al menos tres dispositivos, según la [sección 7 de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño). | Juan Diego |
+| La wiki incluye un reporte del perfilamiento | 0 / 3 | Gráficas del Android Studio Profiler y su análisis por historia en al menos tres dispositivos, según la [sección 7 de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño). Publicado en [Perfilamiento del Sprint 2](Perfilamiento-Sprint-2). | Juan Diego |
 | Diagramas de clases, paquetes y componentes para 5 HU | 2 / 3 | Diagrama de paquetes en notación UML en el [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura). | Guerel |
 | El código es coherente con el diseño arquitectónico | 4 / 5 | Diagrama de componentes en UML, específico para la app y redactado solo en español. | Guerel |
 | La app implementa MVVM, Repository y Service Adapter | 4 / 5 | Repositorios como interfaz con su implementación, y ViewModels que dependen de la interfaz ([PR #93](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/93)). | Hamer |

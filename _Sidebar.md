@@ -42,6 +42,7 @@
 - [Desempeño](Sprint-2#desempeno)
 - [Concurrencia y microoptimizaciones](Concurrencia-y-Microoptimizaciones)
 - [Buenas prácticas de memoria](Buenas-Practicas-de-Memoria)
+- [Perfilamiento](Perfilamiento-Sprint-2)
 - [Entregables y APK](Sprint-2#entregables)
 - [Reuniones](Sprint-2#reuniones)
 - [Retroalimentación](Sprint-2#retroalimentacion)

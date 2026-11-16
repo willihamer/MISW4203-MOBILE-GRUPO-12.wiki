@@ -134,4 +134,4 @@ Un *fragment* sobrevive a su vista: al navegar hacia adelante, la vista se destr
 ## 5. Cómo se mide
 
 - **Pruebas unitarias:** límite y desalojo de la `LruCache`, caché por id y `forceRefresh` en los tres repositorios.
-- **Memory Profiler:** el [análisis de desempeño](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño) recorre las historias en tres dispositivos. Revisa que la memoria vuelva a estabilizarse al regresar de un detalle, que no aparezcan recolecciones de basura continuas al desplazarse por las listas, y que el uso de memoria no crezca al abrir y cerrar detalles varias veces.
+- **Perfilamiento:** los resultados están en [Perfilamiento del Sprint 2](Perfilamiento-Sprint-2). El [análisis de desempeño](Estrategia-de-Pruebas-Sprint-2#7-análisis-de-desempeño) recorre las historias en tres dispositivos. Revisa que la memoria vuelva a estabilizarse al regresar de un detalle, que no aparezcan recolecciones de basura continuas al desplazarse por las listas, y que el uso de memoria no crezca al abrir y cerrar detalles varias veces.
