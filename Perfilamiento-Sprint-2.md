@@ -40,12 +40,9 @@ Se perfiló en **tres teléfonos físicos** de fabricantes y versiones de Androi
 5. El **arranque en frío** se midió con `adb shell am start -W` tres veces, forzando el cierre de la app antes de cada medición.
 6. Las **peticiones HTTP** se contaron en el registro de OkHttp del APK de depuración, para verificar la caché.
 
-**Sesión del Android Studio Profiler en el Huawei:** [huawei-y9-2019-profiler-live-view.asdb](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/wiki/evidencias/perfilamiento/huawei-y9-2019-profiler-live-view.asdb). Es la exportación de *View Live Telemetry* del mismo recorrido del video, con CPU, memoria, recolección de basura, hilos y red. Se abre en Android Studio desde Profiler → *Past Recordings* → importar.
-
 **Videos de las sesiones:**
 - [Huawei Y9 2019](https://youtu.be/OUs7CQbDo-w)
 - [Honor X5d](https://youtube.com/shorts/pBzmK_bjrtw)
-- [Moto g41](https://youtube.com/shorts/LwVvJTCn2AE)
 - [Emulador API 37](https://youtube.com/shorts/uL6xzqBjqj0)
 
 ## 3. Resultados por dispositivo
@@ -126,7 +123,7 @@ En este recorrido, HU03 y HU04, y HU05 y HU06, se hicieron seguidas y en pocos s
 
 ### 3.3 Moto g41 (físico)
 
-El primer intento, con la letra del sistema al 130 %, no se pudo completar: el encabezado del catálogo ocupaba toda la pantalla y tapaba los álbumes ([#123](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/123)). La sesión medida se hizo con la letra al 85 % y con el Android Studio Profiler conectado.
+Sesión con la letra del sistema al 85 % y el Android Studio Profiler conectado.
 
 ![CPU y memoria por historia en el Moto g41](images/perfilamiento/moto-g41-cpu-memoria.svg)
 
@@ -138,29 +135,25 @@ El primer intento, con la letra del sistema al 130 %, no se pudo completar: el e
 | HU07 | 1:04–1:46 | 31 % | 111 % | 257 MB | 257 MB | 280 MB |
 | HU08 | 1:46–1:53 | 19 % | 120 % | 272 MB | 262 MB | 272 MB |
 
-La tabla y la gráfica son de una segunda sesión con la letra al 85 %, sin cambiar el tamaño de letra durante el recorrido. Al pasar de HU02 a HU04 la memoria baja de 253 a 222 MB, y los picos de CPU coinciden con la carga de portadas y con guardar el álbum.
-
-**Android Studio Profiler (*View Live Telemetry*)** en el Moto g41, entre 1:43 y 2:12 de la sesión. Exportaciones completas: [primera sesión](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/wiki/evidencias/perfilamiento/moto-g41-profiler-live-view.asdb) y [segunda sesión](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/wiki/evidencias/perfilamiento/moto-g41-profiler-live-view-sesion-2.asdb), la de la gráfica.
+**Android Studio Profiler (*View Live Telemetry*)** de la misma sesión, entre 1:28 y 1:56 del Profiler:
 
 ![Línea de tiempo del Android Studio Profiler en el Moto g41](images/perfilamiento/moto-g41-profiler-timeline.png)
 
-En este tramo la memoria apilada se mantiene plana, por debajo de 160 MB, y el número de hilos (la línea punteada) no cambia: navegar entre pantallas no acumula memoria ni hilos.
+La memoria apilada se mantiene por debajo de 160 MB. Después de cada recolección de basura (las papeleras) vuelve a bajar, y el número de hilos (la línea punteada) no crece mientras se navega.
 
 | Medida | Valor |
 | :--- | :--- |
 | Arranque en frío (3 mediciones) | 1,29 s · 1,09 s · 1,08 s, promedio **1,15 s** |
-| Memoria total (PSS) al inicio y al final | 71 MB → 120 MB |
-| *Heap* Java al final | 20 MB, de 192 MB permitidos |
-| *Heap* nativo al final | 39 MB |
-| Cuadros | 1448 cuadros: mediana de 29 ms, percentil 90 de 61 ms, **66 % lentos** |
-| HU07 y HU08 | Álbum "Prueba Moto" creado y "Track Moto" agregado |
+| *Heap* Java al final | 10 MB residentes, de 192 MB permitidos |
+| *Heap* nativo al final | 27 MB |
+| Vistas en memoria al final | 134 |
+| HU07 | Álbum "Prueba Moto 2" creado |
 | Cierres inesperados y ANR | Ninguno |
 
 **Análisis**
 - **Arranque:** es el más rápido de los tres teléfonos.
-- **Memoria:** termina la sesión con la memoria total más baja de los tres (120 MB).
-- **Fluidez:** el 66 % de cuadros lentos supera el umbral de 50 %. La medición se hizo con el Profiler y el grabador de pantalla corriendo a la vez, que consumen GPU y CPU en un procesador de gama media (Helio G85) con pantalla 1080 × 2400. Se debe repetir sin las dos herramientas para confirmar si la app cumple el umbral en este teléfono.
-- **Muestreo continuo:** en la primera sesión se interrumpió al cambiar el tamaño de letra, porque Android reinicia la app. Por eso se repitió el recorrido sin cambiar la letra; esa segunda sesión es la de la gráfica.
+- **CPU:** los picos coinciden con la carga del catálogo con portadas (HU01) y con guardar el álbum (HU07). Fuera de ellos baja a menos de 50 %.
+- **Memoria:** sube al abrir pantallas con imágenes y baja al salir de ellas: de 253 a 222 MB al pasar de los álbumes a los artistas. El Profiler muestra que la recolección de basura libera memoria varias veces durante la sesión, sin crecimiento sostenido.
 
 ### 3.4 Emulador Medium Phone API 37
 
@@ -223,14 +216,14 @@ Comparación con los [criterios de la estrategia](Estrategia-de-Pruebas-Sprint-2
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | ANR y cierres inesperados | Ninguno | ✅ Ninguno | ✅ Ninguno | ✅ Ninguno | ✅ Ninguno |
 | Hilo principal | Sin red ni disco | ✅ La interfaz responde mientras carga. Las consultas corren en corrutinas en `Dispatchers.IO` ([detalle](Concurrencia-y-Microoptimizaciones#1-concurrencia-para-evitar-anr)). | ✅ Igual | ✅ Igual | ✅ Igual |
-| Memoria | Sin crecimiento sostenido | ✅ Baja al salir de los detalles; las vistas vuelven a 92 | ✅ Se estabiliza desde HU05; 98 vistas al final | ✅ PSS final de 120 MB, la más baja | ✅ La PSS vuelve a bajar entre historias |
+| Memoria | Sin crecimiento sostenido | ✅ Baja al salir de los detalles; las vistas vuelven a 92 | ✅ Se estabiliza desde HU05; 98 vistas al final | ✅ Baja tras cada recolección de basura (Profiler) | ✅ La PSS vuelve a bajar entre historias |
 | Red | Sin peticiones repetidas con caché vigente | Sin registro (el sistema no conservó el log de OkHttp) | Sin registro (MagicOS filtra el log de OkHttp) | ✅ `POST /albums` → un solo `GET /albums`; tras `POST /albums/111/tracks` no se vuelve a pedir el álbum | ✅ Ver la [sección 4](#4-red-y-caché) |
 | Arranque en frío | Menos de 5 s | ✅ 1,87 s | ✅ 1,48 s | ✅ 1,15 s | ⚠️ 4,6 a 5,8 s, por la virtualización |
-| Fluidez | Menos del 50 % de cuadros lentos | ✅ 41 % | ✅ 26 % | ⚠️ 66 %, con el Profiler y el grabador activos | No representativa en el emulador |
+| Fluidez | Menos del 50 % de cuadros lentos | ✅ 41 % | ✅ 26 % | No medida en esta sesión | No representativa en el emulador |
 
 ## 6. Defectos encontrados
 
-La prueba real en el Huawei, con la letra del sistema al 130 %, encontró cuatro defectos de interfaz. Los títulos partidos (#123) también se ven en el Honor X5d y en el Moto g41, que usan el mismo tamaño de letra. En el Moto el encabezado tapa el catálogo, y para seguir hubo que reducir la letra del sistema. Se reportaron como issues con label `bug`:
+La prueba real en el Huawei, con la letra del sistema al 130 %, encontró cuatro defectos de interfaz. Los títulos partidos (#123) también se ven en el Honor X5d y en el Moto g41, que usan el mismo tamaño de letra. En el Moto, con la letra al 130 %, el encabezado tapa el catálogo. Se reportaron como issues con label `bug`:
 
 | Issue | Defecto | Severidad |
 | :--- | :--- | :--- |
