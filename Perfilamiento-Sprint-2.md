@@ -50,6 +50,8 @@ Se perfiló en **tres teléfonos físicos** de fabricantes y versiones de Androi
 
 ### 3.1 Huawei Y9 2019 (físico)
 
+**Video de YouTube:** https://youtu.be/OUs7CQbDo-w
+
 ![CPU y memoria por historia en el Huawei Y9 2019](images/perfilamiento/huawei-y9-2019-cpu-memoria.svg)
 
 **Android Studio Profiler (*View Live Telemetry*) de la misma sesión.** El Profiler empezó unos 15 s antes que el video, así que sus tiempos van 15 s por delante de los de la tabla.
@@ -92,6 +94,8 @@ La memoria de la tabla es la RSS del proceso. El % de CPU es sobre un núcleo, a
 
 ### 3.2 Honor X5d (físico)
 
+**Video de YouTube:** https://youtube.com/shorts/pBzmK_bjrtw
+
 ![CPU y memoria por historia en el Honor X5d](images/perfilamiento/honor-x5d-cpu-memoria.svg)
 
 | Historia | Tramo del video | CPU promedio | CPU máxima | Memoria al entrar | Memoria al salir | Memoria máxima |
@@ -123,6 +127,8 @@ En este recorrido, HU03 y HU04, y HU05 y HU06, se hicieron seguidas y en pocos s
 - **Fluidez:** es mejor que en el Huawei (26 % de cuadros lentos frente a 41 %), con pantalla de menor resolución y Android 15.
 
 ### 3.3 Moto g41 (físico)
+
+**Video de YouTube:** https://youtube.com/shorts/gZlmY3Od-TE
 
 Sesión con la letra del sistema al 85 % y el Android Studio Profiler conectado.
 
@@ -157,6 +163,8 @@ La memoria apilada se mantiene por debajo de 160 MB. Después de cada recolecci�
 - **Memoria:** sube al abrir pantallas con imágenes y baja al salir de ellas: de 253 a 222 MB al pasar de los álbumes a los artistas. El Profiler muestra que la recolección de basura libera memoria varias veces durante la sesión, sin crecimiento sostenido.
 
 ### 3.4 Emulador Medium Phone API 37
+
+**Video de YouTube:** https://youtube.com/shorts/uL6xzqBjqj0
 
 ![CPU y memoria por historia en el emulador API 37](images/perfilamiento/emulador-api37-cpu-memoria.svg)
 
