@@ -212,7 +212,7 @@ Comparación con los [criterios de la estrategia](Estrategia-de-Pruebas-Sprint-2
 | ANR y cierres inesperados | Ninguno | ✅ Ninguno | ✅ Ninguno | ✅ Ninguno | ✅ Ninguno |
 | Hilo principal | Sin red ni disco | ✅ La interfaz responde mientras carga. Las consultas corren en corrutinas en `Dispatchers.IO` ([detalle](Concurrencia-y-Microoptimizaciones#1-concurrencia-para-evitar-anr)). | ✅ Igual | ✅ Igual | ✅ Igual |
 | Memoria | Sin crecimiento sostenido | ✅ Baja al salir de los detalles; las vistas vuelven a 92 | ✅ Se estabiliza desde HU05; 98 vistas al final | ✅ PSS final de 120 MB, la más baja | ✅ La PSS vuelve a bajar entre historias |
-| Red | Sin peticiones repetidas con caché vigente | — | — | — | ✅ Ver la [sección 4](#4-red-y-caché) |
+| Red | Sin peticiones repetidas con caché vigente | Sin registro (el sistema no conservó el log de OkHttp) | Sin registro (MagicOS filtra el log de OkHttp) | ✅ `POST /albums` → un solo `GET /albums`; tras `POST /albums/111/tracks` no se vuelve a pedir el álbum | ✅ Ver la [sección 4](#4-red-y-caché) |
 | Arranque en frío | Menos de 5 s | ✅ 1,87 s | ✅ 1,48 s | ✅ 1,15 s | ⚠️ 4,6 a 5,8 s, por la virtualización |
 | Fluidez | Menos del 50 % de cuadros lentos | ✅ 41 % | ✅ 26 % | ⚠️ 66 %, con el Profiler y el grabador activos | No representativa en el emulador |
 
