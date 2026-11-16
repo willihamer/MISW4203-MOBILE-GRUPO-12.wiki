@@ -128,6 +128,12 @@ En este recorrido, HU03 y HU04, y HU05 y HU06, se hicieron seguidas y en pocos s
 
 El primer intento, con la letra del sistema al 130 %, no se pudo completar: el encabezado del catálogo ocupaba toda la pantalla y tapaba los álbumes ([#123](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/123)). La sesión medida se hizo con la letra al 85 % y con el Android Studio Profiler conectado.
 
+**Android Studio Profiler (*View Live Telemetry*)** en el Moto g41, entre 1:43 y 2:12 de la sesión. Exportación completa: [moto-g41-profiler-live-view.asdb](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/wiki/evidencias/perfilamiento/moto-g41-profiler-live-view.asdb).
+
+![Línea de tiempo del Android Studio Profiler en el Moto g41](images/perfilamiento/moto-g41-profiler-timeline.png)
+
+En este tramo la memoria apilada se mantiene plana, por debajo de 160 MB, y el número de hilos (la línea punteada) no cambia: navegar entre pantallas no acumula memoria ni hilos.
+
 | Medida | Valor |
 | :--- | :--- |
 | Arranque en frío (3 mediciones) | 1,29 s · 1,09 s · 1,08 s, promedio **1,15 s** |
@@ -142,7 +148,7 @@ El primer intento, con la letra del sistema al 130 %, no se pudo completar: el e
 - **Arranque:** es el más rápido de los tres teléfonos.
 - **Memoria:** termina la sesión con la memoria total más baja de los tres (120 MB).
 - **Fluidez:** el 66 % de cuadros lentos supera el umbral de 50 %. La medición se hizo con el Profiler y el grabador de pantalla corriendo a la vez, que consumen GPU y CPU en un procesador de gama media (Helio G85) con pantalla 1080 × 2400. Se debe repetir sin las dos herramientas para confirmar si la app cumple el umbral en este teléfono.
-- **Muestreo continuo:** el de CPU y memoria se interrumpió al cambiar el tamaño de letra, porque Android reinicia la app. Por eso este teléfono no tiene gráfica de línea de tiempo, y sus datos son los de `meminfo`, `gfxinfo` y el Profiler.
+- **Muestreo continuo:** el de CPU y memoria se interrumpió al cambiar el tamaño de letra, porque Android reinicia la app. Por eso este teléfono no tiene la gráfica de muestreo, y sus datos son los del Profiler, `meminfo` y `gfxinfo`.
 
 ### 3.4 Emulador Medium Phone API 37
 
