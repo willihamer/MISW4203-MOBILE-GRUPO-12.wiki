@@ -14,11 +14,12 @@ Las prácticas que se miden aquí están documentadas en estas páginas:
 | :--- | :--- | :--- | :---: | :--- | :---: | :--- |
 | **Huawei Y9 2019** (`JKM-LX3`), gama media-baja de 2019 | Físico | 9 (API 28), EMUI 9.1 | 3 GB | 1080 × 2340, letra del sistema al 130 % | 384 MB | Juan Diego Bolaños |
 | **Honor X5d** (`NAA-LX3`), gama de entrada de 2024 | Físico | 15 (API 35), MagicOS 9 | 4 GB | 720 × 1600, letra del sistema al 130 % | 384 MB | Juan Diego Bolaños |
+| **Moto g41** (`moto g41`), gama media de 2022 | Físico | 12 (API 31) | 4 GB | 1080 × 2400, letra del sistema al 85 % en la sesión medida | 192 MB | Juan Diego Bolaños |
 | **Medium Phone API 37**, emulador de Android Studio en un Mac con Apple Silicon | Emulador | 17 (API 37) | 4 GB | 1080 × 2400, letra al 100 % | 192 MB | Juan Diego Bolaños |
 
-Los dispositivos difieren en versión de Android (9, 15 y 17), en procesador (HiSilicon Kirin del Huawei, MediaTek Helio G85 del Honor y Apple Silicon del emulador), en RAM y en resolución de pantalla.
+Los dispositivos difieren en fabricante, versión de Android (9, 12, 15 y 17), procesador, RAM y resolución de pantalla.
 
-Se perfiló en **tres dispositivos**: dos teléfonos físicos de fabricantes y versiones de Android distintos, y un emulador con la versión más reciente de Android como punto de comparación.
+Se perfiló en **tres teléfonos físicos** de fabricantes y versiones de Android distintos (Android 9, 12 y 15), y en un emulador con la versión más reciente de Android como punto de comparación.
 
 ## 2. Procedimiento
 
@@ -44,6 +45,7 @@ Se perfiló en **tres dispositivos**: dos teléfonos físicos de fabricantes y v
 **Videos de las sesiones:**
 - [Huawei Y9 2019](https://youtu.be/OUs7CQbDo-w)
 - [Honor X5d](https://youtube.com/shorts/pBzmK_bjrtw)
+- Moto g41: grabado con el grabador del sistema (1:56)
 - [Emulador API 37](https://youtube.com/shorts/uL6xzqBjqj0)
 
 ## 3. Resultados por dispositivo
@@ -122,7 +124,27 @@ En este recorrido, HU03 y HU04, y HU05 y HU06, se hicieron seguidas y en pocos s
 - **Memoria:** sube mientras se abren pantallas con imágenes y se estabiliza alrededor de 225–240 MB desde HU05, sin crecer al seguir navegando. Al final hay 98 vistas, casi las mismas que al empezar.
 - **Fluidez:** es mejor que en el Huawei (26 % de cuadros lentos frente a 41 %), con pantalla de menor resolución y Android 15.
 
-### 3.3 Emulador Medium Phone API 37
+### 3.3 Moto g41 (físico)
+
+El primer intento, con la letra del sistema al 130 %, no se pudo completar: el encabezado del catálogo ocupaba toda la pantalla y tapaba los álbumes ([#123](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/123)). La sesión medida se hizo con la letra al 85 % y con el Android Studio Profiler conectado.
+
+| Medida | Valor |
+| :--- | :--- |
+| Arranque en frío (3 mediciones) | 1,29 s · 1,09 s · 1,08 s, promedio **1,15 s** |
+| Memoria total (PSS) al inicio y al final | 71 MB → 120 MB |
+| *Heap* Java al final | 20 MB, de 192 MB permitidos |
+| *Heap* nativo al final | 39 MB |
+| Cuadros | 1448 cuadros: mediana de 29 ms, percentil 90 de 61 ms, **66 % lentos** |
+| HU07 y HU08 | Álbum "Prueba Moto" creado y "Track Moto" agregado |
+| Cierres inesperados y ANR | Ninguno |
+
+**Análisis**
+- **Arranque:** es el más rápido de los tres teléfonos.
+- **Memoria:** termina la sesión con la memoria total más baja de los tres (120 MB).
+- **Fluidez:** el 66 % de cuadros lentos supera el umbral de 50 %. La medición se hizo con el Profiler y el grabador de pantalla corriendo a la vez, que consumen GPU y CPU en un procesador de gama media (Helio G85) con pantalla 1080 × 2400. Se debe repetir sin las dos herramientas para confirmar si la app cumple el umbral en este teléfono.
+- **Muestreo continuo:** el de CPU y memoria se interrumpió al cambiar el tamaño de letra, porque Android reinicia la app. Por eso este teléfono no tiene gráfica de línea de tiempo, y sus datos son los de `meminfo`, `gfxinfo` y el Profiler.
+
+### 3.4 Emulador Medium Phone API 37
 
 ![CPU y memoria por historia en el emulador API 37](images/perfilamiento/emulador-api37-cpu-memoria.svg)
 
@@ -179,14 +201,14 @@ Peticiones HTTP de la sesión del emulador, tomadas del registro de OkHttp:
 
 Comparación con los [criterios de la estrategia](Estrategia-de-Pruebas-Sprint-2#76-criterios-de-aceptación-del-desempeño):
 
-| Criterio | Umbral | Huawei Y9 2019 | Honor X5d | Emulador API 37 |
-| :--- | :--- | :--- | :--- | :--- |
-| ANR y cierres inesperados | Ninguno | ✅ Ninguno | ✅ Ninguno | ✅ Ninguno |
-| Hilo principal | Sin red ni disco | ✅ La interfaz responde mientras carga. Las consultas corren en corrutinas en `Dispatchers.IO` ([detalle](Concurrencia-y-Microoptimizaciones#1-concurrencia-para-evitar-anr)). | ✅ Igual | ✅ Igual |
-| Memoria | Sin crecimiento sostenido | ✅ Baja al salir de los detalles; las vistas vuelven a 92 | ✅ Se estabiliza desde HU05; 98 vistas al final | ✅ La PSS vuelve a bajar entre historias |
-| Red | Sin peticiones repetidas con caché vigente | — | — | ✅ Ver la [sección 4](#4-red-y-caché) |
-| Arranque en frío | Menos de 5 s | ✅ 1,87 s | ✅ 1,48 s | ⚠️ 4,6 a 5,8 s, por la virtualización |
-| Fluidez | Menos del 50 % de cuadros lentos | ✅ 41 % | ✅ 26 % | No representativa en el emulador |
+| Criterio | Umbral | Huawei Y9 2019 | Honor X5d | Moto g41 | Emulador API 37 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| ANR y cierres inesperados | Ninguno | ✅ Ninguno | ✅ Ninguno | ✅ Ninguno | ✅ Ninguno |
+| Hilo principal | Sin red ni disco | ✅ La interfaz responde mientras carga. Las consultas corren en corrutinas en `Dispatchers.IO` ([detalle](Concurrencia-y-Microoptimizaciones#1-concurrencia-para-evitar-anr)). | ✅ Igual | ✅ Igual | ✅ Igual |
+| Memoria | Sin crecimiento sostenido | ✅ Baja al salir de los detalles; las vistas vuelven a 92 | ✅ Se estabiliza desde HU05; 98 vistas al final | ✅ PSS final de 120 MB, la más baja | ✅ La PSS vuelve a bajar entre historias |
+| Red | Sin peticiones repetidas con caché vigente | — | — | — | ✅ Ver la [sección 4](#4-red-y-caché) |
+| Arranque en frío | Menos de 5 s | ✅ 1,87 s | ✅ 1,48 s | ✅ 1,15 s | ⚠️ 4,6 a 5,8 s, por la virtualización |
+| Fluidez | Menos del 50 % de cuadros lentos | ✅ 41 % | ✅ 26 % | ⚠️ 66 %, con el Profiler y el grabador activos | No representativa en el emulador |
 
 ## 6. Defectos encontrados
 
