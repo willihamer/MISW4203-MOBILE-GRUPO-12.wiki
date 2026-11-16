@@ -13,11 +13,12 @@ Las prácticas que se miden aquí están documentadas en estas páginas:
 | Dispositivo | Tipo | Android | RAM | Pantalla | Límite de *heap* por app | Medido por |
 | :--- | :--- | :--- | :---: | :--- | :---: | :--- |
 | **Huawei Y9 2019** (`JKM-LX3`), gama media-baja de 2019 | Físico | 9 (API 28), EMUI 9.1 | 3 GB | 1080 × 2340, letra del sistema al 130 % | 384 MB | Juan Diego Bolaños |
+| **Honor X5d** (`NAA-LX3`), gama de entrada de 2024 | Físico | 15 (API 35), MagicOS 9 | 4 GB | 720 × 1600, letra del sistema al 130 % | 384 MB | Juan Diego Bolaños |
 | **Medium Phone API 37**, emulador de Android Studio en un Mac con Apple Silicon | Emulador | 17 (API 37) | 4 GB | 1080 × 2400, letra al 100 % | 192 MB | Juan Diego Bolaños |
 
-Los dos dispositivos difieren en versión de Android (9 y 17), en fabricante, en RAM y en tamaño de letra.
+Los dispositivos difieren en versión de Android (9, 15 y 17), en procesador (HiSilicon Kirin del Huawei, MediaTek Helio G85 del Honor y Apple Silicon del emulador), en RAM y en resolución de pantalla.
 
-> **Pendiente:** el enunciado pide **tres dispositivos físicos**. El emulador sirve de comparación, pero no reemplaza a un teléfono. Los otros dos celulares se miden con el mismo procedimiento y se agregan a este reporte.
+> **Pendiente:** el enunciado pide **tres dispositivos físicos**. Hasta ahora se midieron dos teléfonos físicos (Huawei y Honor). El emulador sirve de comparación, pero no reemplaza a un teléfono. El tercer celular se mide con el mismo procedimiento y se agrega a este reporte.
 
 ## 2. Procedimiento
 
@@ -42,6 +43,7 @@ Los dos dispositivos difieren en versión de Android (9 y 17), en fabricante, en
 
 **Videos de las sesiones:**
 - [Huawei Y9 2019](https://youtu.be/OUs7CQbDo-w)
+- Honor X5d: grabado con el grabador del sistema; el video se publica en YouTube y se enlaza aquí
 - [Emulador API 37](https://youtube.com/shorts/uL6xzqBjqj0)
 
 ## 3. Resultados por dispositivo
@@ -88,7 +90,36 @@ La memoria de la tabla es la RSS del proceso. El % de CPU es sobre un núcleo, a
 - **Swap:** este teléfono manda a *swap* buena parte de la memoria (hasta 91 MB). Por eso el *heap* Java residente es bajo.
 - **Fluidez:** el 41 % de cuadros lentos está por debajo del umbral de 50 % de Android vitals. Se midió con el grabador de pantalla del sistema y el Profiler conectados, que también consumen GPU, y con la letra al 130 %.
 
-### 3.2 Emulador Medium Phone API 37
+### 3.2 Honor X5d (físico)
+
+![CPU y memoria por historia en el Honor X5d](images/perfilamiento/honor-x5d-cpu-memoria.svg)
+
+| Historia | Tramo del video | CPU promedio | CPU máxima | Memoria al entrar | Memoria al salir | Memoria máxima |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| HU01 | 0:00–0:20 | 54 % | 139 % | 153 MB | 207 MB | 207 MB |
+| HU02 | 0:20–0:34 | 40 % | 54 % | 211 MB | 227 MB | 227 MB |
+| HU03 y HU04 | 0:34–0:46 | 39 % | 72 % | 221 MB | 232 MB | 246 MB |
+| HU05 y HU06 | 0:46–1:04 | 26 % | 60 % | 224 MB | 237 MB | 250 MB |
+| HU07 | 1:04–2:05 | 20 % | 120 % | 236 MB | 230 MB | 255 MB |
+| HU08 | 2:05–2:22 | 26 % | 69 % | 232 MB | 239 MB | 254 MB |
+
+En este recorrido, HU03 y HU04, y HU05 y HU06, se hicieron seguidas y en pocos segundos, así que se agrupan. En HU08 se abrió el álbum creado y el formulario del track, pero el track no se guardó.
+
+| Medida de la sesión completa | Valor |
+| :--- | :--- |
+| Arranque en frío (3 mediciones) | 1,58 s · 1,43 s · 1,42 s, promedio **1,48 s** |
+| Memoria total (PSS) al inicio y al final | 78 MB → 158 MB |
+| *Heap* Java al final | 23 MB, de 384 MB permitidos |
+| Vistas en memoria al final | 98 |
+| Cuadros | 1149 cuadros, **26 % lentos** |
+| Cierres inesperados y ANR | Ninguno |
+
+**Análisis**
+- **CPU:** los picos más altos (139 % y 120 %) son la primera carga del catálogo con sus portadas, en HU01, y guardar el álbum, en HU07. Fuera de esos momentos la CPU baja a menos de 50 %.
+- **Memoria:** sube mientras se abren pantallas con imágenes y se estabiliza alrededor de 225–240 MB desde HU05, sin crecer al seguir navegando. Al final hay 98 vistas, casi las mismas que al empezar.
+- **Fluidez:** es mejor que en el Huawei (26 % de cuadros lentos frente a 41 %), con pantalla de menor resolución y Android 15.
+
+### 3.3 Emulador Medium Phone API 37
 
 ![CPU y memoria por historia en el emulador API 37](images/perfilamiento/emulador-api37-cpu-memoria.svg)
 
@@ -145,18 +176,18 @@ Peticiones HTTP de la sesión del emulador, tomadas del registro de OkHttp:
 
 Comparación con los [criterios de la estrategia](Estrategia-de-Pruebas-Sprint-2#76-criterios-de-aceptación-del-desempeño):
 
-| Criterio | Umbral | Huawei Y9 2019 | Emulador API 37 |
-| :--- | :--- | :--- | :--- |
-| ANR y cierres inesperados | Ninguno | ✅ Ninguno | ✅ Ninguno |
-| Hilo principal | Sin red ni disco | ✅ La interfaz responde mientras carga. Las consultas corren en corrutinas en `Dispatchers.IO` ([detalle](Concurrencia-y-Microoptimizaciones#1-concurrencia-para-evitar-anr)). | ✅ Igual |
-| Memoria | Sin crecimiento sostenido | ✅ Baja al salir de los detalles; las vistas vuelven a 92 | ✅ La PSS vuelve a bajar entre historias |
-| Red | Sin peticiones repetidas con caché vigente | — | ✅ Ver la [sección 4](#4-red-y-caché) |
-| Arranque en frío | Menos de 5 s | ✅ 1,87 s | ⚠️ 4,6 a 5,8 s, por la virtualización |
-| Fluidez | Menos del 50 % de cuadros lentos | ✅ 41 % | No representativa en el emulador |
+| Criterio | Umbral | Huawei Y9 2019 | Honor X5d | Emulador API 37 |
+| :--- | :--- | :--- | :--- | :--- |
+| ANR y cierres inesperados | Ninguno | ✅ Ninguno | ✅ Ninguno | ✅ Ninguno |
+| Hilo principal | Sin red ni disco | ✅ La interfaz responde mientras carga. Las consultas corren en corrutinas en `Dispatchers.IO` ([detalle](Concurrencia-y-Microoptimizaciones#1-concurrencia-para-evitar-anr)). | ✅ Igual | ✅ Igual |
+| Memoria | Sin crecimiento sostenido | ✅ Baja al salir de los detalles; las vistas vuelven a 92 | ✅ Se estabiliza desde HU05; 98 vistas al final | ✅ La PSS vuelve a bajar entre historias |
+| Red | Sin peticiones repetidas con caché vigente | — | — | ✅ Ver la [sección 4](#4-red-y-caché) |
+| Arranque en frío | Menos de 5 s | ✅ 1,87 s | ✅ 1,48 s | ⚠️ 4,6 a 5,8 s, por la virtualización |
+| Fluidez | Menos del 50 % de cuadros lentos | ✅ 41 % | ✅ 26 % | No representativa en el emulador |
 
 ## 6. Defectos encontrados
 
-La prueba real en el Huawei, con la letra del sistema al 130 %, encontró cuatro defectos de interfaz. Se reportaron como issues con label `bug`:
+La prueba real en el Huawei, con la letra del sistema al 130 %, encontró cuatro defectos de interfaz. Los títulos partidos (#123) también se ven en el Honor X5d, que usa el mismo tamaño de letra. Se reportaron como issues con label `bug`:
 
 | Issue | Defecto | Severidad |
 | :--- | :--- | :--- |

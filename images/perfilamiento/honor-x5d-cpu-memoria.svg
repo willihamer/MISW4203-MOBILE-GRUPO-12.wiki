@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="650" viewBox="0 0 960 650" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="960" height="650" fill="#fcfcfb"/>
+<text x="64" y="30" font-size="18" font-weight="600" fill="#0b0b0b">Perfilamiento de HU01 a HU08 en Honor X5d (Android 15)</text>
+<text x="64" y="52" font-size="13" fill="#52514e">Muestreo cada ~1,2 s desde /proc del proceso co.edu.uniandes.vinilos (release v2.0.0).</text>
+<text x="64" y="70" font-size="13" fill="#52514e">El eje x es el tiempo del video de la sesión; las franjas marcan cada historia.</text>
+<text x="64" y="110" font-size="14" font-weight="600" fill="#0b0b0b">Memoria residente de la app (RSS, MB)</text>
+<rect x="64.0" y="122" width="122.8" height="190" fill="#f1f0ec"/>
+<text x="125.4" y="136" font-size="11" text-anchor="middle" fill="#898781">HU01</text>
+<text x="229.8" y="136" font-size="11" text-anchor="middle" fill="#898781">HU02</text>
+<rect x="272.8" y="122" width="73.7" height="190" fill="#f1f0ec"/>
+<text x="309.6" y="136" font-size="11" text-anchor="middle" fill="#898781">HU03-04</text>
+<text x="401.7" y="136" font-size="11" text-anchor="middle" fill="#898781">HU05-06</text>
+<rect x="457.0" y="122" width="374.6" height="190" fill="#f1f0ec"/>
+<text x="644.3" y="136" font-size="11" text-anchor="middle" fill="#898781">HU07</text>
+<text x="883.8" y="136" font-size="11" text-anchor="middle" fill="#898781">HU08</text>
+<line x1="64" x2="936" y1="312.0" y2="312.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="56" y="316.0" font-size="11" text-anchor="end" fill="#898781">0 MB</text>
+<line x1="64" x2="936" y1="280.3" y2="280.3" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="284.3" font-size="11" text-anchor="end" fill="#898781">50 MB</text>
+<line x1="64" x2="936" y1="248.7" y2="248.7" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="252.7" font-size="11" text-anchor="end" fill="#898781">100 MB</text>
+<line x1="64" x2="936" y1="217.0" y2="217.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="221.0" font-size="11" text-anchor="end" fill="#898781">150 MB</text>
+<line x1="64" x2="936" y1="185.3" y2="185.3" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="189.3" font-size="11" text-anchor="end" fill="#898781">200 MB</text>
+<line x1="64" x2="936" y1="153.7" y2="153.7" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="157.7" font-size="11" text-anchor="end" fill="#898781">250 MB</text>
+<line x1="64" x2="936" y1="122.0" y2="122.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="126.0" font-size="11" text-anchor="end" fill="#898781">300 MB</text>
+<polyline points="70.1,214.8 77.5,214.8 84.9,194.5 92.2,194.1 99.6,194.1 107.0,194.0 114.4,193.9 121.1,193.9 128.5,193.9 135.8,193.8 143.2,193.8 150.6,187.2 158.0,191.9 165.3,183.4 172.7,181.6 180.1,181.0 187.4,178.4 194.8,178.2 202.2,177.2 209.5,172.3 216.9,171.8 224.3,171.2 231.0,177.9 238.4,176.8 245.8,171.7 253.1,172.4 260.5,172.3 267.9,168.5 275.2,171.8 282.6,173.7 289.4,173.7 296.7,161.3 304.1,161.5 312.1,160.0 318.8,157.5 326.2,156.3 333.6,160.3 341.0,165.3 348.3,170.1 355.1,169.5 362.4,166.1 369.8,161.5 377.2,158.5 384.6,157.5 391.9,157.2 399.3,153.3 406.0,165.1 413.4,163.3 420.8,163.1 427.5,163.3 435.5,162.7 442.9,161.8 450.3,161.9 457.0,162.3 464.4,162.3 471.8,157.5 478.5,159.5 485.9,159.0 493.2,157.4 500.6,157.7 508.0,156.8 514.7,150.4 522.1,163.3 529.5,166.4 536.8,165.9 544.2,165.3 551.6,165.3 559.0,164.9 565.7,165.0 573.1,164.9 580.4,164.3 587.8,164.4 595.2,167.2 602.6,167.6 609.3,168.0 616.7,168.0 624.0,167.9 631.4,167.9 638.2,170.7 645.5,170.1 652.9,170.6 660.3,170.4 667.6,169.1 674.4,167.9 681.8,169.1 689.1,169.3 696.5,170.2 703.9,168.2 710.6,170.6 718.0,171.5 725.4,170.3 732.7,170.2 740.1,169.9 747.5,170.0 754.8,169.9 762.2,169.9 769.0,170.2 776.3,169.9 783.7,169.6 791.1,169.5 797.8,163.5 805.2,164.4 812.6,164.4 819.9,162.2 827.3,166.1 834.7,165.1 841.4,165.8 848.8,164.2 856.8,161.9 864.2,151.1 871.5,166.3 878.9,163.1 886.3,159.2 893.0,160.4 900.4,160.3 907.1,160.3 914.5,160.3 921.9,160.3 929.2,160.7" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="64.0" y="328" font-size="11" text-anchor="middle" fill="#898781">0:00</text>
+<text x="248.2" y="328" font-size="11" text-anchor="middle" fill="#898781">0:30</text>
+<text x="432.5" y="328" font-size="11" text-anchor="middle" fill="#898781">1:00</text>
+<text x="616.7" y="328" font-size="11" text-anchor="middle" fill="#898781">1:30</text>
+<text x="800.9" y="328" font-size="11" text-anchor="middle" fill="#898781">2:00</text>
+<text x="64" y="396" font-size="14" font-weight="600" fill="#0b0b0b">Uso de CPU de la app (% de un núcleo; puede pasar de 100 % con varios núcleos)</text>
+<rect x="64.0" y="408" width="122.8" height="190" fill="#f1f0ec"/>
+<text x="125.4" y="422" font-size="11" text-anchor="middle" fill="#898781">HU01</text>
+<text x="229.8" y="422" font-size="11" text-anchor="middle" fill="#898781">HU02</text>
+<rect x="272.8" y="408" width="73.7" height="190" fill="#f1f0ec"/>
+<text x="309.6" y="422" font-size="11" text-anchor="middle" fill="#898781">HU03-04</text>
+<text x="401.7" y="422" font-size="11" text-anchor="middle" fill="#898781">HU05-06</text>
+<rect x="457.0" y="408" width="374.6" height="190" fill="#f1f0ec"/>
+<text x="644.3" y="422" font-size="11" text-anchor="middle" fill="#898781">HU07</text>
+<text x="883.8" y="422" font-size="11" text-anchor="middle" fill="#898781">HU08</text>
+<line x1="64" x2="936" y1="598.0" y2="598.0" stroke="#c3c2b7" stroke-width="1"/>
+<text x="56" y="602.0" font-size="11" text-anchor="end" fill="#898781">0 %</text>
+<line x1="64" x2="936" y1="566.3" y2="566.3" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="570.3" font-size="11" text-anchor="end" fill="#898781">25 %</text>
+<line x1="64" x2="936" y1="534.7" y2="534.7" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="538.7" font-size="11" text-anchor="end" fill="#898781">50 %</text>
+<line x1="64" x2="936" y1="503.0" y2="503.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="507.0" font-size="11" text-anchor="end" fill="#898781">75 %</text>
+<line x1="64" x2="936" y1="471.3" y2="471.3" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="475.3" font-size="11" text-anchor="end" fill="#898781">100 %</text>
+<line x1="64" x2="936" y1="439.7" y2="439.7" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="443.7" font-size="11" text-anchor="end" fill="#898781">125 %</text>
+<line x1="64" x2="936" y1="408.0" y2="408.0" stroke="#e1e0d9" stroke-width="1"/>
+<text x="56" y="412.0" font-size="11" text-anchor="end" fill="#898781">150 %</text>
+<polyline points="70.1,597.0 77.5,598.0 84.9,421.4 92.2,504.4 99.6,554.3 107.0,554.6 114.4,547.8 121.1,548.0 128.5,548.9 135.8,549.0 143.2,549.2 150.6,464.5 158.0,531.6 165.3,482.1 172.7,486.2 180.1,536.6 187.4,549.4 194.8,529.1 202.2,543.5 209.5,535.4 216.9,558.1 224.3,558.5 231.0,536.8 238.4,544.5 245.8,530.7 253.1,586.6 260.5,559.4 267.9,543.3 275.2,527.6 282.6,586.1 289.4,596.9 296.7,506.2 304.1,549.4 312.1,533.3 318.8,528.5 326.2,561.3 333.6,544.8 341.0,549.4 348.3,596.9 355.1,586.2 362.4,564.6 369.8,521.4 377.2,543.8 384.6,558.0 391.9,578.2 399.3,567.7 406.0,553.8 413.4,567.6 420.8,575.2 427.5,598.0 435.5,567.1 442.9,541.4 450.3,557.3 457.0,585.8 464.4,598.0 471.8,559.1 478.5,592.7 485.9,560.0 493.2,550.9 500.6,598.0 508.0,579.6 514.7,521.2 522.1,557.3 529.5,567.0 536.8,554.2 544.2,575.3 551.6,590.5 559.0,576.5 565.7,585.1 573.1,587.2 580.4,564.2 587.8,577.6 595.2,590.5 602.6,591.7 609.3,593.7 616.7,592.6 624.0,593.7 631.4,593.7 638.2,590.5 645.5,587.1 652.9,576.8 660.3,586.2 667.6,586.3 674.4,572.9 681.8,445.5 689.1,539.9 696.5,571.0 703.9,562.9 710.6,549.6 718.0,586.1 725.4,571.7 732.7,561.6 740.1,575.7 747.5,588.2 754.8,589.4 762.2,591.5 769.0,592.6 776.3,593.7 783.7,585.1 791.1,585.2 797.8,522.8 805.2,595.8 812.6,593.7 819.9,568.0 827.3,503.0 834.7,521.2 841.4,598.0 848.8,531.0 856.8,530.6 864.2,544.7 871.5,510.2 878.9,550.5 886.3,566.1 893.0,596.9 900.4,598.0 907.1,596.9 914.5,598.0 921.9,598.0 929.2,571.7" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="64.0" y="614" font-size="11" text-anchor="middle" fill="#898781">0:00</text>
+<text x="248.2" y="614" font-size="11" text-anchor="middle" fill="#898781">0:30</text>
+<text x="432.5" y="614" font-size="11" text-anchor="middle" fill="#898781">1:00</text>
+<text x="616.7" y="614" font-size="11" text-anchor="middle" fill="#898781">1:30</text>
+<text x="800.9" y="614" font-size="11" text-anchor="middle" fill="#898781">2:00</text>
+<text x="500.0" y="636" font-size="12" text-anchor="middle" fill="#52514e">Tiempo del video (min:s)</text></svg>
