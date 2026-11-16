@@ -190,11 +190,11 @@ Comparación con los [criterios de la estrategia](Estrategia-de-Pruebas-Sprint-2
 
 ## 6. Defectos encontrados
 
-La prueba real en el Huawei, con la letra del sistema al 130 %, encontró cuatro defectos de interfaz. Los títulos partidos (#123) también se ven en el Honor X5d, que usa el mismo tamaño de letra. Se reportaron como issues con label `bug`:
+La prueba real en el Huawei, con la letra del sistema al 130 %, encontró cuatro defectos de interfaz. Los títulos partidos (#123) también se ven en el Honor X5d y en el Moto g41, que usan el mismo tamaño de letra. En el Moto el encabezado tapa el catálogo, y para seguir hubo que reducir la letra del sistema. Se reportaron como issues con label `bug`:
 
 | Issue | Defecto | Severidad |
 | :--- | :--- | :--- |
-| [#123](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/123) | Los títulos de las pantallas principales se parten a mitad de palabra (Huawei y Honor) | Media |
+| [#123](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/123) | Los títulos de las pantallas principales se parten a mitad de palabra. En el Moto g41 tapan el catálogo y bloquean HU01, HU02 y HU07 | Alta |
 | [#124](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/124) | Textos recortados: "Nuevo álbum" y la pestaña "Coleccionistas" | Baja |
 | [#125](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/125) | Enter en la descripción agrega líneas vacías y no cierra el teclado | Baja |
 | [#126](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/126) | El teclado tapa el campo de descripción | Media |
