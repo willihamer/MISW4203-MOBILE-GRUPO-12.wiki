@@ -43,7 +43,7 @@ Los dispositivos difieren en versión de Android (9, 15 y 17), en procesador (Hi
 
 **Videos de las sesiones:**
 - [Huawei Y9 2019](https://youtu.be/OUs7CQbDo-w)
-- Honor X5d: grabado con el grabador del sistema; el video se publica en YouTube y se enlaza aquí
+- Honor X5d: grabado con el grabador del sistema (2:27); se enlaza aquí al publicarse en YouTube
 - [Emulador API 37](https://youtube.com/shorts/uL6xzqBjqj0)
 
 ## 3. Resultados por dispositivo
@@ -117,7 +117,8 @@ En este recorrido, HU03 y HU04, y HU05 y HU06, se hicieron seguidas y en pocos s
 | Cierres inesperados y ANR | Ninguno |
 
 **Análisis**
-- **CPU:** los picos más altos (139 % y 120 %) son la primera carga del catálogo con sus portadas, en HU01, y guardar el álbum, en HU07. Fuera de esos momentos la CPU baja a menos de 50 %.
+- **Primera apertura:** en esta sesión fue la primera vez que la app cargaba datos en el teléfono, sin nada en caché. Por eso el catálogo mostró "Sincronizando biblioteca…" unos 15 segundos al inicio de HU01, mientras descargaba la lista y las portadas. En las pantallas siguientes la carga fue inmediata, porque los datos ya estaban en la caché.
+- **CPU:** los picos más altos (139 % y 120 %) son esa primera carga del catálogo en HU01 y guardar el álbum en HU07. Fuera de esos momentos la CPU baja a menos de 50 %.
 - **Memoria:** sube mientras se abren pantallas con imágenes y se estabiliza alrededor de 225–240 MB desde HU05, sin crecer al seguir navegando. Al final hay 98 vistas, casi las mismas que al empezar.
 - **Fluidez:** es mejor que en el Huawei (26 % de cuadros lentos frente a 41 %), con pantalla de menor resolución y Android 15.
 
