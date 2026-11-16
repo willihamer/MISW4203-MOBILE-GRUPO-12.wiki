@@ -103,6 +103,8 @@ La memoria de la tabla es la RSS del proceso. El % de CPU es sobre un núcleo, a
 | HU07 | 1:04–2:05 | 20 % | 120 % | 236 MB | 230 MB | 255 MB |
 | HU08 | 2:05–2:22 | 26 % | 69 % | 232 MB | 239 MB | 254 MB |
 
+En el Honor no se usó el Android Studio Profiler. La evidencia es el muestreo de CPU y memoria de la gráfica, los reportes de `meminfo` y `gfxinfo` y el video de la sesión.
+
 En este recorrido, HU03 y HU04, y HU05 y HU06, se hicieron seguidas y en pocos segundos, así que se agrupan. En HU08 se abrió el álbum creado y el formulario del track, pero el track no se guardó.
 
 | Medida de la sesión completa | Valor |
