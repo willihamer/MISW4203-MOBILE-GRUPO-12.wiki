@@ -40,7 +40,9 @@ Pendiente de elaboración durante el Sprint 3. Se documentarán el alcance de la
 
 ## Artefactos de prueba
 
-Pendientes de producción durante el Sprint 3: inventario de casos, scripts de Espresso y reportes de defectos, pruebas de reconocimiento aleatorias y exploración sistemática, revisión de accesibilidad y análisis de desempeño. Los resultados se vincularán aquí cuando se ejecuten las pruebas.
+[Accesibilidad de HU01 a HU09: diagnóstico, correcciones y evidencias en API 37](Accesibilidad-Sprint-3).
+
+Pendientes de producción durante el Sprint 3: inventario de casos, scripts de Espresso y reportes de defectos, pruebas de reconocimiento aleatorias y exploración sistemática y análisis de desempeño. Los resultados se vincularán aquí cuando se ejecuten las pruebas.
 
 ## Entregables
 
@@ -55,7 +57,7 @@ Pendientes de producción durante el Sprint 3: inventario de casos, scripts de E
 | Reportes de defectos | Pendiente del sprint |
 | Pruebas de reconocimiento aleatorias | Pendiente del sprint |
 | Pruebas de exploración sistemática | Pendiente del sprint |
-| Revisión de accesibilidad | Pendiente del sprint |
+| Revisión de accesibilidad | [Informe y evidencias de HU01 a HU09](Accesibilidad-Sprint-3) |
 | Análisis de desempeño: CPU y memoria | Pendiente del sprint |
 
 ## Reuniones

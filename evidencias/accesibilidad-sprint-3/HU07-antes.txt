@@ -1,0 +1,146 @@
+The following is a list of opportunities to improve the accessibility of Vinilos. Each item corresponds to an outlined area on the attached screenshot.
+
+Text Scaling
+co.edu.uniandes.vinilos:id/profile_chip
+This ViewGroup has a fixed height and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text contrast
+co.edu.uniandes.vinilos:id/profile_avatar
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 3.24. This ratio is based on an estimated foreground color of #4F86ED and an estimated background color of #F5F5FA. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Text contrast
+co.edu.uniandes.vinilos:id/name_required_badge
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 1.68. This ratio is based on an estimated foreground color of #383741 and an estimated background color of #0A0A14. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Text contrast
+[42,761][873,811]
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 1.82. This ratio is based on an estimated foreground color of #4F4D59 and an estimated background color of #272532. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Text contrast
+co.edu.uniandes.vinilos:id/cover_required_badge
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 1.78. This ratio is based on an estimated foreground color of #4B4F59 and an estimated background color of #242932. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Text contrast
+[42,1387][873,1437]
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 2.28. This ratio is based on an estimated foreground color of #4B4B52 and an estimated background color of #0A0A14. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Text contrast
+co.edu.uniandes.vinilos:id/genre_required_badge
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 1.82. This ratio is based on an estimated foreground color of #3B505D and an estimated background color of #0E2834. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Text contrast
+co.edu.uniandes.vinilos:id/genre_error
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 1.30. This ratio is based on an estimated foreground color of #36363E and an estimated background color of #23232C. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Text contrast
+co.edu.uniandes.vinilos:id/record_label_required_badge
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 4.29. This ratio is based on an estimated foreground color of #0B1723 and an estimated background color of #767C82. Consider increasing this item's text contrast ratio to 4.50 or greater. This item may be obscured by other on-screen content. Consider manually testing this item's contrast.
+
+Text contrast
+co.edu.uniandes.vinilos:id/record_label_error
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 1.06. This ratio is based on an estimated foreground color of #2D2631 and an estimated background color of #23232C. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Text contrast
+[42,2013][873,2063]
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 1.82. This ratio is based on an estimated foreground color of #594E5A and an estimated background color of #302734. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Text contrast
+co.edu.uniandes.vinilos:id/description_required_badge
+Consider increasing this item's text foreground to background contrast ratio.
+The item's text contrast ratio is 1.80. This ratio is based on an estimated foreground color of #4B4B52 and an estimated background color of #23232C. Consider increasing this item's text contrast ratio to 4.50 or greater.
+
+Unexposed Text
+co.edu.uniandes.vinilos:id/profile_chip
+Possible text detected: Coleccionista
+Ensure this item's accessibility label includes its visible text.
+
+Item descriptions
+co.edu.uniandes.vinilos:id/name_error
+Multiple items have the same description.
+This non-clickable item's speakable text: "Este campo es obligatorio" is identical to that of 4 other item(s).
+
+Item descriptions
+co.edu.uniandes.vinilos:id/name_required_badge
+Multiple items have the same description.
+This non-clickable item's speakable text: "Requerido" is identical to that of 5 other item(s).
+
+Text Scaling
+co.edu.uniandes.vinilos:id/profile_avatar
+This TextView has a fixed size and scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+co.edu.uniandes.vinilos:id/name_input
+This TextView has a fixed height and scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+co.edu.uniandes.vinilos:id/cover_input
+This TextView has a fixed height and scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+co.edu.uniandes.vinilos:id/release_date_input
+This TextView has a fixed height and scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+co.edu.uniandes.vinilos:id/genre_input
+This TextView has a fixed height and scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+co.edu.uniandes.vinilos:id/record_label_input
+This TextView has a fixed height and scalable text.
+Consider modifying the LayoutParams to allow for text expansion.
+
+Text Scaling
+co.edu.uniandes.vinilos:id/preview_cover_placeholder
+This ViewGroup has a fixed size and contains a TextView with scalable text.
+Consider modifying the LayoutParams to allow for text expansion. This item may be only partially visible within a scrollable container.
+
+Unexposed Text
+co.edu.uniandes.vinilos:id/release_date_input
+Possible text detected: Género *
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+co.edu.uniandes.vinilos:id/genre_input
+Possible text detected: Sello discográfico *
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+co.edu.uniandes.vinilos:id/genre_input
+Possible text detected: Selecciona un sello
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+co.edu.uniandes.vinilos:id/record_label_input
+Possible text detected: producción..
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+co.edu.uniandes.vinilos:id/record_label_input
+Possible text detected: Reseña histórica, estilo musical o notas de
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+co.edu.uniandes.vinilos:id/description_input
+Possible text detected: Cancelar
+Ensure this item's accessibility label includes its visible text.
+
+Unexposed Text
+co.edu.uniandes.vinilos:id/description_input
+Possible text detected: Guardar álbum
+Ensure this item's accessibility label includes its visible text.
