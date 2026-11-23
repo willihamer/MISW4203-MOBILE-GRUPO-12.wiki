@@ -144,6 +144,8 @@ Criterios de aceptación:
 
 ### HU11 - Agregar álbum a coleccionista
 
+[Consultar pantallas y recorrido de HU11](Diseno-por-Historia#hu11)
+
 **Como** coleccionista **quiero** agregar un álbum **para** poder venderlo o intercambiarlo.
 
 Criterios de aceptación:

@@ -16,6 +16,7 @@ Las acciones de HU09 en adelante que aparecen en algunas capturas son una explor
 | HU06 - Consultar detalle de un coleccionista | 3 | 5 | [Pantallas y recorrido](#hu06) |
 | HU07 - Crear un álbum | 3 | 8 | [Pantallas y recorrido](#hu07) |
 | HU08 - Asociar tracks a un álbum | 3 | 5 | [Pantallas y recorrido](#hu08) |
+| HU11 - Agregar álbum a coleccionista | 3 | 5 | [Pantallas y recorrido](#hu11) |
 
 <a id="hu01"></a>
 
@@ -127,3 +128,16 @@ Las acciones de HU09 en adelante que aparecen en algunas capturas son una explor
 [Abrir flujo en Figma](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-228&starting-point-node-id=1%3A228) · [Ver criterios y tareas](Backlog-de-Producto)
 
 <img src="images/prototipo/P09-agregar-track.png" width="260" alt="HU08: P09-agregar-track">
+
+
+<a id="hu11"></a>
+
+## HU11 Agregar álbum a coleccionista
+
+**Recorrido previsto:** P02c → P03c → P11: abrir el detalle de un álbum en modo coleccionista, seleccionar Mi colección y registrar el precio y el estado.
+
+**Componentes:** Precio (COP), selector de estado Activo / Inactivo, validación de campos obligatorios, aviso si el álbum ya está en la colección y acciones de agregar, cancelar y cerrar.
+
+[Abrir flujo en Figma](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-228&starting-point-node-id=1%3A228) · [Ver criterios y tareas](Backlog-de-Producto#hu11---agregar-%C3%A1lbum-a-coleccionista)
+
+<img src="images/prototipo/P11-agregar-a-mi-coleccion.png" width="260" alt="HU11: P11-agregar-a-mi-coleccion">

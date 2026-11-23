@@ -22,10 +22,10 @@ El espacio de nombres base es `co.edu.uniandes.vinilos`. `MainActivity` aloja el
 
 | Paquete | Contenido representativo |
 | --- | --- |
-| `ui` | `album.list/detail/create/track`, `artist.list/detail`, `collector.list/detail`, `common`, `profile` |
+| `ui` | `album.list/detail/create/track/comment/collection`, `artist.list/detail`, `collector.list/detail`, `common`, `profile` |
 | `di` | AppContainer |
 | `data.repository` | Interfaces de repositorio e implementaciones |
-| `data.model` | Album, Artist, Collector, Track, Performer, Genre, ArtistType y Profile |
+| `data.model` | Album, Artist, Collector, CollectorDetail, CollectorAlbum, CollectorAlbumStatus, NewCollectorAlbum, Comment, NewComment, Track, Performer, Genre, ArtistType y Profile |
 | `data.network` | VinilosApi, NetworkServiceAdapter, AppError y NetworkIdlingResource |
 | `data.network.dto` | Clases de transferencia para los recursos de la API |
 | `data.network.mapper` | Funciones de conversión DTO → modelo |
@@ -43,6 +43,7 @@ Dentro de UI, las funcionalidades utilizan `ui.common`, mientras ViewModelFactor
 | HU03 | Consultar listado de artistas | ArtistListFragment / ArtistListViewModel | ArtistRepository.getArtists | GET /musicians + GET /bands | 01, 02, 04, 06, 07 |
 | HU04 | Consultar detalle de artista | ArtistDetailFragment / ArtistDetailViewModel | ArtistRepository.getArtist | GET /musicians/{id} o GET /bands/{id} | 01, 02, 04, 06, 07 |
 | HU05 | Consultar listado de coleccionistas | CollectorListFragment / CollectorListViewModel | CollectorRepository.getCollectors | GET /collectors | 01, 02, 05, 06, 07 |
+| HU11 | Agregar álbum a coleccionista | AddCollectorAlbumBottomSheet / AddCollectorAlbumViewModel | CollectorRepository.addAlbum | GET y POST /collectors/{id}/albums/{id} | 01, 02, 05, 06, 07 |
 
 En todas las filas, el acceso HTTP atraviesa la implementación del repositorio, NetworkServiceAdapter y VinilosApi.
 
