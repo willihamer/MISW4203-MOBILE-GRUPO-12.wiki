@@ -33,8 +33,8 @@ Reunión obligatoria: **lunes, 8:30 p. m. - 9:30 p. m. (GMT-5), Google Meet**. R
 | :--- | :---: | :--- | :---: |
 | 📌 **[Inception](Inception)** | 1-2 | Backlog, planeación, tablero, prototipo UX/UI | ✅ Completo |
 | 🚀 **[Sprint 1](Sprint-1)** | 3-4 | HU01, HU02 + arquitectura base | ✅ Completo |
-| 🚀 **[Sprint 2](Sprint-2)** | 5-6 | HU05 a HU08 + análisis de desempeño | 🟡 En curso |
-| 🚀 **[Sprint 3](Sprint-3)** | 7-8 | HU09 a HU12 + análisis de desempeño, accesibilidad y pruebas de reconocimiento | ⚪ Pendiente |
+| 🚀 **[Sprint 2](Sprint-2)** | 5-6 | HU05 a HU08 + análisis de desempeño | ✅ Completo |
+| 🚀 **[Sprint 3](Sprint-3)** | 7-8 | HU09 a HU12 + análisis de desempeño, accesibilidad y pruebas de reconocimiento | 🟡 En curso |
 
 ---
 
@@ -50,7 +50,7 @@ Evidencia de las reuniones y documentos producidos cada semana.
 | 4 | Sprint 1 | [Acta semana 4](Acta-Semana-4) | [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) · [Resultados de integración](Resultados-de-Pruebas-2026-10-31) |
 | 5 | Sprint 2 | [Acta semana 5](Acta-Semana-5) | [Asignación de HU05 a HU08](Acta-Semana-5#4-asignación-de-historias-de-usuario) · [Pruebas de HU05](Pruebas-HU05) · [Resultados de pruebas](Resultados-de-Pruebas-2026-11-08) |
 | 6 | Sprint 2 | [Acta semana 6](Acta-Semana-6) | [Revisión de la nota del Sprint 1](Acta-Semana-6#3-revisión-de-la-nota-del-sprint-1) · [Estrategia de pruebas](Estrategia-de-Pruebas-Sprint-2) |
-| 7 | Sprint 3 | - | - |
+| 7 | Sprint 3 | [Acta semana 7](Acta-Semana-7) | [Asignación de HU09 a HU12](Acta-Semana-7#4-asignación-de-historias-del-sprint-3) · [Accesibilidad del Sprint 3](Accesibilidad-Sprint-3) |
 | 8 | Sprint 3 | - | - |
 
 ---

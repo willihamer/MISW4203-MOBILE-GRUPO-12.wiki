@@ -9,6 +9,7 @@
 - [Acta semana 4](Acta-Semana-4)
 - [Acta semana 5](Acta-Semana-5)
 - [Acta semana 6](Acta-Semana-6)
+- [Acta semana 7](Acta-Semana-7)
 
 **[Inception](Inception)**
 - [Estado de los entregables](Inception#-estado-de-los-entregables)
