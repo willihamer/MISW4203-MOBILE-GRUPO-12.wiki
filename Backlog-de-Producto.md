@@ -134,6 +134,8 @@ Criterios de aceptación:
 
 ### HU10 - Agregar artistas favoritos
 
+[Consultar pantallas y recorrido de HU10](Diseno-por-Historia#hu10)
+
 **Como** coleccionista **quiero** agregar mis artistas favoritos **para** que los demás usuarios conozcan mis gustos musicales.
 
 Criterios de aceptación:

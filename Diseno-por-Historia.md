@@ -16,6 +16,7 @@ Las acciones de HU09 en adelante que aparecen en algunas capturas son una explor
 | HU06 - Consultar detalle de un coleccionista | 3 | 5 | [Pantallas y recorrido](#hu06) |
 | HU07 - Crear un álbum | 3 | 8 | [Pantallas y recorrido](#hu07) |
 | HU08 - Asociar tracks a un álbum | 3 | 5 | [Pantallas y recorrido](#hu08) |
+| HU10 - Agregar artistas favoritos | 3 | 3 | [Pantallas y recorrido](#hu10) |
 | HU11 - Agregar álbum a coleccionista | 3 | 5 | [Pantallas y recorrido](#hu11) |
 
 <a id="hu01"></a>
@@ -128,6 +129,21 @@ Las acciones de HU09 en adelante que aparecen en algunas capturas son una explor
 [Abrir flujo en Figma](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-228&starting-point-node-id=1%3A228) · [Ver criterios y tareas](Backlog-de-Producto)
 
 <img src="images/prototipo/P09-agregar-track.png" width="260" alt="HU08: P09-agregar-track">
+
+
+<a id="hu10"></a>
+
+## HU10 Agregar artistas favoritos
+
+**Recorrido previsto:** P04 → P05 o P05b: en modo coleccionista, abrir el detalle de un músico o una banda y tocar el corazón junto al nombre para agregarlo a los favoritos; el artista aparece luego en P07, en el detalle del coleccionista.
+
+**Componentes:** Botón de favorito activo (relleno) o inactivo (contorno), oculto en modo visitante; mensaje de confirmación, aviso si el artista ya es favorito y mensaje de error que permite reintentar.
+
+[Abrir flujo en Figma](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-228&starting-point-node-id=1%3A228) · [Ver criterios y tareas](Backlog-de-Producto#hu10---agregar-artistas-favoritos)
+
+<img src="images/prototipo/P05-detalle-musico.png" width="260" alt="HU10: P05-detalle-musico">
+
+<img src="images/prototipo/P05b-detalle-banda.png" width="260" alt="HU10: P05b-detalle-banda">
 
 
 <a id="hu11"></a>

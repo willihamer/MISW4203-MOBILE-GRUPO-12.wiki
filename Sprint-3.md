@@ -22,7 +22,7 @@ HU06 a HU08 se adelantaron al [Sprint 2](Sprint-2#historias-de-usuario). El Spri
 
 ## Diseño de UI
 
-Las pantallas de HU09 a HU12 se diseñan en la primera tarea de cada historia (HU09-01, HU10-01, HU11-01 y HU12-01) y se agregan a [Diseño por historia](Diseno-por-Historia) ([HU11](Diseno-por-Historia#hu11)), siguiendo los componentes del [prototipo general](Prototipo-UX-UI).
+Las pantallas de HU09 a HU12 se diseñan en la primera tarea de cada historia (HU09-01, HU10-01, HU11-01 y HU12-01) y se agregan a [Diseño por historia](Diseno-por-Historia) ([HU10](Diseno-por-Historia#hu10) · [HU11](Diseno-por-Historia#hu11)), siguiendo los componentes del [prototipo general](Prototipo-UX-UI).
 
 <a id="arquitectura"></a>
 
@@ -41,6 +41,7 @@ Pendiente de elaboración durante el Sprint 3. Se documentarán el alcance de la
 ## Artefactos de prueba
 
 - [Accesibilidad de HU01 a HU09: diagnóstico, correcciones y evidencias en API 37](Accesibilidad-Sprint-3).
+- [Inventario y pruebas de HU10 — Agregar artistas favoritos](Pruebas-HU10).
 - [Inventario y pruebas de HU11 — Agregar álbum a coleccionista](Pruebas-HU11).
 
 Pendientes de producción durante el Sprint 3: inventario consolidado de casos, scripts de Espresso y reportes de defectos, pruebas de reconocimiento aleatorias y exploración sistemática y análisis de desempeño. Los resultados se vincularán aquí cuando se ejecuten las pruebas.
@@ -53,8 +54,8 @@ Pendientes de producción durante el Sprint 3: inventario consolidado de casos, 
 | README con setup y dependencias | [README](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12#readme) |
 | Documentos de diseño y arquitectura | Pendiente del sprint |
 | Estrategia de pruebas | Pendiente del sprint |
-| Inventario de pruebas | [Inventario HU11](Pruebas-HU11) · resto pendiente del sprint |
-| Scripts de prueba | [`HU11AddCollectorAlbumTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU11AddCollectorAlbumTest.kt) · resto pendiente del sprint |
+| Inventario de pruebas | [Inventario HU10](Pruebas-HU10) · [Inventario HU11](Pruebas-HU11) · resto pendiente del sprint |
+| Scripts de prueba | [`HU10AddFavoriteArtistTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU10AddFavoriteArtistTest.kt) · [`HU11AddCollectorAlbumTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU11AddCollectorAlbumTest.kt) · resto pendiente del sprint |
 | Reportes de defectos | Pendiente del sprint |
 | Pruebas de reconocimiento aleatorias | Pendiente del sprint |
 | Pruebas de exploración sistemática | Pendiente del sprint |
