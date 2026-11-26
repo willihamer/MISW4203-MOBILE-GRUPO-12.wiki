@@ -115,7 +115,7 @@ La estrategia combina tres herramientas de prueba sobre la app instalada, cada u
 | :--- | :--- | :--- | :---: |
 | **Espresso** | E2E automatizada con guion: cada escenario sigue los pasos de un criterio de aceptación y verifica el resultado esperado. | El equipo, en una clase por historia | [6](#6-implementación-con-espresso) |
 | **Android Monkey** | Reconocimiento **aleatorio**: miles de eventos al azar, sin conocer la pantalla. | La herramienta, con una semilla fija | [7.1](#71-aleatorias-android-monkey) |
-| **Robo test de Firebase Test Lab** | Reconocimiento con **exploración sistemática**: un *crawler* lee la interfaz, prueba cada elemento y arma el grafo de pantallas. | La herramienta, a partir de la pantalla inicial | [7.2](#72-exploración-sistemática-robo-test-de-firebase-test-lab) |
+| **Robo test de Firebase Test Lab** | Reconocimiento con **exploración sistemática**: un *crawler* lee la interfaz, prueba cada elemento y arma el grafo de pantallas. | La herramienta, a partir de la pantalla inicial | [7.2](#72-exploración-sistemática-robo-test) |
 
 | Nivel | Tipo | Técnica | Descripción | Objetivo |
 | :--- | :--- | :--- | :--- | :---: |
@@ -295,7 +295,7 @@ Las pruebas de reconocimiento recorren la app sin un guion escrito por una perso
 
 `--pct-syskeys 0` evita que Monkey pulse las teclas del sistema y salga de la app con frecuencia; la semilla hace que la ejecución sea repetible.
 
-### 7.2 Exploración sistemática: Robo test de Firebase Test Lab
+### 7.2 Exploración sistemática: Robo test
 
 A diferencia de Monkey, que toca posiciones al azar, Robo test analiza la estructura de cada pantalla, ejecuta las acciones posibles (tocar, escribir, desplazar, volver) y lleva la cuenta de lo que ya visitó para llegar a pantallas nuevas.
 
