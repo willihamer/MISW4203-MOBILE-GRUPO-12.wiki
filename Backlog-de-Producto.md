@@ -124,6 +124,8 @@ Criterios de aceptación:
 
 ### HU09 - Comentar un álbum
 
+[Consultar pantallas y recorrido de HU09](Diseno-por-Historia#hu09)
+
 **Como** coleccionista **quiero** comentar un álbum **para** dar a conocer mi opinión.
 
 Criterios de aceptación:
@@ -157,6 +159,8 @@ Criterios de aceptación:
 - La opción solo está disponible en modo coleccionista.
 
 ### HU12 - Agregar músicos a una banda
+
+[Consultar pantallas y recorrido de HU12](Diseno-por-Historia#hu12)
 
 **Como** coleccionista **quiero** agregar músicos a una banda **para** actualizar su información.
 

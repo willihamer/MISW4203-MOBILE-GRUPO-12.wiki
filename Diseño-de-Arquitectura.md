@@ -45,6 +45,7 @@ Dentro de UI, las funcionalidades utilizan `ui.common`, mientras ViewModelFactor
 | HU05 | Consultar listado de coleccionistas | CollectorListFragment / CollectorListViewModel | CollectorRepository.getCollectors | GET /collectors | 01, 02, 05, 06, 07 |
 | HU10 | Agregar artistas favoritos | ArtistDetailFragment / ArtistDetailViewModel | CollectorRepository.addFavoriteArtist | GET /collectors/{id}/performers + POST /collectors/{id}/musicians/{id} o POST /collectors/{id}/bands/{id} | 01, 02, 04, 05, 06, 07 |
 | HU11 | Agregar álbum a coleccionista | AddCollectorAlbumBottomSheet / AddCollectorAlbumViewModel | CollectorRepository.addAlbum | GET y POST /collectors/{id}/albums/{id} | 01, 02, 05, 06, 07 |
+| HU12 | Agregar músicos a una banda | AddBandMemberBottomSheet / AddBandMemberViewModel | ArtistRepository.getAvailableMusicians + ArtistRepository.addMusiciansToBand | GET /musicians + GET /bands/{id} + POST /bands/{id}/musicians/{id} | 01, 02, 04, 06, 07 |
 
 En todas las filas, el acceso HTTP atraviesa la implementación del repositorio, NetworkServiceAdapter y VinilosApi.
 

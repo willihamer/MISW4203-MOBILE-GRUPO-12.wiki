@@ -1,10 +1,10 @@
 # Diseño por historia de usuario
 
-Esta página relaciona las ocho historias del MVP con sus pantallas y recorridos en Figma. Los criterios de aceptación, puntos y tareas se mantienen en el [backlog de producto](Backlog-de-Producto); los componentes y transiciones completos están en [Prototipo UX/UI](Prototipo-UX-UI).
+Esta página relaciona las doce historias del proyecto con sus pantallas y recorridos en Figma. Los criterios de aceptación, puntos y tareas se mantienen en el [backlog de producto](Backlog-de-Producto); los componentes y transiciones completos están en [Prototipo UX/UI](Prototipo-UX-UI).
 
 Las capturas muestran el estado inicial de cada pantalla. Las pantallas largas se consultan mediante desplazamiento en Figma. El prototipo representa la interacción prevista; la implementación y sus pruebas corresponden a los sprints de desarrollo.
 
-Las acciones de HU09 en adelante que aparecen en algunas capturas son una exploración adicional y quedan fuera del MVP de ocho historias.
+El MVP planeado en Inception tenía ocho historias. Al completarlo antes de lo previsto, el equipo agregó HU09 a HU12 para el Sprint 3, con sus pantallas P10, P11 y P12.
 
 | Historia | Sprint | Puntos | Diseño |
 | :--- | :---: | :---: | :--- |
@@ -13,11 +13,13 @@ Las acciones de HU09 en adelante que aparecen en algunas capturas son una explor
 | HU03 - Consultar listado de artistas | 2 | 3 | [Pantallas y recorrido](#hu03) |
 | HU04 - Consultar detalle de un artista | 2 | 5 | [Pantallas y recorrido](#hu04) |
 | HU05 - Consultar listado de coleccionistas | 2 | 3 | [Pantallas y recorrido](#hu05) |
-| HU06 - Consultar detalle de un coleccionista | 3 | 5 | [Pantallas y recorrido](#hu06) |
-| HU07 - Crear un álbum | 3 | 8 | [Pantallas y recorrido](#hu07) |
-| HU08 - Asociar tracks a un álbum | 3 | 5 | [Pantallas y recorrido](#hu08) |
+| HU06 - Consultar detalle de un coleccionista | 2 | 5 | [Pantallas y recorrido](#hu06) |
+| HU07 - Crear un álbum | 2 | 8 | [Pantallas y recorrido](#hu07) |
+| HU08 - Asociar tracks a un álbum | 2 | 5 | [Pantallas y recorrido](#hu08) |
+| HU09 - Comentar un álbum | 3 | 5 | [Pantallas y recorrido](#hu09) |
 | HU10 - Agregar artistas favoritos | 3 | 3 | [Pantallas y recorrido](#hu10) |
 | HU11 - Agregar álbum a coleccionista | 3 | 5 | [Pantallas y recorrido](#hu11) |
+| HU12 - Agregar músicos a una banda | 3 | 3 | [Pantallas y recorrido](#hu12) |
 
 <a id="hu01"></a>
 
@@ -131,6 +133,19 @@ Las acciones de HU09 en adelante que aparecen en algunas capturas son una explor
 <img src="images/prototipo/P09-agregar-track.png" width="260" alt="HU08: P09-agregar-track">
 
 
+<a id="hu09"></a>
+
+## HU09 Comentar un álbum
+
+**Recorrido previsto:** P02c → P03c → P10: abrir el detalle de un álbum en modo coleccionista, seleccionar Comentar, calificar de 1 a 5 y escribir la reseña; el comentario aparece en el detalle del álbum.
+
+**Componentes:** Calificación con estrellas, reseña, validación de campos obligatorios, lista de comentarios del álbum con su estado vacío y acciones de publicar, cancelar y cerrar.
+
+[Abrir flujo en Figma](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-228&starting-point-node-id=1%3A228) · [Ver criterios y tareas](Backlog-de-Producto#hu09---comentar-un-%C3%A1lbum)
+
+<img src="images/prototipo/P10-comentar-album.png" width="260" alt="HU09: P10-comentar-album">
+
+
 <a id="hu10"></a>
 
 ## HU10 Agregar artistas favoritos
@@ -157,3 +172,18 @@ Las acciones de HU09 en adelante que aparecen en algunas capturas son una explor
 [Abrir flujo en Figma](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-228&starting-point-node-id=1%3A228) · [Ver criterios y tareas](Backlog-de-Producto#hu11---agregar-%C3%A1lbum-a-coleccionista)
 
 <img src="images/prototipo/P11-agregar-a-mi-coleccion.png" width="260" alt="HU11: P11-agregar-a-mi-coleccion">
+
+
+<a id="hu12"></a>
+
+## HU12 Agregar músicos a una banda
+
+**Recorrido previsto:** P04 → P05b → P12: en modo coleccionista, abrir el detalle de una banda, tocar Agregar músico en la sección de integrantes, buscar y escoger uno o varios músicos; los músicos aparecen luego entre los integrantes de la banda.
+
+**Componentes:** Nombre de la banda, búsqueda de músicos, lista con foto e indicador de selección que excluye a los integrantes actuales, estados vacío, sin resultados y error con reintento, y acciones de cancelar, cerrar y agregar a la banda.
+
+[Abrir flujo en Figma](https://www.figma.com/proto/catkjQFyU8dTXPvyGDPYbF/Vinilos-APP?page-id=0%3A1&node-id=1-228&starting-point-node-id=1%3A228) · [Ver criterios y tareas](Backlog-de-Producto#hu12---agregar-m%C3%BAsicos-a-una-banda)
+
+<img src="images/prototipo/P05b-detalle-banda.png" width="260" alt="HU12: P05b-detalle-banda">
+
+<img src="images/prototipo/P12-agregar-musico-banda.png" width="260" alt="HU12: P12-agregar-musico-banda">
