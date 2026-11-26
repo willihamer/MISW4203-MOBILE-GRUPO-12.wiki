@@ -106,9 +106,26 @@ La entrega final pide, para todas las historias, buenas prácticas de memoria, p
 
 ## 💬 Retroalimentación de Uniandes
 
-| Fecha | Comentario | Acción | Issue |
-| :--- | :--- | :--- | :--- |
-| | | | |
+Retroalimentación del avance del Sprint 3. **Resultado del avance: 94 / 100.**
+
+| Dimensión | Puntos | Comentario del tutor |
+| :--- | :---: | :--- |
+| Prácticas ágiles | 5 / 8 | *Van por buen camino!* Repositorio accesible, código en la rama principal y retrospectiva con la nota completa. Faltaban el APK y el release etiquetado, y había evidencia de la reunión de una sola semana. |
+| Documentación | 12 / 12 | *Muy bien!* Diseño arquitectónico, estrategia de pruebas, reflexión de la estimación, gráfica de velocidad, microoptimizaciones, buenas prácticas, perfilamiento y accesibilidad con la nota completa. |
+| Diseño y construcción | 48 / 48 | *Muy bien!* Diagramas UML, coherencia con el código, MVVM, Repository y Service Adapter, microoptimizaciones, memoria, ANR, accesibilidad, consumo de la API y README con la nota completa. |
+| Calidad | 29 / 32 | *Muy bien!* "El nivel código del TNT no existe, tiene otro nombre" y "no se ve el resultado de las pruebas de reconocimiento ni exploración sistemática". El resto, incluidas las historias, Android L, Espresso y Accessibility Scanner, con la nota completa. |
+
+**Causa principal:** en la fecha de revisión todavía no estaban el release del Sprint 3 con su APK ni el acta de la semana 8, y los resultados de las pruebas de reconocimiento no se habían publicado. Las observaciones del Sprint 2 sobre velocidad, microoptimizaciones, perfilamiento, memoria y diagramas quedaron resueltas: Documentación y Diseño y construcción obtuvieron la nota completa.
+
+### Acciones frente a las observaciones
+
+| Criterio | Puntos | Acción y evidencia | Responsable |
+| :--- | :---: | :--- | :--- |
+| El APK está disponible en el repositorio | 0 / 1 | Release del Sprint 3 con el APK en [Releases](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases) ([TR-18](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/48)). | Juan Diego |
+| La versión aparece etiquetada como release | 0 / 1 | Etiqueta del release del Sprint 3 sobre `main` ([TR-18](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/48)). | Juan Diego |
+| Evidencia de las reuniones de las semanas 7 y 8 | 1 / 2 | Actas de las [semana 7](Acta-Semana-7) y [semana 8](Acta-Semana-8), enlazadas en [Reuniones](#reuniones). | Juan Diego |
+| La estrategia de pruebas es clara | 1 / 2 | En el [TNT](Estrategia-de-Pruebas-Sprint-3#3-tnt-técnicas-niveles-y-tipos-de-pruebas), el análisis estático con Android Lint pasa del nivel "Código" al nivel **Unidad**, el mismo de las pruebas unitarias. Los niveles del TNT quedan en unidad y sistema. | Diego |
+| Resultados de E2E, reconocimiento y perfilamiento en el repositorio | 1 / 3 | [Resultados de pruebas del Sprint 3](Resultados-de-Pruebas-Sprint-3) en una sola página: [Espresso](Resultados-de-Pruebas-Sprint-3#espresso) con 86 de 86 escenarios en API 21 y API 37, [exploración sistemática con Robo test](Resultados-de-Pruebas-Sprint-3#robo) en Firebase Test Lab y Monkey con sus semillas. | Diego y Juan Diego |
 
 <a id="velocidad"></a>
 

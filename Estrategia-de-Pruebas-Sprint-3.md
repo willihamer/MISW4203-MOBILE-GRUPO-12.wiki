@@ -121,7 +121,7 @@ La estrategia combina tres herramientas de prueba sobre la app instalada, cada u
 | :--- | :--- | :--- | :--- | :---: |
 | **Sistema** | Funcional, caja negra | **E2E automatizada con Espresso contra el backend real** | Escenarios de lectura de HU01 a HU06 con datos semilla conocidos. | [OBJ-01], [OBJ-02] |
 | **Sistema** | Funcional, caja negra | **E2E automatizada con Espresso contra MockWebServer** | Errores HTTP, listas vacías y **todas las escrituras** (HU07 a HU12), para no alterar los datos compartidos. | [OBJ-01], [OBJ-02] |
-| **Componente** | Funcional, caja blanca | **Pruebas unitarias JVM** | ViewModels, repositorios, mapeadores y Service Adapter con una API falsa y corrutinas de prueba. | [OBJ-03] |
+| **Unidad** | Funcional, caja blanca | **Pruebas unitarias JVM** | ViewModels, repositorios, mapeadores y Service Adapter con una API falsa y corrutinas de prueba. | [OBJ-03] |
 | **Sistema** | Regresión | **Suite completa en cada PR** | Las 86 pruebas Espresso y las pruebas unitarias en cada integración y antes del release. | [OBJ-03] |
 | **Sistema** | Compatibilidad | **Matriz de API** | Suite completa en API 21 y API 37. | [OBJ-03] |
 | **Sistema** | Funcional, caja negra, **aleatoria** | **Reconocimiento aleatorio con Android Monkey** | Eventos aleatorios (toques, gestos, navegación) con semilla fija; el oráculo es implícito: sin cierres ni ANR. | [OBJ-04] |
@@ -129,7 +129,7 @@ La estrategia combina tres herramientas de prueba sobre la app instalada, cada u
 | **Sistema** | Funcional, caja negra | **E2E manuales y exploratorias** | Instalación del APK, pérdida de conexión, rotación y fidelidad con el prototipo. | [OBJ-02] |
 | **Sistema** | No funcional, **accesibilidad** | **Accessibility Scanner y TalkBack** | Área táctil, contraste, descripciones, encabezados, foco en errores y escalado de texto. | [OBJ-05] |
 | **Sistema** | No funcional, **desempeño** | **Perfilamiento en dispositivos físicos** | CPU, memoria, red, fluidez, arranque y ANR por historia. | [OBJ-06] |
-| **Código** | Estático | **Android Lint** | Microoptimizaciones, recursos sin uso y APIs por versión. | [OBJ-06] |
+| **Unidad** | Estático | **Android Lint** | Microoptimizaciones, recursos sin uso y APIs por versión. | [OBJ-06] |
 
 ---
 
