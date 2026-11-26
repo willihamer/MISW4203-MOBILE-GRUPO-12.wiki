@@ -1,6 +1,69 @@
-# 🤖 Exploración sistemática con Robo test — Sprint 3
+# 🧪 Resultados de pruebas — Sprint 3
 
-Resultados de la **prueba de reconocimiento por exploración sistemática** de Vinilos con **Robo test de Firebase Test Lab**, según la [sección 7.2 de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#72-exploración-sistemática-robo-test).
+Evidencia de la ejecución de las pruebas de la entrega final sobre la versión con las **doce historias** integradas en `develop` ([`d897807`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/commit/d8978079389c5e2b3d0467acc8f184ecea42e733)). Reúne en una sola página las tres herramientas de la [estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#3-tnt-técnicas-niveles-y-tipos-de-pruebas):
+
+| Herramienta | Tipo de prueba | Sección |
+| :--- | :--- | :---: |
+| **Espresso** | E2E automatizada con guion | [Espresso](#espresso) |
+| **Robo test de Firebase Test Lab** | Reconocimiento con exploración sistemática | [Robo test](#robo) |
+
+## Resumen
+
+| Comprobación | Resultado | Evidencia |
+| :--- | :--- | :--- |
+| Espresso, Nexus 5 con Android 5.0 (API 21) | 86 de 86 escenarios | [Salida de la ejecución](evidencias/pruebas/2026-11-25/espresso-api21.txt) |
+| Espresso, Medium Phone (API 37) | 86 de 86 escenarios | [Salida de la ejecución](evidencias/pruebas/2026-11-25/espresso-api37.txt) |
+| Pruebas unitarias | 169 casos, 0 fallos | `testDebugUnitTest` |
+| Android Lint, reglas por defecto | 0 avisos | `lintDebug` |
+| Robo test, Pixel 3 (API 28) | Passed: 105 acciones, 35 pantallas, sin cierres ni ANR | [Acciones](evidencias/pruebas/2026-11-25/robo-pixel3-api28-acciones.json) · [Accesibilidad](evidencias/pruebas/2026-11-25/robo-pixel3-api28-accesibilidad.json) |
+| Robo test, Medium Phone (API 36) | Passed: 110 acciones, 29 pantallas, sin cierres ni ANR | [Acciones](evidencias/pruebas/2026-11-25/robo-mediumphone-api36-acciones.json) · [Accesibilidad](evidencias/pruebas/2026-11-25/robo-mediumphone-api36-accesibilidad.json) |
+| Defectos encontrados | 2 de la app, corregidos y cerrados | [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3) |
+
+APK evaluado: `app-debug.apk` ([SHA-256](evidencias/pruebas/2026-11-25/apk-sha256.txt)).
+
+---
+
+<a id="espresso"></a>
+
+## Pruebas E2E con Espresso
+
+Los 86 escenarios de las [14 clases de Espresso](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/androidTest/java/co/edu/uniandes/vinilos) se ejecutaron completos en los dos emuladores de la [matriz de dispositivos](Estrategia-de-Pruebas-Sprint-3#52-matriz-de-dispositivos). Las lecturas usan el backend desplegado; los errores HTTP y todas las escrituras (HU07 a HU12) usan MockWebServer, para no alterar los datos compartidos.
+
+| Clase | Historia | Escenarios | Nexus 5, API 21 | Medium Phone, API 37 |
+| :--- | :--- | :---: | :---: | :---: |
+| `AlbumErrorFlowTest` | Errores HTTP y estados de carga del catálogo y el detalle | 5 | 5 de 5 | 5 de 5 |
+| `HU01AlbumCatalogTest` | HU01 | 6 | 6 de 6 | 6 de 6 |
+| `HU02AlbumDetailTest` | HU02 | 6 | 6 de 6 | 6 de 6 |
+| `HU03ArtistListTest` | HU03 | 5 | 5 de 5 | 5 de 5 |
+| `HU04ArtistDetailTest` | HU04 | 4 | 4 de 4 | 4 de 4 |
+| `HU05CollectorListTest` | HU05 | 8 | 8 de 8 | 8 de 8 |
+| `HU06CollectorDetailTest` | HU06 | 7 | 7 de 7 | 7 de 7 |
+| `HU07CreateAlbumTest` | HU07 | 6 | 6 de 6 | 6 de 6 |
+| `HU08AddTrackTest` | HU08 | 7 | 7 de 7 | 7 de 7 |
+| `HU09AddCommentTest` | HU09 | 7 | 7 de 7 | 7 de 7 |
+| `HU10AddFavoriteArtistTest` | HU10 | 6 | 6 de 6 | 6 de 6 |
+| `HU11AddCollectorAlbumTest` | HU11 | 8 | 8 de 8 | 8 de 8 |
+| `HU12AddBandMemberTest` | HU12 | 8 | 8 de 8 | 8 de 8 |
+| `ProfileSelectionTest` | Selección de perfil | 3 | 3 de 3 | 3 de 3 |
+| **Total** | | **86** | **86 de 86** | **86 de 86** |
+
+Duración de la suite: 9 min 7 s en API 21 y 4 min 37 s en API 37.
+
+**Defectos encontrados:** en la primera regresión fallaban cuatro escenarios. Dos eran defectos de la app ([#132](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/132) y [#133](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/133)) y dos, problemas de las pruebas. Se corrigieron en el [PR #134](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/134) antes de la ejecución que reporta esta página. El análisis está en [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3).
+
+**Reproducción**, con un emulador conectado:
+
+```powershell
+.\gradlew.bat testDebugUnitTest lintDebug connectedDebugAndroidTest
+```
+
+---
+
+<a id="robo"></a>
+
+## Reconocimiento: exploración sistemática con Robo test
+
+Prueba de reconocimiento por exploración sistemática con **Robo test de Firebase Test Lab**, según la [sección 7.2 de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#72-exploración-sistemática-robo-test).
 
 A diferencia de las pruebas con Espresso, Robo test no sigue un guion. Analiza la estructura de cada pantalla, ejecuta las acciones posibles (tocar, escribir, desplazar y volver) y lleva la cuenta de lo que ya visitó para llegar a pantallas nuevas. A diferencia de Monkey, no toca posiciones al azar: recorre los elementos de la interfaz uno por uno. El oráculo es implícito: la app no debe cerrarse, mostrar un ANR ni quedar en una pantalla sin salida.
 
@@ -14,9 +77,7 @@ A diferencia de las pruebas con Espresso, Robo test no sigue un guion. Analiza l
 | Comando | `gcloud firebase test android run --type robo --app app-debug.apk --device model=blueline,version=28,locale=es,orientation=portrait --device model=MediumPhone.arm,version=36,locale=es,orientation=portrait --timeout 300s` |
 | Reporte en la consola | [Matriz de Test Lab](https://console.firebase.google.com/project/vinilos-grupo12/testlab/histories/bh.9d88aec500246cb1/matrices/6511039744993254490) |
 
----
-
-## 1. Resultado
+### R.1 Resultado
 
 | Dispositivo | Tipo | Android | Resultado | Acciones | Pantallas distintas | Cierres | ANR |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -35,9 +96,8 @@ Las 215 acciones terminaron con éxito y la pestaña **Problemas de la prueba** 
 | Lanzamientos de la app | 4 | 4 |
 | Acciones del sistema (atrás, inicio) | 6 | 11 |
 
----
 
-## 2. Cobertura de las historias
+### R.2 Cobertura de las historias
 
 Robo empezó en la bienvenida, entró como **visitante** y como **coleccionista**, y recorrió las tres pestañas en los dos dispositivos.
 
@@ -70,9 +130,8 @@ Robo empezó en la bienvenida, entró como **visitante** y como **coleccionista*
 | :---: | :---: |
 | <img src="images/robo/medium-01-cargando-coleccionistas.jpg" width="180" alt="Estado de carga"> | <img src="images/robo/medium-02-sin-resultados.jpg" width="180" alt="Filtro sin resultados"> |
 
----
 
-## 3. Hallazgos de accesibilidad
+### R.3 Hallazgos de accesibilidad
 
 La pestaña **Accesibilidad** revisa cada pantalla visitada con las reglas de Accessibility Scanner. Estos son sus hallazgos y el análisis de cada uno:
 
@@ -89,9 +148,8 @@ La pestaña **Accesibilidad** revisa cada pantalla visitada con las reglas de Ac
 | :---: |
 | <img src="images/robo/pixel3-06-selector-fecha.jpg" width="220" alt="Selector de fecha con botones de bajo contraste"> |
 
----
 
-## 4. Rendimiento durante el recorrido
+### R.4 Rendimiento durante el recorrido
 
 La pestaña **Rendimiento** mide la app mientras Robo la usa. Solo el dispositivo físico entrega métricas:
 
@@ -105,15 +163,14 @@ La pestaña **Rendimiento** mide la app mientras Robo la usa. Solo el dispositiv
 
 El análisis de CPU y memoria por historia se hace con el perfilamiento en dispositivos físicos.
 
----
 
-## 5. Conclusión
+### R.5 Conclusión
 
 | Criterio de éxito de la estrategia | Resultado |
 | :--- | :--- |
 | Sin cierres ni ANR | ✅ Ninguno en 215 acciones y dos dispositivos |
 | Las historias del visitante y del coleccionista aparecen en el recorrido | ✅ Las doce historias aparecen; Robo abrió los formularios de HU07, HU09 y HU11 |
-| Los problemas de la prueba y de accesibilidad se analizan | ✅ Sin problemas de la prueba; los hallazgos de accesibilidad están en la sección 3 |
+| Los problemas de la prueba y de accesibilidad se analizan | ✅ Sin problemas de la prueba; los hallazgos de accesibilidad están en [R.3](#r3-hallazgos-de-accesibilidad) |
 
 La exploración sistemática confirma la estabilidad de la app fuera de los escenarios con guion. También confirma que la validación de los formularios protege el backend de datos inválidos.
 

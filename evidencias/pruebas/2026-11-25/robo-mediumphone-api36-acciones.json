@@ -1,0 +1,1721 @@
+{
+  "events": [{
+    "sourceScreenId": "0",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 15.787,
+    "endTimeSeconds": 18.481,
+    "executionResult": "SUCCESS",
+    "launch": {
+    }
+  }, {
+    "sequence": 1,
+    "sourceScreenId": "1",
+    "destinationScreenId": "2",
+    "startTimeSeconds": 20.247,
+    "endTimeSeconds": 21.594,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.4",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/option_visitor",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 2,
+    "sourceScreenId": "2",
+    "destinationScreenId": "3",
+    "startTimeSeconds": 23.583,
+    "endTimeSeconds": 24.564,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_collectors",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a coleccionistas"
+      }
+    }
+  }, {
+    "sequence": 3,
+    "sourceScreenId": "3",
+    "destinationScreenId": "2",
+    "startTimeSeconds": 25.614,
+    "endTimeSeconds": 26.641,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.0",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_albums",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a álbumes"
+      }
+    }
+  }, {
+    "sequence": 4,
+    "sourceScreenId": "2",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 27.759,
+    "endTimeSeconds": 33.199,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_scroll",
+        "className": "android.widget.HorizontalScrollView",
+        "androidClassName": "android.widget.HorizontalScrollView"
+      }
+    }
+  }, {
+    "sequence": 5,
+    "sourceScreenId": "4",
+    "destinationScreenId": "5",
+    "startTimeSeconds": 34.111,
+    "endTimeSeconds": 38.278,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.0.0.0.0.3.0",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/album_list",
+        "className": "android.widget.GridView",
+        "androidClassName": "android.widget.GridView"
+      }
+    }
+  }, {
+    "sequence": 6,
+    "sourceScreenId": "5",
+    "destinationScreenId": "6",
+    "startTimeSeconds": 39.284,
+    "endTimeSeconds": 41.382,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.3",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_folk",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Folk"
+      }
+    }
+  }, {
+    "sequence": 7,
+    "sourceScreenId": "6",
+    "destinationScreenId": "7",
+    "startTimeSeconds": 41.985,
+    "endTimeSeconds": 43.534,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_artists",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a artistas"
+      }
+    }
+  }, {
+    "sequence": 8,
+    "sourceScreenId": "7",
+    "destinationScreenId": "7",
+    "startTimeSeconds": 43.951,
+    "endTimeSeconds": 45.262,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.2.0",
+      "targetDetails": {
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Premios"
+      }
+    }
+  }, {
+    "sequence": 9,
+    "sourceScreenId": "7",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 45.556,
+    "endTimeSeconds": 47.601,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.0",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_albums",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a álbumes"
+      }
+    }
+  }, {
+    "sequence": 10,
+    "sourceScreenId": "4",
+    "destinationScreenId": "8",
+    "startTimeSeconds": 48.103,
+    "endTimeSeconds": 49.98,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.4",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_classical",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Classical"
+      }
+    }
+  }, {
+    "sequence": 11,
+    "sourceScreenId": "8",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 50.271,
+    "endTimeSeconds": 52.159,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.0",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_all",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Todos"
+      }
+    }
+  }, {
+    "sequence": 12,
+    "sourceScreenId": "4",
+    "destinationScreenId": "7",
+    "startTimeSeconds": 52.568,
+    "endTimeSeconds": 54.549,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_artists",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a artistas"
+      }
+    }
+  }, {
+    "sequence": 13,
+    "sourceScreenId": "7",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 54.891,
+    "endTimeSeconds": 56.942,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.2.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/profile_chip",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Cambiar perfil: Visitante"
+      }
+    }
+  }, {
+    "sequence": 14,
+    "sourceScreenId": "1",
+    "destinationScreenId": "9",
+    "startTimeSeconds": 57.366,
+    "endTimeSeconds": 58.509,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.5",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/option_collector",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 15,
+    "sourceScreenId": "9",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 58.802,
+    "endTimeSeconds": 61.158,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/touch_outside",
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 16,
+    "sourceScreenId": "1",
+    "destinationScreenId": "0",
+    "startTimeSeconds": 61.466,
+    "endTimeSeconds": 62.417,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 17,
+    "sourceScreenId": "0",
+    "destinationScreenId": "0",
+    "startTimeSeconds": 62.688,
+    "endTimeSeconds": 75.412,
+    "executionResult": "SUCCESS",
+    "wait": {
+      "durationSeconds": 10.0
+    }
+  }, {
+    "sequence": 22,
+    "sourceScreenId": "0",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 75.758,
+    "endTimeSeconds": 76.9,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "HOME"
+    }
+  }, {
+    "sequence": 23,
+    "sourceScreenId": "10",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 77.646,
+    "endTimeSeconds": 78.478,
+    "executionResult": "SUCCESS",
+    "launch": {
+    }
+  }, {
+    "sequence": 24,
+    "sourceScreenId": "1",
+    "destinationScreenId": "9",
+    "startTimeSeconds": 78.786,
+    "endTimeSeconds": 79.804,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.5",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/option_collector",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 25,
+    "sourceScreenId": "9",
+    "destinationScreenId": "9",
+    "startTimeSeconds": 80.114,
+    "endTimeSeconds": 80.994,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.1.0.2.0.0",
+      "targetDetails": {
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 26,
+    "sourceScreenId": "9",
+    "destinationScreenId": "11",
+    "startTimeSeconds": 81.241,
+    "endTimeSeconds": 83.535,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.1.0.3",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/continue_button",
+        "className": "android.widget.Button",
+        "androidClassName": "android.widget.Button",
+        "textLabel": "Continuar"
+      }
+    }
+  }, {
+    "sequence": 27,
+    "sourceScreenId": "11",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 84.077,
+    "endTimeSeconds": 86.027,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.2.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/profile_chip",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Cambiar perfil: Manolo Bellon, coleccionista"
+      }
+    }
+  }, {
+    "sequence": 28,
+    "sourceScreenId": "1",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 86.433,
+    "endTimeSeconds": 88.436,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.4",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/option_visitor",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 29,
+    "sourceScreenId": "4",
+    "destinationScreenId": "12",
+    "startTimeSeconds": 88.96,
+    "endTimeSeconds": 91.169,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.3.0.4",
+      "targetDetails": {
+        "className": "android.view.ViewGroup",
+        "androidClassName": "android.view.ViewGroup"
+      }
+    }
+  }, {
+    "sequence": 30,
+    "sourceScreenId": "12",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 91.398,
+    "endTimeSeconds": 93.336,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/close_button",
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Cerrar"
+      }
+    }
+  }, {
+    "sequence": 31,
+    "sourceScreenId": "4",
+    "destinationScreenId": "13",
+    "startTimeSeconds": 93.748,
+    "endTimeSeconds": 95.648,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.3.0.5",
+      "targetDetails": {
+        "className": "android.view.ViewGroup",
+        "androidClassName": "android.view.ViewGroup"
+      }
+    }
+  }, {
+    "sequence": 32,
+    "sourceScreenId": "13",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 95.893,
+    "endTimeSeconds": 97.836,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/close_button",
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Cerrar"
+      }
+    }
+  }, {
+    "sequence": 33,
+    "sourceScreenId": "4",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 98.268,
+    "endTimeSeconds": 99.578,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.0",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_albums",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a álbumes"
+      }
+    }
+  }, {
+    "sequence": 34,
+    "sourceScreenId": "4",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 100.05,
+    "endTimeSeconds": 101.824,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.0",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_all",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Todos"
+      }
+    }
+  }, {
+    "sequence": 35,
+    "sourceScreenId": "4",
+    "destinationScreenId": "14",
+    "startTimeSeconds": 102.279,
+    "endTimeSeconds": 104.183,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.3.0.2",
+      "targetDetails": {
+        "className": "android.view.ViewGroup",
+        "androidClassName": "android.view.ViewGroup"
+      }
+    }
+  }, {
+    "sequence": 36,
+    "sourceScreenId": "14",
+    "destinationScreenId": "15",
+    "startTimeSeconds": 104.443,
+    "endTimeSeconds": 105.636,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.2.0",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "className": "android.widget.Button",
+        "androidClassName": "android.widget.Button",
+        "textLabel": "Queen"
+      }
+    }
+  }, {
+    "sequence": 37,
+    "sourceScreenId": "15",
+    "destinationScreenId": "14",
+    "startTimeSeconds": 105.974,
+    "endTimeSeconds": 106.914,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.0.4.0",
+      "targetDetails": {
+        "className": "android.view.ViewGroup",
+        "androidClassName": "android.view.ViewGroup"
+      }
+    }
+  }, {
+    "sequence": 38,
+    "sourceScreenId": "14",
+    "destinationScreenId": "15",
+    "startTimeSeconds": 107.242,
+    "endTimeSeconds": 108.242,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/close_button",
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Cerrar"
+      }
+    }
+  }, {
+    "sequence": 39,
+    "sourceScreenId": "15",
+    "destinationScreenId": "16",
+    "startTimeSeconds": 108.645,
+    "endTimeSeconds": 109.808,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.0.2.1.0",
+      "targetDetails": {
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 40,
+    "sourceScreenId": "16",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 110.256,
+    "endTimeSeconds": 112.262,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/profile_chip",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Cambiar perfil: Visitante"
+      }
+    }
+  }, {
+    "sequence": 41,
+    "sourceScreenId": "1",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 112.776,
+    "endTimeSeconds": 114.731,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.4",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/option_visitor",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 42,
+    "sourceScreenId": "4",
+    "destinationScreenId": "17",
+    "startTimeSeconds": 115.156,
+    "endTimeSeconds": 117.059,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.3.0.1",
+      "targetDetails": {
+        "className": "android.view.ViewGroup",
+        "androidClassName": "android.view.ViewGroup"
+      }
+    }
+  }, {
+    "sequence": 43,
+    "sourceScreenId": "17",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 117.413,
+    "endTimeSeconds": 120.18,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/content",
+        "className": "android.widget.ScrollView",
+        "androidClassName": "android.widget.ScrollView"
+      }
+    }
+  }, {
+    "sequence": 44,
+    "sourceScreenId": "18",
+    "destinationScreenId": "16",
+    "startTimeSeconds": 120.63,
+    "endTimeSeconds": 121.573,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.2.0",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "className": "android.widget.Button",
+        "androidClassName": "android.widget.Button",
+        "textLabel": "Rubén Blades Bellido de Luna"
+      }
+    }
+  }, {
+    "sequence": 45,
+    "sourceScreenId": "16",
+    "destinationScreenId": "17",
+    "startTimeSeconds": 121.946,
+    "endTimeSeconds": 122.889,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.0.3.1",
+      "targetDetails": {
+        "className": "android.view.ViewGroup",
+        "androidClassName": "android.view.ViewGroup"
+      }
+    }
+  }, {
+    "sequence": 46,
+    "sourceScreenId": "17",
+    "destinationScreenId": "16",
+    "startTimeSeconds": 123.67,
+    "endTimeSeconds": 124.648,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/close_button",
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Cerrar"
+      }
+    }
+  }, {
+    "sequence": 47,
+    "sourceScreenId": "16",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 125.134,
+    "endTimeSeconds": 127.075,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1.0",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/back_button",
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Volver"
+      }
+    }
+  }, {
+    "sequence": 48,
+    "sourceScreenId": "18",
+    "destinationScreenId": "17",
+    "startTimeSeconds": 127.468,
+    "endTimeSeconds": 130.505,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/content",
+        "className": "android.widget.ScrollView",
+        "androidClassName": "android.widget.ScrollView"
+      }
+    }
+  }, {
+    "sequence": 49,
+    "sourceScreenId": "17",
+    "destinationScreenId": "16",
+    "startTimeSeconds": 130.89,
+    "endTimeSeconds": 131.855,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.2.0",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "className": "android.widget.Button",
+        "androidClassName": "android.widget.Button",
+        "textLabel": "Rubén Blades Bellido de Luna"
+      }
+    }
+  }, {
+    "sequence": 50,
+    "sourceScreenId": "16",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 132.351,
+    "endTimeSeconds": 133.384,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.0.3.0",
+      "targetDetails": {
+        "className": "android.view.ViewGroup",
+        "androidClassName": "android.view.ViewGroup"
+      }
+    }
+  }, {
+    "sequence": 51,
+    "sourceScreenId": "19",
+    "destinationScreenId": "16",
+    "startTimeSeconds": 133.935,
+    "endTimeSeconds": 134.892,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/close_button",
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Cerrar"
+      }
+    }
+  }, {
+    "sequence": 52,
+    "sourceScreenId": "16",
+    "destinationScreenId": "17",
+    "startTimeSeconds": 135.522,
+    "endTimeSeconds": 136.482,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1.0",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/back_button",
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Volver"
+      }
+    }
+  }, {
+    "sequence": 53,
+    "sourceScreenId": "17",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 136.999,
+    "endTimeSeconds": 139.949,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/content",
+        "className": "android.widget.ScrollView",
+        "androidClassName": "android.widget.ScrollView"
+      }
+    }
+  }, {
+    "sequence": 54,
+    "sourceScreenId": "18",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 140.462,
+    "endTimeSeconds": 143.0,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/close_button",
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Cerrar"
+      }
+    }
+  }, {
+    "sequence": 55,
+    "sourceScreenId": "4",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 143.813,
+    "endTimeSeconds": 148.13,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_scroll",
+        "className": "android.widget.HorizontalScrollView",
+        "androidClassName": "android.widget.HorizontalScrollView"
+      }
+    }
+  }, {
+    "sequence": 56,
+    "sourceScreenId": "4",
+    "destinationScreenId": "6",
+    "startTimeSeconds": 148.859,
+    "endTimeSeconds": 150.824,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.3",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_folk",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Folk"
+      }
+    }
+  }, {
+    "sequence": 57,
+    "sourceScreenId": "6",
+    "destinationScreenId": "20",
+    "startTimeSeconds": 151.281,
+    "endTimeSeconds": 153.202,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.2.0",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/search_button",
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Buscar"
+      }
+    }
+  }, {
+    "sequence": 58,
+    "sourceScreenId": "20",
+    "destinationScreenId": "21",
+    "startTimeSeconds": 154.068,
+    "endTimeSeconds": 156.173,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.1",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_salsa",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Salsa"
+      }
+    }
+  }, {
+    "sequence": 59,
+    "sourceScreenId": "21",
+    "destinationScreenId": "17",
+    "startTimeSeconds": 156.881,
+    "endTimeSeconds": 158.882,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.3.0.1",
+      "targetDetails": {
+        "className": "android.view.ViewGroup",
+        "androidClassName": "android.view.ViewGroup"
+      }
+    }
+  }, {
+    "sequence": 60,
+    "sourceScreenId": "17",
+    "destinationScreenId": "22",
+    "startTimeSeconds": 159.307,
+    "endTimeSeconds": 161.04,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 61,
+    "sourceScreenId": "22",
+    "destinationScreenId": "7",
+    "startTimeSeconds": 161.65,
+    "endTimeSeconds": 162.683,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_artists",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a artistas"
+      }
+    }
+  }, {
+    "sequence": 62,
+    "sourceScreenId": "7",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 163.204,
+    "endTimeSeconds": 170.012,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TYPE_TEXT",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1",
+      "enterTextString": "pbezpq",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/search_field",
+        "className": "android.widget.EditText",
+        "androidClassName": "android.widget.EditText"
+      }
+    }
+  }, {
+    "sequence": 63,
+    "sourceScreenId": "23",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 170.444,
+    "endTimeSeconds": 178.616,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TYPE_TEXT",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1",
+      "enterTextString": "thhibk",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/search_field",
+        "className": "android.widget.EditText",
+        "androidClassName": "android.widget.EditText",
+        "textLabel": "pbezpq"
+      }
+    }
+  }, {
+    "sequence": 64,
+    "sourceScreenId": "23",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 179.001,
+    "endTimeSeconds": 180.895,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/type_all",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Todos"
+      }
+    }
+  }, {
+    "sequence": 65,
+    "sourceScreenId": "23",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 181.464,
+    "endTimeSeconds": 183.527,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.2",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/type_bands",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Bandas"
+      }
+    }
+  }, {
+    "sequence": 66,
+    "sourceScreenId": "23",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 183.929,
+    "endTimeSeconds": 185.773,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_artists",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a artistas"
+      }
+    }
+  }, {
+    "sequence": 67,
+    "sourceScreenId": "23",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 186.108,
+    "endTimeSeconds": 187.052,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_collectors",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a coleccionistas"
+      }
+    }
+  }, {
+    "sequence": 68,
+    "sourceScreenId": "24",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 187.462,
+    "endTimeSeconds": 189.294,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_collectors",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a coleccionistas"
+      }
+    }
+  }, {
+    "sequence": 69,
+    "sourceScreenId": "24",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 189.707,
+    "endTimeSeconds": 192.227,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/profile_chip",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Cambiar perfil: Visitante"
+      }
+    }
+  }, {
+    "sequence": 70,
+    "sourceScreenId": "1",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 192.58,
+    "endTimeSeconds": 193.768,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 71,
+    "sourceScreenId": "10",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 194.577,
+    "endTimeSeconds": 196.717,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "HOME"
+    }
+  }, {
+    "sequence": 72,
+    "sourceScreenId": "10",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 197.5,
+    "endTimeSeconds": 198.332,
+    "executionResult": "SUCCESS",
+    "launch": {
+    }
+  }, {
+    "sequence": 73,
+    "sourceScreenId": "1",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 198.708,
+    "endTimeSeconds": 200.966,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.4",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/option_visitor",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 74,
+    "sourceScreenId": "4",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 201.486,
+    "endTimeSeconds": 203.847,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.2",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_rock",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Rock"
+      }
+    }
+  }, {
+    "sequence": 75,
+    "sourceScreenId": "4",
+    "destinationScreenId": "8",
+    "startTimeSeconds": 204.336,
+    "endTimeSeconds": 211.46,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TYPE_TEXT",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1",
+      "enterTextString": "qfabrv",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/search_field",
+        "className": "android.widget.EditText",
+        "androidClassName": "android.widget.EditText"
+      }
+    }
+  }, {
+    "sequence": 76,
+    "sourceScreenId": "8",
+    "destinationScreenId": "8",
+    "startTimeSeconds": 211.844,
+    "endTimeSeconds": 213.745,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.3",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_folk",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Folk"
+      }
+    }
+  }, {
+    "sequence": 77,
+    "sourceScreenId": "8",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 214.155,
+    "endTimeSeconds": 215.116,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_collectors",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a coleccionistas"
+      }
+    }
+  }, {
+    "sequence": 78,
+    "sourceScreenId": "24",
+    "destinationScreenId": "25",
+    "startTimeSeconds": 215.576,
+    "endTimeSeconds": 222.841,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TYPE_TEXT",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1",
+      "enterTextString": "kbuybo",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/search_field",
+        "className": "android.widget.EditText",
+        "androidClassName": "android.widget.EditText"
+      }
+    }
+  }, {
+    "sequence": 79,
+    "sourceScreenId": "25",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 223.2,
+    "endTimeSeconds": 225.183,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/profile_chip",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Cambiar perfil: Visitante"
+      }
+    }
+  }, {
+    "sequence": 80,
+    "sourceScreenId": "1",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 225.762,
+    "endTimeSeconds": 226.921,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 81,
+    "sourceScreenId": "10",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 227.822,
+    "endTimeSeconds": 229.968,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "HOME"
+    }
+  }, {
+    "sequence": 82,
+    "sourceScreenId": "10",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 230.839,
+    "endTimeSeconds": 231.707,
+    "executionResult": "SUCCESS",
+    "launch": {
+    }
+  }, {
+    "sequence": 83,
+    "sourceScreenId": "1",
+    "destinationScreenId": "9",
+    "startTimeSeconds": 232.128,
+    "endTimeSeconds": 233.179,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.5",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/option_collector",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 84,
+    "sourceScreenId": "9",
+    "destinationScreenId": "9",
+    "startTimeSeconds": 233.483,
+    "endTimeSeconds": 235.385,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.1.0.2.0.1",
+      "targetDetails": {
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 85,
+    "sourceScreenId": "9",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 235.742,
+    "endTimeSeconds": 237.651,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.1.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/close_button",
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Cerrar"
+      }
+    }
+  }, {
+    "sequence": 86,
+    "sourceScreenId": "1",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 238.041,
+    "endTimeSeconds": 239.223,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.4",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/option_visitor",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 87,
+    "sourceScreenId": "4",
+    "destinationScreenId": "22",
+    "startTimeSeconds": 239.907,
+    "endTimeSeconds": 241.876,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.1",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_salsa",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Salsa"
+      }
+    }
+  }, {
+    "sequence": 88,
+    "sourceScreenId": "22",
+    "destinationScreenId": "22",
+    "startTimeSeconds": 242.534,
+    "endTimeSeconds": 246.556,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_scroll",
+        "className": "android.widget.HorizontalScrollView",
+        "androidClassName": "android.widget.HorizontalScrollView"
+      }
+    }
+  }, {
+    "sequence": 89,
+    "sourceScreenId": "22",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 247.198,
+    "endTimeSeconds": 249.175,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.3.0.0",
+      "targetDetails": {
+        "className": "android.view.ViewGroup",
+        "androidClassName": "android.view.ViewGroup"
+      }
+    }
+  }, {
+    "sequence": 90,
+    "sourceScreenId": "19",
+    "destinationScreenId": "16",
+    "startTimeSeconds": 249.733,
+    "endTimeSeconds": 250.728,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.2.0",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "className": "android.widget.Button",
+        "androidClassName": "android.widget.Button",
+        "textLabel": "Rubén Blades Bellido de Luna"
+      }
+    }
+  }, {
+    "sequence": 91,
+    "sourceScreenId": "16",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 251.252,
+    "endTimeSeconds": 252.98,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 92,
+    "sourceScreenId": "19",
+    "destinationScreenId": "26",
+    "startTimeSeconds": 253.436,
+    "endTimeSeconds": 256.37,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/content",
+        "className": "android.widget.ScrollView",
+        "androidClassName": "android.widget.ScrollView"
+      }
+    }
+  }, {
+    "sequence": 93,
+    "sourceScreenId": "26",
+    "destinationScreenId": "16",
+    "startTimeSeconds": 256.754,
+    "endTimeSeconds": 258.754,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.2.0",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "className": "android.widget.Button",
+        "androidClassName": "android.widget.Button",
+        "textLabel": "Rubén Blades Bellido de Luna"
+      }
+    }
+  }, {
+    "sequence": 94,
+    "sourceScreenId": "16",
+    "destinationScreenId": "26",
+    "startTimeSeconds": 259.193,
+    "endTimeSeconds": 260.901,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 95,
+    "sourceScreenId": "26",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 261.306,
+    "endTimeSeconds": 264.338,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/content",
+        "className": "android.widget.ScrollView",
+        "androidClassName": "android.widget.ScrollView"
+      }
+    }
+  }, {
+    "sequence": 96,
+    "sourceScreenId": "19",
+    "destinationScreenId": "22",
+    "startTimeSeconds": 264.82,
+    "endTimeSeconds": 266.576,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 97,
+    "sourceScreenId": "22",
+    "destinationScreenId": "8",
+    "startTimeSeconds": 267.2,
+    "endTimeSeconds": 269.136,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.4",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/genre_classical",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Classical"
+      }
+    }
+  }, {
+    "sequence": 98,
+    "sourceScreenId": "8",
+    "destinationScreenId": "8",
+    "startTimeSeconds": 269.656,
+    "endTimeSeconds": 271.489,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.0",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_albums",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a álbumes"
+      }
+    }
+  }, {
+    "sequence": 99,
+    "sourceScreenId": "8",
+    "destinationScreenId": "8",
+    "startTimeSeconds": 271.889,
+    "endTimeSeconds": 279.008,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TYPE_TEXT",
+      "childSequence": "0.0.0.0.0.0.0.0.0.1",
+      "enterTextString": "cadctj",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/search_field",
+        "className": "android.widget.EditText",
+        "androidClassName": "android.widget.EditText"
+      }
+    }
+  }, {
+    "sequence": 100,
+    "sourceScreenId": "8",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 279.444,
+    "endTimeSeconds": 281.478,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.2.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/profile_chip",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Cambiar perfil: Visitante"
+      }
+    }
+  }, {
+    "sequence": 101,
+    "sourceScreenId": "1",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 282.171,
+    "endTimeSeconds": 284.27,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.4",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/option_visitor",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 102,
+    "sourceScreenId": "4",
+    "destinationScreenId": "21",
+    "startTimeSeconds": 284.993,
+    "endTimeSeconds": 287.036,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.2.0",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/search_button",
+        "className": "android.widget.ImageButton",
+        "androidClassName": "android.widget.ImageButton",
+        "contentDescription": "Buscar"
+      }
+    }
+  }, {
+    "sequence": 103,
+    "sourceScreenId": "21",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 288.418,
+    "endTimeSeconds": 290.938,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.2.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/profile_chip",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Cambiar perfil: Visitante"
+      }
+    }
+  }, {
+    "sequence": 104,
+    "sourceScreenId": "1",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 291.4,
+    "endTimeSeconds": 293.455,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.4",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/option_visitor",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 105,
+    "sourceScreenId": "4",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 294.079,
+    "endTimeSeconds": 296.045,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_collectors",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a coleccionistas"
+      }
+    }
+  }, {
+    "sequence": 106,
+    "sourceScreenId": "24",
+    "destinationScreenId": "7",
+    "startTimeSeconds": 296.468,
+    "endTimeSeconds": 297.493,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_artists",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a artistas"
+      }
+    }
+  }, {
+    "sequence": 107,
+    "sourceScreenId": "7",
+    "destinationScreenId": "16",
+    "startTimeSeconds": 297.954,
+    "endTimeSeconds": 300.171,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.3.0.1",
+      "targetDetails": {
+        "className": "android.view.ViewGroup",
+        "androidClassName": "android.view.ViewGroup"
+      }
+    }
+  }, {
+    "sequence": 108,
+    "sourceScreenId": "16",
+    "destinationScreenId": "7",
+    "startTimeSeconds": 300.622,
+    "endTimeSeconds": 302.538,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 109,
+    "sourceScreenId": "7",
+    "destinationScreenId": "27",
+    "startTimeSeconds": 302.945,
+    "endTimeSeconds": 305.276,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.2",
+      "targetDetails": {
+        "componentType": "BUTTON",
+        "resourceName": "co.edu.uniandes.vinilos:id/type_bands",
+        "className": "android.widget.RadioButton",
+        "androidClassName": "android.widget.RadioButton",
+        "textLabel": "Bandas"
+      }
+    }
+  }, {
+    "sequence": 110,
+    "sourceScreenId": "27",
+    "destinationScreenId": "27",
+    "startTimeSeconds": 305.717,
+    "endTimeSeconds": 307.528,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.1",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_artists",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a artistas"
+      }
+    }
+  }, {
+    "sequence": 111,
+    "sourceScreenId": "27",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 307.927,
+    "endTimeSeconds": 308.921,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.1.2",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/tab_collectors",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout",
+        "contentDescription": "Ir a coleccionistas"
+      }
+    }
+  }, {
+    "sequence": 112,
+    "sourceScreenId": "24",
+    "destinationScreenId": "28",
+    "startTimeSeconds": 309.398,
+    "endTimeSeconds": 311.723,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.2.0.0",
+      "targetDetails": {
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }, {
+    "sequence": 113,
+    "sourceScreenId": "28",
+    "destinationScreenId": "28",
+    "startTimeSeconds": 312.171,
+    "endTimeSeconds": 313.138,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.0.0.0.2.0",
+      "targetDetails": {
+        "resourceName": "co.edu.uniandes.vinilos:id/card",
+        "className": "android.widget.LinearLayout",
+        "androidClassName": "android.widget.LinearLayout"
+      }
+    }
+  }]
+}

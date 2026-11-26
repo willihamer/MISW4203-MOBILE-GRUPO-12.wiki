@@ -1,0 +1,889 @@
+{
+  "name": "projects/vinilos-grupo12/histories/bh.9d88aec500246cb1/executions/6511039744993254490/steps/bs.5c690b1467a191e6",
+  "clusters": [
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,34. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#0E0E12\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/cover",
+          "region": {
+            "topPx": 840,
+            "leftPx": 78,
+            "heightPx": 338,
+            "widthPx": 338
+          },
+          "secondaryPriority": 1.66,
+          "screenId": "24"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,34. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#0E0E12\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 840,
+            "leftPx": 152,
+            "heightPx": 338,
+            "widthPx": 338
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/album_list/ViewGroup[1]/ImageView[2]",
+          "secondaryPriority": 1.66,
+          "screenId": "24"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 2,64. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#5D5B68\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#1B162D\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/hero_placeholder",
+          "region": {
+            "topPx": 341,
+            "leftPx": 375,
+            "heightPx": 330,
+            "widthPx": 330
+          },
+          "secondaryPriority": 0.35999999999999988,
+          "screenId": "30"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 2,64. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#5D5B68\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#1B162D\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/hero_placeholder",
+          "region": {
+            "topPx": 341,
+            "leftPx": 375,
+            "heightPx": 330,
+            "widthPx": 330
+          },
+          "secondaryPriority": 0.35999999999999988,
+          "screenId": "32"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 2,68. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#5C5A67\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#161424\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/hero_placeholder",
+          "region": {
+            "topPx": 341,
+            "leftPx": 375,
+            "heightPx": 330,
+            "widthPx": 330
+          },
+          "secondaryPriority": 0.31999999999999984,
+          "screenId": "33"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 2,68. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#5C5A67\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#161424\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/hero_placeholder",
+          "region": {
+            "topPx": 341,
+            "leftPx": 375,
+            "heightPx": 330,
+            "widthPx": 330
+          },
+          "secondaryPriority": 0.31999999999999984,
+          "screenId": "13"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 2,64. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#5D5B68\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#1B162D\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/hero_placeholder",
+          "region": {
+            "topPx": 341,
+            "leftPx": 375,
+            "heightPx": 330,
+            "widthPx": 330
+          },
+          "secondaryPriority": 0.35999999999999988,
+          "screenId": "21"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste del texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste del texto del elemento es 1,04. Esta cifra se basa en una estimación del color \u003ctt\u003e#2C1854\u003c/tt\u003e del primer plano y del color \u003ctt\u003e#301A5A\u003c/tt\u003e del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4,50 para textos de pequeño tamaño o a 3,00 para textos de gran tamaño. Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/name",
+          "region": {
+            "topPx": 66,
+            "leftPx": 44,
+            "heightPx": 3,
+            "widthPx": 992
+          },
+          "secondaryPriority": 1.96,
+          "screenId": "31"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,33. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#2F1A5A\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#0A0A14\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/hero_image",
+          "region": {
+            "topPx": 66,
+            "heightPx": 21,
+            "widthPx": 1080
+          },
+          "secondaryPriority": 1.67,
+          "screenId": "31"
+        }
+      ]
+    },
+    {
+      "category": "touchTargetSize",
+      "suggestions": [
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 931,
+            "leftPx": 848,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[1]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1041,
+            "leftPx": 122,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[2]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1041,
+            "leftPx": 243,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[3]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1041,
+            "leftPx": 364,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[4]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1041,
+            "leftPx": 485,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[5]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1041,
+            "leftPx": 606,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[6]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1041,
+            "leftPx": 727,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[7]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1041,
+            "leftPx": 848,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[8]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1151,
+            "leftPx": 122,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[9]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1151,
+            "leftPx": 243,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[10]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1151,
+            "leftPx": 364,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[11]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1151,
+            "leftPx": 485,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[12]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1151,
+            "leftPx": 606,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[13]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1151,
+            "leftPx": 727,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[14]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1151,
+            "leftPx": 848,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[15]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1261,
+            "leftPx": 122,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[16]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1261,
+            "leftPx": 243,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[17]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1261,
+            "leftPx": 364,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[18]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1261,
+            "leftPx": 485,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[19]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1261,
+            "leftPx": 606,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[20]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1261,
+            "leftPx": 727,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[21]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1261,
+            "leftPx": 848,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[22]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1371,
+            "leftPx": 122,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[23]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1371,
+            "leftPx": 243,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[24]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1371,
+            "leftPx": 364,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[25]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1371,
+            "leftPx": 485,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[26]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1371,
+            "leftPx": 606,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[27]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1371,
+            "leftPx": 727,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[28]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1371,
+            "leftPx": 848,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[29]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        },
+        {
+          "title": "Elemento táctil",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no agrandas este elemento en el que se puede hacer clic?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "El tamaño de este elemento es \u003ctt\u003e40dp\u003c/tt\u003e x \u003ctt\u003e40dp\u003c/tt\u003e. ¿Por qué no aumentas la anchura del elemento táctil a \u003ctt\u003e48dp\u003c/tt\u003e y la altura a \u003ctt\u003e48dp\u003c/tt\u003e, o un valor superior?"
+          },
+          "priority": "error",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7101858",
+          "region": {
+            "topPx": 1481,
+            "leftPx": 122,
+            "heightPx": 110,
+            "widthPx": 110
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/month_grid/TextView[30]",
+          "secondaryPriority": -39.736402861884272,
+          "screenId": "18"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste del texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste del texto del elemento es 2,52. Esta cifra se basa en una estimación del color \u003ctt\u003e#7C3AED\u003c/tt\u003e del primer plano y del color \u003ctt\u003e#2B2930\u003c/tt\u003e del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4,50 para textos de pequeño tamaño o a 3,00 para textos de gran tamaño."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/cancel_button",
+          "region": {
+            "topPx": 1618,
+            "leftPx": 484,
+            "heightPx": 132,
+            "widthPx": 242
+          },
+          "secondaryPriority": 0.48,
+          "screenId": "18"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste del texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste del texto del elemento es 2,52. Esta cifra se basa en una estimación del color \u003ctt\u003e#7C3AED\u003c/tt\u003e del primer plano y del color \u003ctt\u003e#2B2930\u003c/tt\u003e del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4,50 para textos de pequeño tamaño o a 3,00 para textos de gran tamaño."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/confirm_button",
+          "region": {
+            "topPx": 1618,
+            "leftPx": 748,
+            "heightPx": 132,
+            "widthPx": 221
+          },
+          "secondaryPriority": 0.48,
+          "screenId": "18"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste del texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste del texto del elemento es 4,42. Esta cifra se basa en una estimación del color \u003ctt\u003e#2F5870\u003c/tt\u003e del primer plano y del color \u003ctt\u003e#38D7F0\u003c/tt\u003e del segundo plano. Te recomendamos que uses colores que aumenten la relación de contraste más de 4,50 para textos de pequeño tamaño o a 3,00 para textos de gran tamaño."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 1517,
+            "leftPx": 728,
+            "heightPx": 61,
+            "widthPx": 143
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/option_collector/LinearLayout[2]/LinearLayout[1]/TextView[2]",
+          "secondaryPriority": 0.080000000000000071,
+          "screenId": "1"
+        }
+      ]
+    }
+  ]
+}

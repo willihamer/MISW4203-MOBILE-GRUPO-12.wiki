@@ -1,0 +1,1099 @@
+{
+  "name": "projects/vinilos-grupo12/histories/bh.9d88aec500246cb1/executions/6511039744993254490/steps/bs.f797e1c3c0c567fd",
+  "clusters": [
+    {
+      "category": "implementation",
+      "suggestions": [
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "22"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "23"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "24"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "25"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "27"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "11"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "2"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "3"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "4"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "5"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "6"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "7"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/bottom_bar",
+          "region": {
+            "topPx": 2127,
+            "leftPx": 42,
+            "heightPx": 168,
+            "widthPx": 996
+          },
+          "screenId": "8"
+        }
+      ]
+    },
+    {
+      "category": "implementation",
+      "suggestions": [
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Esta \u003ctt\u003eTextView\u003c/tt\u003e tiene un tamaño fijo y un texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/avatar",
+          "region": {
+            "topPx": 635,
+            "leftPx": 79,
+            "heightPx": 126,
+            "widthPx": 126
+          },
+          "screenId": "24"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Esta \u003ctt\u003eTextView\u003c/tt\u003e tiene un tamaño fijo y un texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/avatar",
+          "region": {
+            "topPx": 856,
+            "leftPx": 79,
+            "heightPx": 126,
+            "widthPx": 126
+          },
+          "screenId": "24"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Esta \u003ctt\u003eTextView\u003c/tt\u003e tiene un tamaño fijo y un texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/avatar",
+          "region": {
+            "topPx": 1647,
+            "leftPx": 79,
+            "heightPx": 126,
+            "widthPx": 126
+          },
+          "screenId": "9"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Esta \u003ctt\u003eTextView\u003c/tt\u003e tiene un tamaño fijo y un texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/avatar",
+          "region": {
+            "topPx": 1879,
+            "leftPx": 79,
+            "heightPx": 126,
+            "widthPx": 126
+          },
+          "screenId": "9"
+        }
+      ]
+    },
+    {
+      "category": "implementation",
+      "suggestions": [
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene un ancho fijo y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/card",
+          "region": {
+            "topPx": 1181,
+            "leftPx": 42,
+            "heightPx": 373,
+            "widthPx": 273
+          },
+          "screenId": "28"
+        }
+      ]
+    },
+    {
+      "category": "implementation",
+      "suggestions": [
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene un ancho fijo y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "region": {
+            "topPx": 1760,
+            "leftPx": 988,
+            "heightPx": 577,
+            "widthPx": 92
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/collection_album_list/ViewGroup[3]",
+          "screenId": "28"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene un ancho fijo y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "region": {
+            "topPx": 1760,
+            "leftPx": 42,
+            "heightPx": 577,
+            "widthPx": 441
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/collection_album_list/ViewGroup[1]",
+          "screenId": "28"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene un ancho fijo y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "region": {
+            "topPx": 1760,
+            "leftPx": 515,
+            "heightPx": 577,
+            "widthPx": 441
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/collection_album_list/ViewGroup[2]",
+          "screenId": "28"
+        }
+      ]
+    },
+    {
+      "category": "implementation",
+      "suggestions": [
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "region": {
+            "topPx": 63,
+            "heightPx": 189,
+            "widthPx": 1080
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/nav_host/FrameLayout[1]/LinearLayout[2]",
+          "screenId": "28"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "region": {
+            "topPx": 63,
+            "heightPx": 189,
+            "widthPx": 1080
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/nav_host/FrameLayout[1]/LinearLayout[2]",
+          "screenId": "15"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene una altura fija y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "region": {
+            "topPx": 63,
+            "heightPx": 189,
+            "widthPx": 1080
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/nav_host/FrameLayout[1]/LinearLayout[2]",
+          "screenId": "16"
+        }
+      ]
+    },
+    {
+      "category": "implementation",
+      "suggestions": [
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene un tamaño fijo y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "region": {
+            "topPx": 252,
+            "leftPx": 393,
+            "heightPx": 294,
+            "widthPx": 294
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/content/LinearLayout[1]/LinearLayout[1]/FrameLayout[1]",
+          "screenId": "28"
+        }
+      ]
+    },
+    {
+      "category": "implementation",
+      "suggestions": [
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Esta \u003ctt\u003eTextView\u003c/tt\u003e tiene una altura fija y un texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "resourceName": "co.edu.uniandes.vinilos:id/create_album_button",
+          "region": {
+            "topPx": 1948,
+            "leftPx": 586,
+            "heightPx": 137,
+            "widthPx": 452
+          },
+          "screenId": "11"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 2,68. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#5D5B66\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#181527\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/hero_placeholder",
+          "region": {
+            "topPx": 325,
+            "leftPx": 382,
+            "heightPx": 315,
+            "widthPx": 315
+          },
+          "secondaryPriority": 0.31999999999999984,
+          "screenId": "15"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 2,72. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#5F5D69\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#1B162D\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/hero_placeholder",
+          "region": {
+            "topPx": 325,
+            "leftPx": 382,
+            "heightPx": 315,
+            "widthPx": 315
+          },
+          "secondaryPriority": 0.2799999999999998,
+          "screenId": "16"
+        }
+      ]
+    },
+    {
+      "category": "implementation",
+      "suggestions": [
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene un ancho fijo y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "region": {
+            "topPx": 1489,
+            "leftPx": 42,
+            "heightPx": 598,
+            "widthPx": 441
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/album_list/ViewGroup[1]",
+          "screenId": "16"
+        },
+        {
+          "title": "Ajuste de texto",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Este \u003ctt\u003eViewGroup\u003c/tt\u003e tiene un ancho fijo y contiene una \u003ctt\u003eTextView\u003c/tt\u003e con texto ajustable."
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "Prueba a modificar los \u003ctt\u003eLayoutParams\u003c/tt\u003e para permitir que el texto se amplíe."
+          },
+          "priority": "info",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/12159181",
+          "region": {
+            "topPx": 1489,
+            "leftPx": 515,
+            "heightPx": 598,
+            "widthPx": 441
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/album_list/ViewGroup[2]",
+          "screenId": "16"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 2,22. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#505057\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#171721\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 875,
+            "leftPx": 74,
+            "heightPx": 341,
+            "widthPx": 418
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/skeletons/LinearLayout[1]/LinearLayout[1]/ImageView[1]",
+          "secondaryPriority": 0.7799999999999998,
+          "screenId": "2"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 2,39. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#515B63\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#181F2A\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 875,
+            "leftPx": 588,
+            "heightPx": 341,
+            "widthPx": 418
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/skeletons/LinearLayout[1]/LinearLayout[2]/ImageView[1]",
+          "secondaryPriority": 0.60999999999999988,
+          "screenId": "2"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 2,22. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#505057\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#171721\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 1502,
+            "leftPx": 74,
+            "heightPx": 341,
+            "widthPx": 418
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/skeletons/LinearLayout[2]/LinearLayout[1]/ImageView[1]",
+          "secondaryPriority": 0.7799999999999998,
+          "screenId": "2"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 2,33. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#515961\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#181F2A\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 1502,
+            "leftPx": 588,
+            "heightPx": 341,
+            "widthPx": 418
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/skeletons/LinearLayout[2]/LinearLayout[2]/ImageView[1]",
+          "secondaryPriority": 0.66999999999999993,
+          "screenId": "2"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,17. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#1D182D\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292638\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/skeleton_avatar",
+          "region": {
+            "topPx": 717,
+            "leftPx": 74,
+            "heightPx": 147,
+            "widthPx": 147
+          },
+          "secondaryPriority": 1.83,
+          "screenId": "3"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,16. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#15151F\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#23232C\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/skeleton_avatar",
+          "region": {
+            "topPx": 960,
+            "leftPx": 74,
+            "heightPx": 147,
+            "widthPx": 147
+          },
+          "secondaryPriority": 1.84,
+          "screenId": "3"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,16. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#15151F\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#23232C\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/skeleton_avatar",
+          "region": {
+            "topPx": 1203,
+            "leftPx": 74,
+            "heightPx": 147,
+            "widthPx": 147
+          },
+          "secondaryPriority": 1.84,
+          "screenId": "3"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,16. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#15151F\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#23232C\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/skeleton_avatar",
+          "region": {
+            "topPx": 1446,
+            "leftPx": 74,
+            "heightPx": 147,
+            "widthPx": 147
+          },
+          "secondaryPriority": 1.84,
+          "screenId": "3"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,16. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#15151F\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#23232C\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/skeleton_avatar",
+          "region": {
+            "topPx": 1689,
+            "leftPx": 74,
+            "heightPx": 147,
+            "widthPx": 147
+          },
+          "secondaryPriority": 1.84,
+          "screenId": "3"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,34. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#0E0E12\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/cover",
+          "region": {
+            "topPx": 883,
+            "leftPx": 74,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "secondaryPriority": 1.66,
+          "screenId": "5"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,04. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#242E38\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/cover",
+          "region": {
+            "topPx": 883,
+            "leftPx": 588,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "secondaryPriority": 1.96,
+          "screenId": "5"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,08. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#23232C\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/cover",
+          "region": {
+            "topPx": 1608,
+            "leftPx": 74,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "secondaryPriority": 1.92,
+          "screenId": "5"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,08. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#23232C\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/cover",
+          "region": {
+            "topPx": 1608,
+            "leftPx": 588,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "secondaryPriority": 1.92,
+          "screenId": "5"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,15. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#452C40\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/cover",
+          "region": {
+            "topPx": 2333,
+            "leftPx": 74,
+            "heightPx": 4,
+            "widthPx": 343
+          },
+          "secondaryPriority": 1.85,
+          "screenId": "5"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,34. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#0E0E12\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/cover",
+          "region": {
+            "topPx": 804,
+            "leftPx": 74,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "secondaryPriority": 1.66,
+          "screenId": "6"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,34. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#0E0E12\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?"
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "resourceName": "co.edu.uniandes.vinilos:id/cover",
+          "region": {
+            "topPx": 804,
+            "leftPx": 74,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "secondaryPriority": 1.66,
+          "screenId": "20"
+        }
+      ]
+    },
+    {
+      "category": "lowContrast",
+      "suggestions": [
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,34. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#0E0E12\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 883,
+            "leftPx": 149,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/album_list/ViewGroup[3]/ImageView[2]",
+          "secondaryPriority": 1.66,
+          "screenId": "5"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,34. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#0E0E12\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 883,
+            "leftPx": 663,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/album_list/ViewGroup[4]/ImageView[2]",
+          "secondaryPriority": 1.66,
+          "screenId": "5"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,34. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#0E0E12\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 1608,
+            "leftPx": 149,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/album_list/ViewGroup[5]/ImageView[2]",
+          "secondaryPriority": 1.66,
+          "screenId": "5"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,34. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#0E0E12\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 1608,
+            "leftPx": 663,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/album_list/ViewGroup[6]/ImageView[2]",
+          "secondaryPriority": 1.66,
+          "screenId": "5"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,01. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#322735\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 2333,
+            "leftPx": 149,
+            "heightPx": 4,
+            "widthPx": 343
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/album_list/ViewGroup[7]/ImageView[2]",
+          "secondaryPriority": 1.99,
+          "screenId": "5"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,34. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#0E0E12\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 804,
+            "leftPx": 149,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/album_list/ViewGroup[1]/ImageView[2]",
+          "secondaryPriority": 1.66,
+          "screenId": "6"
+        },
+        {
+          "title": "Contraste de la imagen",
+          "shortMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?"
+          },
+          "longMessage": {
+            "privateDoNotAccessOrElseSafeHtmlWrappedValue": "La relación de contraste de la imagen es 1,34. Esta relación se basa en un color de primer plano estimado de \u003ctt\u003e#0E0E12\u003c/tt\u003e y un color de fondo estimado de \u003ctt\u003e#292934\u003c/tt\u003e. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior? Es posible que este elemento quede oculto por el contenido que aparece en pantalla. Comprueba el contraste del elemento manualmente."
+          },
+          "priority": "warning",
+          "helpUrl": "https://support.google.com/accessibility/android/answer/7158390",
+          "region": {
+            "topPx": 804,
+            "leftPx": 149,
+            "heightPx": 343,
+            "widthPx": 343
+          },
+          "pseudoResourceId": "co.edu.uniandes.vinilos:id/album_list/ViewGroup[1]/ImageView[2]",
+          "secondaryPriority": 1.66,
+          "screenId": "20"
+        }
+      ]
+    }
+  ]
+}
