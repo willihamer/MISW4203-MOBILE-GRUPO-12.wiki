@@ -109,6 +109,14 @@ flowchart LR
 
 ## 3. TNT: técnicas, niveles y tipos de pruebas
 
+La estrategia combina tres herramientas de prueba sobre la app instalada, cada una con un enfoque distinto:
+
+| Herramienta | Enfoque | Quién define el recorrido | Sección |
+| :--- | :--- | :--- | :---: |
+| **Espresso** | E2E automatizada con guion: cada escenario sigue los pasos de un criterio de aceptación y verifica el resultado esperado. | El equipo, en una clase por historia | [6](#6-implementación-con-espresso) |
+| **Android Monkey** | Reconocimiento **aleatorio**: miles de eventos al azar, sin conocer la pantalla. | La herramienta, con una semilla fija | [7.1](#71-aleatorias-android-monkey) |
+| **Robo test de Firebase Test Lab** | Reconocimiento con **exploración sistemática**: un *crawler* lee la interfaz, prueba cada elemento y arma el grafo de pantallas. | La herramienta, a partir de la pantalla inicial | [7.2](#72-exploración-sistemática-robo-test-de-firebase-test-lab) |
+
 | Nivel | Tipo | Técnica | Descripción | Objetivo |
 | :--- | :--- | :--- | :--- | :---: |
 | **Sistema** | Funcional, caja negra | **E2E automatizada con Espresso contra el backend real** | Escenarios de lectura de HU01 a HU06 con datos semilla conocidos. | [OBJ-01], [OBJ-02] |
@@ -287,15 +295,22 @@ Las pruebas de reconocimiento recorren la app sin un guion escrito por una perso
 
 `--pct-syskeys 0` evita que Monkey pulse las teclas del sistema y salga de la app con frecuencia; la semilla hace que la ejecución sea repetible.
 
-### 7.2 Exploración sistemática: Robo test
+### 7.2 Exploración sistemática: Robo test de Firebase Test Lab
+
+A diferencia de Monkey, que toca posiciones al azar, Robo test analiza la estructura de cada pantalla, ejecuta las acciones posibles (tocar, escribir, desplazar, volver) y lleva la cuenta de lo que ya visitó para llegar a pantallas nuevas.
 
 | Elemento | Definición |
 | :--- | :--- |
 | **Herramienta** | Robo test de Firebase Test Lab (codelab de la semana 5) |
-| **Recorrido** | El *crawler* explora las pantallas y acciones de la app. Un Robo script elige el perfil de coleccionista para que también recorra las historias de escritura. |
-| **Comando** | `gcloud firebase test android run --type robo --app app-release.apk --robo-script robo.json --timeout 300s` |
-| **Evidencia** | Reporte de Test Lab: pantallas visitadas, grafo de actividades, capturas, video y *logs* |
-| **Criterio de éxito** | Sin cierres ni ANR; las historias del visitante y del coleccionista aparecen en el recorrido. |
+| **Proyecto** | Proyecto de Firebase con Google Analytics, en el plan gratuito. Test Lab está en el menú lateral de la consola. |
+| **APK** | `app-debug.apk` de `develop`, que apunta al backend desplegado en Cloud Run para que los dispositivos de Test Lab lo alcancen |
+| **Dispositivos** | Pixel 3 con API 28 (el dispositivo por defecto de la consola) y un dispositivo con una versión reciente de Android |
+| **Recorrido** | Empieza en la bienvenida y explora los modos visitante y coleccionista. Si no entra como coleccionista, se repite con una directiva de clic (`--robo-directives`) sobre esa opción. |
+| **Ejecución** | Desde la consola: Test Lab → Android Robo → subir el APK. Desde la terminal: `gcloud firebase test android run --type robo --app app-debug.apk --device model=blueline,version=28 --timeout 300s` |
+| **Evidencia** | Las 7 pestañas del reporte: problemas de la prueba, Robo (actividades, pantallas, acciones y grafo de rastreo), registros (logcat), capturas, video, rendimiento (CPU, memoria y red) y accesibilidad |
+| **Criterio de éxito** | Sin cierres ni ANR; las historias del visitante y del coleccionista aparecen en el recorrido. Cada problema de la prueba o de accesibilidad se analiza y, si aplica, se registra como issue. |
+
+Robo escribe texto al azar en los formularios, así que puede crear álbumes, tracks o comentarios en el backend compartido. Después de cada ejecución se revisan los datos y se restablecen con `sql/data.sql` si hace falta.
 
 ---
 
@@ -356,7 +371,7 @@ Los resultados se reportan en conjunto: cada reporte corresponde a una ejecució
 
 | Riesgo o supuesto | Mitigación |
 | :--- | :--- |
-| Las escrituras de HU07 a HU12 alteran los datos compartidos y rompen las pruebas de lectura. | Escrituras automatizadas solo con MockWebServer; Monkey y Robo, con un backend local o con datos que se restablecen con `sql/data.sql`. |
+| Las escrituras de HU07 a HU12 alteran los datos compartidos y rompen las pruebas de lectura. | Escrituras automatizadas solo con MockWebServer. Monkey, con un backend local. Robo, que necesita el backend desplegado, con revisión de los datos después de cada ejecución y restablecimiento con `sql/data.sql` si hace falta. |
 | En BackVynils un músico pertenece a una sola banda: agregarlo a otra lo saca de la anterior (HU12). | El repositorio descarta las bandas en caché tras agregar; las pruebas usan MockWebServer. |
 | Monkey sale de la app o se queda en ajustes del sistema. | `--pct-syskeys 0`, `-p` con el paquete de la app y semillas fijas. |
 | El plan gratuito de Firebase Test Lab limita las ejecuciones diarias y los dispositivos. | Una ejecución de Robo por versión candidata, en un dispositivo virtual. |
