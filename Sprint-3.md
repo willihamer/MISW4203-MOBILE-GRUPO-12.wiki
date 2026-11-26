@@ -99,7 +99,7 @@ La entrega final pide, para todas las historias, buenas prácticas de memoria, p
 | Semana | Evidencia (acta o video) |
 | :---: | :--- |
 | 7 | [Acta semana 7](Acta-Semana-7) |
-| 8 | Pendiente del sprint |
+| 8 | [Acta semana 8](Acta-Semana-8) |
 
 <a id="retroalimentacion"></a>
 

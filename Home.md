@@ -51,7 +51,7 @@ Evidencia de las reuniones y documentos producidos cada semana.
 | 5 | Sprint 2 | [Acta semana 5](Acta-Semana-5) | [Asignación de HU05 a HU08](Acta-Semana-5#4-asignación-de-historias-de-usuario) · [Pruebas de HU05](Pruebas-HU05) · [Resultados de pruebas](Resultados-de-Pruebas-2026-11-08) |
 | 6 | Sprint 2 | [Acta semana 6](Acta-Semana-6) | [Revisión de la nota del Sprint 1](Acta-Semana-6#3-revisión-de-la-nota-del-sprint-1) · [Estrategia de pruebas](Estrategia-de-Pruebas-Sprint-2) |
 | 7 | Sprint 3 | [Acta semana 7](Acta-Semana-7) | [Asignación de HU09 a HU12](Acta-Semana-7#4-asignación-de-historias-del-sprint-3) · [Accesibilidad del Sprint 3](Accesibilidad-Sprint-3) |
-| 8 | Sprint 3 | - | - |
+| 8 | Sprint 3 | [Acta semana 8](Acta-Semana-8) | [Tareas transversales de la entrega final](Acta-Semana-8#4-tareas-transversales-para-la-entrega-final) · [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3) |
 
 ---
 
