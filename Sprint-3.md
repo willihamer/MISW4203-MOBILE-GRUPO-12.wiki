@@ -22,19 +22,33 @@ HU06 a HU08 se adelantaron al [Sprint 2](Sprint-2#historias-de-usuario). El Spri
 
 ## Diseño de UI
 
-Las pantallas de HU09 a HU12 se diseñan en la primera tarea de cada historia (HU09-01, HU10-01, HU11-01 y HU12-01) y se agregan a [Diseño por historia](Diseno-por-Historia) ([HU10](Diseno-por-Historia#hu10) · [HU11](Diseno-por-Historia#hu11)), siguiendo los componentes del [prototipo general](Prototipo-UX-UI).
+Las pantallas de HU09 a HU12 se diseñan en la primera tarea de cada historia (HU09-01, HU10-01, HU11-01 y HU12-01) y se agregan a [Diseño por historia](Diseno-por-Historia) ([HU09](Diseno-por-Historia#hu09) · [HU10](Diseno-por-Historia#hu10) · [HU11](Diseno-por-Historia#hu11) · [HU12](Diseno-por-Historia#hu12)), siguiendo los componentes del [prototipo general](Prototipo-UX-UI).
 
 <a id="arquitectura"></a>
 
 ## Arquitectura
 
-Pendiente de elaboración durante el Sprint 3. Esta sección recogerá el diseño y las decisiones de arquitectura de las historias implementadas, usando como referencia la organización prevista en MVVM, Repository y Service Adapter.
+El [diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) documenta MVVM, Repository por interfaz y Service Adapter con sus diagramas, y relaciona cada historia con su pantalla, ViewModel, repositorio y recurso de red. La [trazabilidad de arquitectura](Trazabilidad-de-Arquitectura) vincula los diagramas con el código.
 
 <a id="estrategia-de-pruebas"></a>
 
 ## Estrategia de pruebas
 
-Pendiente de elaboración durante el Sprint 3. Se documentarán el alcance de las pruebas, los escenarios de las HU, los dispositivos y versiones de Android, y los criterios de ejecución y resultado.
+La estrategia de la entrega final mantiene la de los sprints anteriores (**pruebas E2E manuales y automatizadas con Espresso**) y cubre las **doce historias, de HU01 a HU12**. Suma las **pruebas de reconocimiento** (aleatorias y de exploración sistemática), la **revisión de accesibilidad** y el **análisis de desempeño de todas las historias**. Está documentada en **[Estrategia de pruebas del Sprint 3](Estrategia-de-Pruebas-Sprint-3)**:
+
+| Componente | Dónde verlo |
+| :--- | :--- |
+| Aplicación bajo pruebas, funcionalidades core de HU01 a HU12, diagramas y modelos | [1. Aplicación bajo pruebas](Estrategia-de-Pruebas-Sprint-3#1-aplicación-bajo-pruebas) |
+| Objetivos SMART, duración, fases, jornada, recursos y presupuesto | [2. Contexto](Estrategia-de-Pruebas-Sprint-3#2-contexto-de-la-estrategia-de-pruebas) |
+| Técnicas, niveles y tipos de prueba | [3. TNT](Estrategia-de-Pruebas-Sprint-3#3-tnt-técnicas-niveles-y-tipos-de-pruebas) |
+| Distribución de esfuerzo y cronograma | [4. Distribución de esfuerzo](Estrategia-de-Pruebas-Sprint-3#4-distribución-de-esfuerzo) |
+| Entorno, matriz de dispositivos, inventario de 86 escenarios E2E, casos manuales y trazabilidad con los criterios de aceptación | [5. Diseño de las pruebas E2E](Estrategia-de-Pruebas-Sprint-3#5-diseño-de-las-pruebas-e2e) |
+| Convenciones y ejecución con Espresso | [6. Implementación con Espresso](Estrategia-de-Pruebas-Sprint-3#6-implementación-con-espresso) |
+| Pruebas de reconocimiento aleatorias (Monkey) y de exploración sistemática (Robo test) | [7. Pruebas de reconocimiento](Estrategia-de-Pruebas-Sprint-3#7-pruebas-de-reconocimiento) |
+| Revisión de accesibilidad con Accessibility Scanner y TalkBack | [8. Revisión de accesibilidad](Estrategia-de-Pruebas-Sprint-3#8-revisión-de-accesibilidad) |
+| Análisis de desempeño de las doce historias | [9. Análisis de desempeño](Estrategia-de-Pruebas-Sprint-3#9-análisis-de-desempeño) |
+| Reporte de defectos como issues y reporte de resultados | [10. Defectos y resultados](Estrategia-de-Pruebas-Sprint-3#10-gestión-de-defectos-y-reporte-de-resultados) |
+| Riesgos y supuestos | [11. Riesgos](Estrategia-de-Pruebas-Sprint-3#11-riesgos-y-supuestos) |
 
 <a id="artefactos-de-prueba"></a>
 
@@ -43,8 +57,25 @@ Pendiente de elaboración durante el Sprint 3. Se documentarán el alcance de la
 - [Accesibilidad de HU01 a HU09: diagnóstico, correcciones y evidencias en API 37](Accesibilidad-Sprint-3).
 - [Inventario y pruebas de HU10 — Agregar artistas favoritos](Pruebas-HU10).
 - [Inventario y pruebas de HU11 — Agregar álbum a coleccionista](Pruebas-HU11).
+- [Inventario y pruebas de HU12 — Agregar músicos a una banda](Pruebas-HU12).
+- [Inventario consolidado de HU01 a HU12: 86 escenarios E2E en 14 clases](Estrategia-de-Pruebas-Sprint-3#53-inventario-de-escenarios-automatizados), con su [trazabilidad](Estrategia-de-Pruebas-Sprint-3#55-trazabilidad-con-los-criterios-de-aceptación).
+- [Scripts de Espresso](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/androidTest/java/co/edu/uniandes/vinilos) y [pruebas unitarias](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/test/java/co/edu/uniandes/vinilos).
+- [Defectos reportados como issues](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug).
 
-Pendientes de producción durante el Sprint 3: inventario consolidado de casos, scripts de Espresso y reportes de defectos, pruebas de reconocimiento aleatorias y exploración sistemática y análisis de desempeño. Los resultados se vincularán aquí cuando se ejecuten las pruebas.
+<a id="desempeno"></a>
+
+## Desempeño y accesibilidad
+
+La entrega final pide, para todas las historias, buenas prácticas de memoria, para evitar ANR y de accesibilidad, microoptimizaciones, perfilamiento y análisis de accesibilidad.
+
+| Criterio de evaluación | Puntos | Dónde verlo |
+| :--- | :---: | :--- |
+| La wiki incluye un detalle de las micro-optimizaciones realizadas | 2 | [Microoptimizaciones del Sprint 3](Microoptimizaciones-Sprint-3): diseño de la app, Lint, capítulo 12 y lo nuevo de HU09 a HU12, con los avisos antes y después |
+| La wiki incluye descripción de las buenas prácticas usadas para mejorar consumo de memoria, evitar ANRs y mejorar accesibilidad | 2 | [Buenas prácticas del Sprint 3](Buenas-Practicas-Sprint-3): [memoria](Buenas-Practicas-Sprint-3#1-memoria), [ANR](Buenas-Practicas-Sprint-3#2-anr) y [accesibilidad](Buenas-Practicas-Sprint-3#3-accesibilidad) |
+| La wiki incluye un reporte del perfilamiento de la app | 2 | [Perfilamiento](Perfilamiento-Sprint-2) en tres dispositivos físicos y el procedimiento para todas las historias en la [estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#9-análisis-de-desempeño) |
+| La wiki incluye un reporte del análisis de accesibilidad de la app | 2 | [Accesibilidad del Sprint 3](Accesibilidad-Sprint-3): Accessibility Scanner, TalkBack, correcciones y evidencias |
+| La aplicación evidencia el uso de micro-optimizaciones | 5 | [Microoptimizaciones del Sprint 3](Microoptimizaciones-Sprint-3) |
+| La aplicación evidencia el uso de buenas prácticas para consumo de memoria, para evitar ANRs y para accesibilidad | 6 + 6 + 8 | [Buenas prácticas del Sprint 3](Buenas-Practicas-Sprint-3), con la ubicación de cada práctica en el código |
 
 ## Entregables
 
@@ -52,11 +83,11 @@ Pendientes de producción durante el Sprint 3: inventario consolidado de casos, 
 | :--- | :--- |
 | APK listo para instalar | Pendiente del sprint |
 | README con setup y dependencias | [README](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12#readme) |
-| Documentos de diseño y arquitectura | Pendiente del sprint |
-| Estrategia de pruebas | Pendiente del sprint |
-| Inventario de pruebas | [Inventario HU10](Pruebas-HU10) · [Inventario HU11](Pruebas-HU11) · resto pendiente del sprint |
-| Scripts de prueba | [`HU10AddFavoriteArtistTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU10AddFavoriteArtistTest.kt) · [`HU11AddCollectorAlbumTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU11AddCollectorAlbumTest.kt) · resto pendiente del sprint |
-| Reportes de defectos | Pendiente del sprint |
+| Documentos de diseño y arquitectura | [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) · [Diseño por historia](Diseno-por-Historia) |
+| Estrategia de pruebas | [Estrategia de pruebas del Sprint 3](Estrategia-de-Pruebas-Sprint-3) |
+| Inventario de pruebas | [Inventario consolidado](Estrategia-de-Pruebas-Sprint-3#53-inventario-de-escenarios-automatizados) · [HU05](Pruebas-HU05) · [HU10](Pruebas-HU10) · [HU11](Pruebas-HU11) · [HU12](Pruebas-HU12) |
+| Scripts de prueba | [`HU10AddFavoriteArtistTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU10AddFavoriteArtistTest.kt) · [`HU11AddCollectorAlbumTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU11AddCollectorAlbumTest.kt) · [`HU12AddBandMemberTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU12AddBandMemberTest.kt) · [todas las clases](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/androidTest/java/co/edu/uniandes/vinilos) |
+| Reportes de defectos | [Issues con label `bug`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug) |
 | Pruebas de reconocimiento aleatorias | Pendiente del sprint |
 | Pruebas de exploración sistemática | Pendiente del sprint |
 | Revisión de accesibilidad | [Informe y evidencias de HU01 a HU09](Accesibilidad-Sprint-3) |
