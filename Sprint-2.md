@@ -75,10 +75,10 @@ La iteración pide, para las historias de las iteraciones 1 y 2, evitar los erro
 | :--- | :--- |
 | APK listo para instalar | [Release v2.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v2.0.0) con `vinilos-debug.apk` |
 | README con setup y dependencias | [README](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12#readme) |
-| Documentos de diseño y arquitectura | Pendiente del sprint |
+| Documentos de diseño y arquitectura | [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) · [Trazabilidad de arquitectura](Trazabilidad-de-Arquitectura) · [Diseño por historia](Diseno-por-Historia) |
 | Estrategia de pruebas | [Estrategia de pruebas del Sprint 2](Estrategia-de-Pruebas-Sprint-2) |
-| Inventario de pruebas | Pendiente del sprint |
-| Scripts de prueba | Pendiente del sprint |
+| Inventario de pruebas | [Escenarios E2E de HU01 a HU08](Estrategia-de-Pruebas-Sprint-2#54-escenarios-e2e-automatizados) · [Pruebas de HU05](Pruebas-HU05) |
+| Scripts de prueba | [Pruebas Espresso](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/v2.0.0/app/src/androidTest/java/co/edu/uniandes/vinilos) y [pruebas unitarias](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/v2.0.0/app/src/test/java/co/edu/uniandes/vinilos) del release v2.0.0 |
 | Reportes de defectos | [Issues con label `bug`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug) · [Defectos del perfilamiento](Perfilamiento-Sprint-2#6-defectos-encontrados) |
 | Análisis de desempeño: CPU y memoria | [Perfilamiento del Sprint 2](Perfilamiento-Sprint-2) |
 | Análisis estático y dinámico | Análisis estático: [Análisis con Android Lint](Concurrencia-y-Microoptimizaciones#3-análisis-con-android-lint) |
