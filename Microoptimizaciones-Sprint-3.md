@@ -21,7 +21,7 @@ Las microoptimizaciones son mejoras pequeñas y preventivas: cada una ahorra poc
 
 | Microoptimización | Dónde está | Qué ahorra |
 | :--- | :--- | :--- |
-| **View Binding en lugar de `findViewById`**, la API que el capítulo 11 identifica como de las más costosas en energía. | Todas las pantallas. `findViewById` solo se usa una vez por acción: para la raíz de la actividad, donde se muestran los avisos, y para el contenedor de la hoja de HU12, al fijar su altura. | Recorrer el árbol de vistas para buscar cada elemento. |
+| **View Binding en lugar de `findViewById`**, la API que el capítulo 11 identifica como de las más costosas en energía. | Todas las pantallas. `findViewById` solo se usa una vez, para el contenedor de la hoja de HU12, al fijar su altura. Los avisos los muestra la actividad con su propio *binding*. | Recorrer el árbol de vistas para buscar cada elemento. |
 | **Patrón `ViewHolder` con `ListAdapter` y `DiffUtil`.** | Todas las listas, incluidas las de comentarios (HU09), favoritos (HU10), colección (HU11) y músicos (HU12) | Crear una vista por fila y redibujar toda la lista en cada cambio. |
 | **Fondo de pantalla una sola vez**, en el tema (`windowBackground`). | `themes.xml` | *Overdraw*: pintar varias veces el mismo píxel. |
 | **`android:baselineAligned="false"`** en las filas horizontales con pesos. | 9 *layouts*, entre ellos los formularios de HU07 a HU09, las hojas de HU11 y HU12 y la fila de cada músico | Una medición extra para alinear textos. En HU07 también evitó que "Guardar álbum" se recortara en pantallas de 360 dp. |
