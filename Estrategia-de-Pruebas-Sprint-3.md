@@ -385,6 +385,7 @@ Los resultados se reportan en conjunto: cada reporte corresponde a una ejecució
 | Artefacto | Dónde está |
 | :--- | :--- |
 | Estrategia de pruebas | Esta página |
+| Resultados de la exploración sistemática | [Exploración sistemática con Robo test](Exploracion-Sistematica-Sprint-3) |
 | Inventarios por historia | [HU05](Pruebas-HU05) · [HU10](Pruebas-HU10) · [HU11](Pruebas-HU11) · [HU12](Pruebas-HU12) · escenarios de HU01 a HU08 en la [estrategia del Sprint 2](Estrategia-de-Pruebas-Sprint-2#54-escenarios-e2e-automatizados) |
 | Scripts en Espresso | [`app/src/androidTest/java/co/edu/uniandes/vinilos/`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/androidTest/java/co/edu/uniandes/vinilos) |
 | Pruebas unitarias | [`app/src/test/java/co/edu/uniandes/vinilos/`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/test/java/co/edu/uniandes/vinilos) |

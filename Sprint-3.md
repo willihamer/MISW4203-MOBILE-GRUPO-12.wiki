@@ -61,6 +61,7 @@ La estrategia de la entrega final mantiene la de los sprints anteriores (**prueb
 - [Inventario consolidado de HU01 a HU12: 86 escenarios E2E en 14 clases](Estrategia-de-Pruebas-Sprint-3#53-inventario-de-escenarios-automatizados), con su [trazabilidad](Estrategia-de-Pruebas-Sprint-3#55-trazabilidad-con-los-criterios-de-aceptación).
 - [Scripts de Espresso](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/androidTest/java/co/edu/uniandes/vinilos) y [pruebas unitarias](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/test/java/co/edu/uniandes/vinilos).
 - [Reportes de defectos del Sprint 3: encontrados en las pruebas E2E, causa y solución](Reportes-de-Defectos-Sprint-3).
+- [Exploración sistemática con Robo test de Firebase Test Lab: Pixel 3 y Medium Phone, sin cierres ni ANR](Exploracion-Sistematica-Sprint-3).
 - [Defectos reportados como issues](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug).
 
 <a id="desempeno"></a>
@@ -90,7 +91,7 @@ La entrega final pide, para todas las historias, buenas prácticas de memoria, p
 | Scripts de prueba | [`HU10AddFavoriteArtistTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU10AddFavoriteArtistTest.kt) · [`HU11AddCollectorAlbumTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU11AddCollectorAlbumTest.kt) · [`HU12AddBandMemberTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU12AddBandMemberTest.kt) · [todas las clases](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/androidTest/java/co/edu/uniandes/vinilos) |
 | Reportes de defectos | [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3) · [Issues con label `bug`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug) |
 | Pruebas de reconocimiento aleatorias | Pendiente del sprint |
-| Pruebas de exploración sistemática | Pendiente del sprint |
+| Pruebas de exploración sistemática | [Exploración sistemática con Robo test](Exploracion-Sistematica-Sprint-3) |
 | Revisión de accesibilidad | [Informe y evidencias de HU01 a HU09](Accesibilidad-Sprint-3) |
 | Análisis de desempeño: CPU y memoria | Pendiente del sprint |
 
