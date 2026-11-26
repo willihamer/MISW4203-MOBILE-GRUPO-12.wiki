@@ -58,6 +58,7 @@
 - [Estrategia de pruebas (página)](Estrategia-de-Pruebas-Sprint-3)
 - [Artefactos de prueba](Sprint-3#artefactos-de-prueba)
 - [Pruebas de HU12](Pruebas-HU12)
+- [Reportes de defectos](Reportes-de-Defectos-Sprint-3)
 - [Desempeño y accesibilidad](Sprint-3#desempeno)
 - [Buenas prácticas](Buenas-Practicas-Sprint-3)
 - [Microoptimizaciones](Microoptimizaciones-Sprint-3)
