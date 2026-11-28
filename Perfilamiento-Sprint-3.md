@@ -1,6 +1,6 @@
 # 📈 Perfilamiento — Sprint 3
 
-Este es el reporte de desempeño de las **doce historias (HU01 a HU12)** del release [v3.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0). Sigue la [sección 9 de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#9-análisis-de-desempeño) y repite el procedimiento del [perfilamiento del Sprint 2](Perfilamiento-Sprint-2), ahora con HU09 a HU12.
+Este es el reporte de desempeño de las **doce historias (HU01 a HU12)** de la versión final de la aplicación. Sigue la [sección 9 de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#9-análisis-de-desempeño) y repite el procedimiento del [perfilamiento del Sprint 2](Perfilamiento-Sprint-2), ahora con HU09 a HU12.
 
 Las prácticas que se miden aquí están documentadas en [Buenas prácticas del Sprint 3](Buenas-Practicas-Sprint-3) y [Microoptimizaciones del Sprint 3](Microoptimizaciones-Sprint-3).
 
@@ -20,7 +20,7 @@ Son los mismos tres teléfonos del Sprint 2, para poder comparar.
 
 ## 2. Procedimiento
 
-1. En cada teléfono se instaló el **mismo APK**: `vinilos-debug.apk` del release v3.0.0. Su huella SHA-256 coincide con la publicada en el release.
+1. En cada teléfono se instaló el **mismo APK**: `vinilos-debug.apk` de la versión final de la aplicación.
 2. El **arranque en frío** se midió primero, con `adb shell am start -W` tres veces y forzando el cierre de la app antes de cada medición. Se hace antes de conectar el Profiler, porque forzar el cierre lo desconecta.
 3. Con el **Android Studio Profiler** (*View Live Telemetry*) y el grabador de pantalla del teléfono activos, se recorrieron las doce historias contra el backend compartido:
 
