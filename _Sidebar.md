@@ -64,6 +64,7 @@
 - [Desempeño y accesibilidad](Sprint-3#desempeno)
 - [Buenas prácticas](Buenas-Practicas-Sprint-3)
 - [Microoptimizaciones](Microoptimizaciones-Sprint-3)
+- [Perfilamiento](Perfilamiento-Sprint-3)
 - [Entregables y APK](Sprint-3#entregables)
 - [Reuniones](Sprint-3#reuniones)
 - [Retroalimentación](Sprint-3#retroalimentacion)
