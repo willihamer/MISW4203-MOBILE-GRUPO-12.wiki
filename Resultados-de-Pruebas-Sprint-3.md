@@ -16,13 +16,17 @@ Evidencia de la ejecución de las pruebas de la entrega final sobre la versión 
 | Espresso, Medium Phone (API 37) | 86 de 86 escenarios | [Salida de la ejecución](evidencias/pruebas/2026-11-25/espresso-api37.txt) |
 | Pruebas unitarias | 169 casos, 0 fallos | `testDebugUnitTest` |
 | Android Lint, reglas por defecto | 0 avisos | `lintDebug` |
+| **Regresión del release v3.0.0:** Espresso, Medium Phone (API 37) | **90 de 90** escenarios: los 86 anteriores y 4 nuevos de las correcciones | [Resultado JUnit](evidencias/pruebas/2026-11-27/espresso-api37-release.xml) |
+| **Regresión del release v3.0.0:** pruebas unitarias y Lint | 173 casos, 0 fallos · 0 avisos de Lint | `testDebugUnitTest` · `lintDebug` |
 | Robo test, Pixel 3 (API 28) | Passed: 105 acciones, 35 pantallas, sin cierres ni ANR | [Acciones](evidencias/pruebas/2026-11-25/robo-pixel3-api28-acciones.json) · [Accesibilidad](evidencias/pruebas/2026-11-25/robo-pixel3-api28-accesibilidad.json) |
 | Robo test, Medium Phone (API 36) | Passed: 110 acciones, 29 pantallas, sin cierres ni ANR | [Acciones](evidencias/pruebas/2026-11-25/robo-mediumphone-api36-acciones.json) · [Accesibilidad](evidencias/pruebas/2026-11-25/robo-mediumphone-api36-accesibilidad.json) |
 | Monkey, Medium Phone (API 37), semillas 12, 34 y 56 | 15.000 eventos, sin cierres ni ANR después de corregir [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136) | [Salidas de Monkey](#m2-resultados) |
 | Monkey, Huawei Y9 2019 físico (Android 9), semillas 78, 90 y 21 | 15.000 eventos, sin cierres ni ANR después de corregir [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136) | [Salidas de Monkey](#m2-resultados) |
 | Defectos encontrados | 2 de la app con Espresso y 1 con Monkey ([#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136)), corregidos | [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3) · [Monkey](#monkey) |
 
-APK evaluado: `app-debug.apk` ([SHA-256](evidencias/pruebas/2026-11-25/apk-sha256.txt)).
+APK evaluado el 25 de noviembre: `app-debug.apk` ([SHA-256](evidencias/pruebas/2026-11-25/apk-sha256.txt)). Monkey y la regresión del release se ejecutaron el 27 de noviembre, sobre el código del [release v3.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0) ([SHA-256 del APK](evidencias/pruebas/2026-11-27/vinilos-debug-v3.0.0.apk.sha256)).
+
+**Pendiente:** la regresión del release en el Nexus 5 con API 21. Las correcciones de #119, #123 a #126 y [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136), posteriores a la ejecución en API 21 del 25 de noviembre, solo se verificaron en API 37, porque la imagen de API 21 no arranca en el equipo con Apple Silicon que las ejecutó.
 
 ---
 

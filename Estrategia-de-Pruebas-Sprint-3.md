@@ -62,7 +62,7 @@ flowchart LR
 
 ### 2.1 Objetivos
 
-**[OBJ-01]:** Tener implementados con Espresso, antes del domingo 29 de noviembre de 2026, los escenarios E2E de la [sección 5](#5-diseño-de-las-pruebas-e2e) para las **doce historias** (86 casos), cada historia con sus propios escenarios.
+**[OBJ-01]:** Tener implementados con Espresso, antes del domingo 29 de noviembre de 2026, los escenarios E2E de la [sección 5](#5-diseño-de-las-pruebas-e2e) para las **doce historias** (90 casos en el release v3.0.0), cada historia con sus propios escenarios.
 
 **[OBJ-02]:** Cubrir el **100 % de los criterios de aceptación** de HU01 a HU12 con al menos un escenario automatizado, verificable en la [matriz de trazabilidad](#55-trazabilidad-con-los-criterios-de-aceptación).
 
@@ -122,7 +122,7 @@ La estrategia combina tres herramientas de prueba sobre la app instalada, cada u
 | **Sistema** | Funcional, caja negra | **E2E automatizada con Espresso contra el backend real** | Escenarios de lectura de HU01 a HU06 con datos semilla conocidos. | [OBJ-01], [OBJ-02] |
 | **Sistema** | Funcional, caja negra | **E2E automatizada con Espresso contra MockWebServer** | Errores HTTP, listas vacías y **todas las escrituras** (HU07 a HU12), para no alterar los datos compartidos. | [OBJ-01], [OBJ-02] |
 | **Unidad** | Funcional, caja blanca | **Pruebas unitarias JVM** | ViewModels, repositorios, mapeadores y Service Adapter con una API falsa y corrutinas de prueba. | [OBJ-03] |
-| **Sistema** | Regresión | **Suite completa en cada PR** | Las 86 pruebas Espresso y las pruebas unitarias en cada integración y antes del release. | [OBJ-03] |
+| **Sistema** | Regresión | **Suite completa en cada PR** | Las 90 pruebas Espresso y las pruebas unitarias en cada integración y antes del release. | [OBJ-03] |
 | **Sistema** | Compatibilidad | **Matriz de API** | Suite completa en API 21 y API 37. | [OBJ-03] |
 | **Sistema** | Funcional, caja negra, **aleatoria** | **Reconocimiento aleatorio con Android Monkey** | Eventos aleatorios (toques, gestos, navegación) con semilla fija; el oráculo es implícito: sin cierres ni ANR. | [OBJ-04] |
 | **Sistema** | Funcional, caja negra, **exploración sistemática** | **Robo test de Firebase Test Lab** | Un *crawler* recorre la interfaz de forma sistemática y reporta cierres, pantallas visitadas y capturas. | [OBJ-04] |
@@ -176,24 +176,24 @@ Los datos semilla (álbumes, artistas y coleccionistas) son los de la [estrategi
 
 ### 5.3 Inventario de escenarios automatizados
 
-86 casos en 14 clases de `app/src/androidTest/java/co/edu/uniandes/vinilos/`. El detalle de cada escenario de HU01 a HU08 está en la [estrategia del Sprint 2](Estrategia-de-Pruebas-Sprint-2#54-escenarios-e2e-automatizados), y el de HU10 a HU12 en su página de pruebas.
+90 casos en 14 clases de `app/src/androidTest/java/co/edu/uniandes/vinilos/` en el release v3.0.0. Eran 86 en la primera regresión del 25 de noviembre; las correcciones de [#125](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/125) y [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136) agregaron cuatro. El detalle de cada escenario de HU01 a HU08 está en la [estrategia del Sprint 2](Estrategia-de-Pruebas-Sprint-2#54-escenarios-e2e-automatizados), y el de HU10 a HU12 en su página de pruebas.
 
 | Historia | Clase | Casos | Datos | Detalle |
 | :---: | :--- | :---: | :---: | :--- |
-| Perfil | `ProfileSelectionTest` | 3 | Real | PE-TR-01 a PE-TR-03 |
+| Perfil | `ProfileSelectionTest` | 6 | Real | PE-TR-01 a PE-TR-03, y PE-TR-04 a PE-TR-06: doble toque en coleccionista, en visitante y en un álbum ([#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136)) |
 | HU01 | `HU01AlbumCatalogTest` y `AlbumErrorFlowTest` (catálogo) | 6 + 3 | Real y Mock | PE-HU01-01 a PE-HU01-11 |
 | HU02 | `HU02AlbumDetailTest` y `AlbumErrorFlowTest` (detalle) | 6 + 2 | Real y Mock | PE-HU02-01 a PE-HU02-10 |
 | HU03 | `HU03ArtistListTest` | 5 | Real | PE-HU03-01 a PE-HU03-05 |
 | HU04 | `HU04ArtistDetailTest` | 4 | Real | PE-HU04-01 a PE-HU04-04 |
 | HU05 | `HU05CollectorListTest` | 8 | Mock | [Pruebas de HU05](Pruebas-HU05) |
 | HU06 | `HU06CollectorDetailTest` | 7 | Mock | [Sección 5.4](#54-escenarios-de-hu06-y-hu09) |
-| HU07 | `HU07CreateAlbumTest` | 6 | Mock | PE-HU07-01 a PE-HU07-06 |
+| HU07 | `HU07CreateAlbumTest` | 7 | Mock | PE-HU07-01 a PE-HU07-06, y PE-HU07-07: Listo en la descripción cierra el teclado sin agregar líneas ([#125](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/125)) |
 | HU08 | `HU08AddTrackTest` | 7 | Mock | PE-HU08-01 a PE-HU08-06 |
 | HU09 | `HU09AddCommentTest` | 7 | Mock | [Sección 5.4](#54-escenarios-de-hu06-y-hu09) |
 | HU10 | `HU10AddFavoriteArtistTest` | 6 | Mock | [Pruebas de HU10](Pruebas-HU10) |
 | HU11 | `HU11AddCollectorAlbumTest` | 8 | Mock | [Pruebas de HU11](Pruebas-HU11) |
 | HU12 | `HU12AddBandMemberTest` | 8 | Mock | [Pruebas de HU12](Pruebas-HU12) |
-| | **Total** | **86** | | |
+| | **Total** | **90** | | |
 
 ### 5.4 Escenarios de HU06 y HU09
 
@@ -376,7 +376,7 @@ Los resultados se reportan en conjunto: cada reporte corresponde a una ejecució
 
 | Riesgo o supuesto | Mitigación |
 | :--- | :--- |
-| Las escrituras de HU07 a HU12 alteran los datos compartidos y rompen las pruebas de lectura. | Escrituras automatizadas solo con MockWebServer. Monkey, con un backend local. Robo, que necesita el backend desplegado, con revisión de los datos después de cada ejecución y restablecimiento con `sql/data.sql` si hace falta. |
+| Las escrituras de HU07 a HU12 alteran los datos compartidos y rompen las pruebas de lectura. | Escrituras automatizadas solo con MockWebServer. Monkey, contra el backend compartido: con 5.000 eventos al azar no logra completar un formulario, así que no crea datos, y la cuenta de escrituras se revisa en su salida. Robo, que necesita el backend desplegado, con revisión de los datos después de cada ejecución y restablecimiento con `sql/data.sql` si hace falta. |
 | En BackVynils un músico pertenece a una sola banda: agregarlo a otra lo saca de la anterior (HU12). | El repositorio descarta las bandas en caché tras agregar; las pruebas usan MockWebServer. |
 | Monkey sale de la app o se queda en ajustes del sistema. | `--pct-syskeys 0`, `-p` con el paquete de la app y semillas fijas. |
 | El plan gratuito de Firebase Test Lab limita las ejecuciones diarias y los dispositivos. | Una ejecución de Robo por versión candidata, en un dispositivo virtual. |

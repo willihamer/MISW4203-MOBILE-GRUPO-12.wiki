@@ -110,6 +110,18 @@ En paralelo avanzan la accesibilidad, la arquitectura y el cierre de la wiki.
 | Hamer Patarroyo | Revisión con Lint y de los PR del equipo | Permanente. |
 | Todos | Examen final del curso | Individual. |
 
+**Actualización al 27 de noviembre:**
+
+| Responsable | Compromiso | Estado |
+| :--- | :--- | :--- |
+| Juan Diego Bolaños | Corregir y cerrar los defectos #119 y #123 a #126 | Hecho: [PR #135](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/135), con la [verificación de antes y después](Reportes-de-Defectos-Sprint-3#2-defectos-del-sprint-2-corregidos-y-verificados). |
+| Juan Diego Bolaños | Ejecutar *monkey* y documentar los resultados | Hecho: seis semillas en el emulador API 37 y en el Huawei Y9 2019. Encontró el cierre [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136), corregido en el [PR #137](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/137). [Resultados](Resultados-de-Pruebas-Sprint-3#monkey). |
+| Juan Diego Bolaños | Release del Sprint 3 en `main` con el APK | Hecho: [release v3.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0), con los PR #138 y #139. [TR-18](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/48) cerrado. |
+| Juan Diego Bolaños | Perfilamiento en tres dispositivos físicos, de HU01 a HU12 | Hecho: [Perfilamiento del Sprint 3](Perfilamiento-Sprint-3) en Huawei Y9 2019, Honor X5d y Moto g41. |
+| Juan Diego Bolaños | Cerrar los defectos y las tareas transversales en el tablero | Hecho: #119, #123 a #126, #136 y TR-18 en *Done*. |
+| Diego Buitrago | Velocidad, reflexión y retrospectiva del Sprint 3 ([TR-22](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/70)) | Pendiente. |
+| Guerel García | Revisión de accesibilidad de HU10 a HU12, y arquitectura de HU06 a HU09 con los diagramas de HU09 a HU12 | Pendiente. |
+
 ## 8. Documentos relacionados
 
 - [Sprint 3](Sprint-3)

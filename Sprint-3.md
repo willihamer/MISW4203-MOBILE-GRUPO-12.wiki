@@ -42,7 +42,7 @@ La estrategia de la entrega final mantiene la de los sprints anteriores (**prueb
 | Objetivos SMART, duración, fases, jornada, recursos y presupuesto | [2. Contexto](Estrategia-de-Pruebas-Sprint-3#2-contexto-de-la-estrategia-de-pruebas) |
 | Técnicas, niveles y tipos de prueba | [3. TNT](Estrategia-de-Pruebas-Sprint-3#3-tnt-técnicas-niveles-y-tipos-de-pruebas) |
 | Distribución de esfuerzo y cronograma | [4. Distribución de esfuerzo](Estrategia-de-Pruebas-Sprint-3#4-distribución-de-esfuerzo) |
-| Entorno, matriz de dispositivos, inventario de 86 escenarios E2E, casos manuales y trazabilidad con los criterios de aceptación | [5. Diseño de las pruebas E2E](Estrategia-de-Pruebas-Sprint-3#5-diseño-de-las-pruebas-e2e) |
+| Entorno, matriz de dispositivos, inventario de 90 escenarios E2E, casos manuales y trazabilidad con los criterios de aceptación | [5. Diseño de las pruebas E2E](Estrategia-de-Pruebas-Sprint-3#5-diseño-de-las-pruebas-e2e) |
 | Convenciones y ejecución con Espresso | [6. Implementación con Espresso](Estrategia-de-Pruebas-Sprint-3#6-implementación-con-espresso) |
 | Pruebas de reconocimiento aleatorias (Monkey) y de exploración sistemática (Robo test) | [7. Pruebas de reconocimiento](Estrategia-de-Pruebas-Sprint-3#7-pruebas-de-reconocimiento) |
 | Revisión de accesibilidad con Accessibility Scanner y TalkBack | [8. Revisión de accesibilidad](Estrategia-de-Pruebas-Sprint-3#8-revisión-de-accesibilidad) |
@@ -58,11 +58,12 @@ La estrategia de la entrega final mantiene la de los sprints anteriores (**prueb
 - [Inventario y pruebas de HU10 — Agregar artistas favoritos](Pruebas-HU10).
 - [Inventario y pruebas de HU11 — Agregar álbum a coleccionista](Pruebas-HU11).
 - [Inventario y pruebas de HU12 — Agregar músicos a una banda](Pruebas-HU12).
-- [Inventario consolidado de HU01 a HU12: 86 escenarios E2E en 14 clases](Estrategia-de-Pruebas-Sprint-3#53-inventario-de-escenarios-automatizados), con su [trazabilidad](Estrategia-de-Pruebas-Sprint-3#55-trazabilidad-con-los-criterios-de-aceptación).
+- [Inventario consolidado de HU01 a HU12: 90 escenarios E2E en 14 clases](Estrategia-de-Pruebas-Sprint-3#53-inventario-de-escenarios-automatizados), con su [trazabilidad](Estrategia-de-Pruebas-Sprint-3#55-trazabilidad-con-los-criterios-de-aceptación).
 - [Scripts de Espresso](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/androidTest/java/co/edu/uniandes/vinilos) y [pruebas unitarias](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/test/java/co/edu/uniandes/vinilos).
-- [Reportes de defectos del Sprint 3: encontrados en las pruebas E2E, causa y solución](Reportes-de-Defectos-Sprint-3).
-- [Resultados de pruebas del Sprint 3: Espresso (86 de 86 en API 21 y API 37) y exploración sistemática con Robo test](Resultados-de-Pruebas-Sprint-3).
+- [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3): los encontrados con Espresso y con Monkey, y los del Sprint 2 corregidos con su antes y después.
+- [Resultados de pruebas del Sprint 3](Resultados-de-Pruebas-Sprint-3): Espresso (86 de 86 en API 21 y API 37, y 90 de 90 en la regresión del release en API 37), exploración sistemática con Robo test y Monkey.
 - [Defectos reportados como issues](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug).
+- [Perfilamiento del Sprint 3](Perfilamiento-Sprint-3) en tres teléfonos físicos con el APK del release.
 
 <a id="desempeno"></a>
 
