@@ -150,7 +150,7 @@ Los primeros 34 s del video son la bienvenida.
 
 **Android Studio Profiler (*View Live Telemetry*) de la misma sesión.**
 
-<!-- captura del Profiler del Moto: pendiente de agregar -->
+![Línea de tiempo del Android Studio Profiler en el Moto g41](images/perfilamiento/s3-moto-g41-profiler-timeline.png)
 
 La captura muestra la memoria por debajo de 192 MB en el Profiler durante toda la sesión, con recolecciones de basura frecuentes. Al final quedan 153,8 MB: Java 24 MB, nativa 64 MB y código 27 MB. La CPU de la app tiene picos cortos al cargar las pantallas y vuelve a valores bajos entre toques.
 
