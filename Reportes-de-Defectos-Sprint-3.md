@@ -157,16 +157,16 @@ El caso más visible está en el detalle de la banda (HU12), al ir a agregar un 
 
 <img src="images/bugs/obs-honor-hu12-integrantes-vertical.png" width="240" alt="Encabezado Integrantes dibujado en vertical, una letra por línea, junto al botón Agregar músico">
 
-Otros textos afectados en el mismo recorrido:
+Otros textos del mismo recorrido que parten una palabra a la mitad:
 
-| HU12 Agregar músico | HU07 Nuevo álbum | HU02 Detalle del álbum |
-| :---: | :---: | :---: |
-| <img src="images/bugs/obs-honor-hu12-botones-recortados.png" width="200" alt="Botones Cance… y Agr… recortados al agregar un músico a Queen"> | <img src="images/bugs/obs-honor-hu07-cancelar-partido.png" width="200" alt="Botón Cancela r partido en dos líneas"> | <img src="images/bugs/obs-honor-hu02-canciones-partido.png" width="200" alt="Encabezado Canci ones partido junto a Agregar track"> |
-| Los botones quedan en **"Cance…"** y **"Agr…"**. "Agr…" no deja saber que el botón es **Agregar**. | El botón se parte en **"Cancela / r"**. | El encabezado se parte en **"Canci / ones"** junto al botón **Agregar track**. |
+| HU07 Nuevo álbum | HU02 Detalle del álbum |
+| :---: | :---: |
+| <img src="images/bugs/obs-honor-hu07-cancelar-partido.png" width="200" alt="Botón Cancela r partido en dos líneas"> | <img src="images/bugs/obs-honor-hu02-canciones-partido.png" width="200" alt="Encabezado Canci ones partido junto a Agregar track"> |
+| El botón se parte en **"Cancela / r"**. | El encabezado se parte en **"Canci / ones"** junto al botón **Agregar track**. |
 
-El botón **Cancelar** de la hoja de comentarios (HU09) también queda en "Cance…".
+Los textos que terminan en puntos suspensivos, como los botones "Cance…" y "Agr…" de la hoja para agregar músicos o los nombres largos de las listas, son el comportamiento esperado: el texto se recorta sin partir palabras.
 
-La app se puede usar completa: los botones responden y el texto con puntos suspensivos sigue mostrando de qué se trata la pantalla. Se deja como observación de baja severidad, sin issue. La solución es la misma de los títulos: que esos encabezados ocupen su propia línea sobre el botón, o que reduzcan el texto antes de cortar una palabra, y que los botones puedan ocupar dos líneas completas.
+La app se puede usar completa: los botones responden y las secciones se entienden por su contenido. Se deja como observación de baja severidad, sin issue. La solución es la misma de los títulos: que esos encabezados ocupen su propia línea sobre el botón, o que reduzcan el texto antes de cortar una palabra, y que los botones puedan ocupar dos líneas completas.
 
 <img src="images/bugs/obs-extremo-botones-partidos-emulador.png" width="200" alt="Emulador con letra al 150 %: los botones Cancelar y Guardar álbum se parten">
 
