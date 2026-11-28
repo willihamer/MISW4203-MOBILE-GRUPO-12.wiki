@@ -34,7 +34,7 @@ Reunión obligatoria: **lunes, 8:30 p. m. - 9:30 p. m. (GMT-5), Google Meet**. R
 | 📌 **[Inception](Inception)** | 1-2 | Backlog, planeación, tablero, prototipo UX/UI | ✅ Completo |
 | 🚀 **[Sprint 1](Sprint-1)** | 3-4 | HU01, HU02 + arquitectura base | ✅ Completo |
 | 🚀 **[Sprint 2](Sprint-2)** | 5-6 | HU05 a HU08 + análisis de desempeño | ✅ Completo |
-| 🚀 **[Sprint 3](Sprint-3)** | 7-8 | HU09 a HU12 + análisis de desempeño, accesibilidad y pruebas de reconocimiento | 🟡 [Release v3.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0) publicado; falta la retrospectiva |
+| 🚀 **[Sprint 3](Sprint-3)** | 7-8 | HU09 a HU12 + análisis de desempeño, accesibilidad y pruebas de reconocimiento | ✅ Completo |
 
 ---
 
