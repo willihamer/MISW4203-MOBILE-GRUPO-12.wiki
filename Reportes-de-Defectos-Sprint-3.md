@@ -1,6 +1,6 @@
 # 🐞 Reportes de defectos — Sprint 3
 
-Defectos encontrados por las **pruebas E2E con Espresso** durante el Sprint 3, con su causa, su solución y el issue donde se registraron. Cada defecto sigue el [formato de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#10-gestión-de-defectos-y-reporte-de-resultados): issue con label `bug`, el label de la historia, el milestone del sprint, pasos, resultado esperado y obtenido, entorno, origen, severidad y evidencia.
+Defectos encontrados por las **pruebas E2E con Espresso** durante el Sprint 3 ([sección 1](#1-defectos-de-la-app)), y los defectos del Sprint 2 encontrados en dispositivos físicos que se corrigieron en este sprint, con su verificación de antes y después ([sección 2](#2-defectos-del-sprint-2-corregidos-y-verificados)). Cada uno tiene su causa, su solución y el issue donde se registró. Cada defecto sigue el [formato de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#10-gestión-de-defectos-y-reporte-de-resultados): issue con label `bug`, el label de la historia, el milestone del sprint, pasos, resultado esperado y obtenido, entorno, origen, severidad y evidencia.
 
 **Cómo se encontraron:** antes de integrar HU12 se ejecutó la suite completa de 86 escenarios E2E en los dos emuladores de la [matriz de dispositivos](Estrategia-de-Pruebas-Sprint-3#5-diseño-de-las-pruebas-e2e): **Nexus 5 con Android 5.0 (API 21)** y **Medium Phone con API 37**. Fallaron cuatro escenarios. Se repitieron sobre `develop` sin los cambios de HU12 y fallaron igual, así que no los causaba la historia nueva. Cada falla se analizó con una captura de pantalla en el momento exacto en que ocurría, para separar los defectos de la app de los problemas de la prueba.
 
@@ -50,7 +50,103 @@ Defectos encontrados por las **pruebas E2E con Espresso** durante el Sprint 3, c
 
 ---
 
-## 2. Fallas de las pruebas que no eran defectos de la app
+## 2. Defectos del Sprint 2 corregidos y verificados
+
+Cuatro defectos salieron de la prueba real en dispositivos físicos durante el [perfilamiento del Sprint 2](Perfilamiento-Sprint-2#6-defectos-encontrados), con la letra del sistema al 130 %. El quinto, [#119](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/119), salió de una prueba exploratoria de HU08. Ninguno lo detectaban las pruebas automatizadas, que corren con el tamaño de letra por defecto.
+
+| Issue | Historias | Defecto | Origen | Severidad |
+| :--- | :--- | :--- | :--- | :---: |
+| [#123](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/123) | HU01, HU03 y HU05 | Los títulos de las pantallas principales se parten a mitad de palabra; en el Moto g41 el encabezado tapa el catálogo | Huawei Y9 2019, Honor X5d y Moto g41 | Alta |
+| [#124](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/124) | HU05 y HU07 | Textos recortados: título "Nuevo álbum" y pestaña "Coleccionistas" | Huawei Y9 2019 | Baja |
+| [#125](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/125) | HU07 | Enter en la descripción agrega líneas vacías y no cierra el teclado | Huawei Y9 2019 | Baja |
+| [#126](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/126) | HU07 | El teclado tapa el campo de descripción y no se ve lo que se escribe | Huawei Y9 2019 | Media |
+| [#119](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/119) | HU02 y HU08 | La duración de un track se guarda y se muestra con formatos distintos (`3:25` y `03:25`) | Prueba exploratoria | Media |
+
+**Cómo se verificó.** Cada defecto se reprodujo en el emulador Medium Phone (API 37) con dos APK y el mismo recorrido:
+- **Antes:** `vinilos-debug.apk` del [release v2.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v2.0.0), la versión en la que se reportaron. No se usó `develop`, porque la [revisión de accesibilidad](Accesibilidad-Sprint-3) ya había cambiado el encabezado de las pantallas.
+- **Después:** la rama `fix/bugs-123-126-letra-grande-y-teclado`, con los commits `f5a99a4` (#123 a #126) y `7f30d02` (#119).
+
+Para simular los teléfonos se cambió el tamaño de letra y la densidad del emulador con `adb shell settings put system font_scale` y `adb shell wm density`:
+- **#124, #125 y #126:** letra al 130 % y densidad de 480 dpi (360 dp de ancho), las mismas condiciones del Huawei Y9 2019 registradas en los issues.
+- **#123:** se exageró a letra al 150 % y 320 dp de ancho, para comprobar que la corrección aguanta un caso más exigente que el reportado.
+
+### 2.1 Los títulos se parten a mitad de palabra — [#123](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/123)
+
+**Causa:** el título compartía la fila con el buscador y el chip de perfil, así que le quedaba poco ancho y Android partía la palabra para que cupiera.
+
+**Solución:** los títulos de Álbumes, Artistas, Coleccionistas y Nuevo álbum usan el estilo `Widget.Vinilos.ScreenTitle`:
+- Ocupan una sola línea a todo el ancho.
+- Respetan el tamaño de letra del sistema mientras quepa.
+- Si no cabe, el texto se reduce hasta 20 sp y, como último recurso, termina en puntos suspensivos.
+
+| | Álbumes | Artistas | Coleccionistas |
+| :---: | :---: | :---: | :---: |
+| **Antes** | <img src="images/bugs/fix123-antes-albumes-emulador.png" width="200" alt="Antes: Álb um es en tres líneas"> | <img src="images/bugs/fix123-antes-artistas-emulador.png" width="200" alt="Antes: Arti sta s en tres líneas"> | <img src="images/bugs/fix123-antes-coleccionistas-emulador.png" width="200" alt="Antes: Colecci onistas en dos líneas"> |
+| **Después** | <img src="images/bugs/fix123-despues-albumes-emulador.png" width="200" alt="Después: Álbumes en una línea"> | <img src="images/bugs/fix123-despues-artistas-emulador.png" width="200" alt="Después: Artistas en una línea"> | <img src="images/bugs/fix123-despues-coleccionistas-emulador.png" width="200" alt="Después: Coleccionistas en una línea"> |
+
+En modo coleccionista, el encabezado de v2.0.0 ocupaba toda la pantalla y el catálogo no se podía desplazar. Es el mismo bloqueo que se vio en el Moto g41, y deja inalcanzable el botón **Crear álbum**. Con la corrección, el encabezado ocupa su espacio normal.
+
+<img src="images/bugs/fix123-antes-catalogo-bloqueado-emulador.png" width="200" alt="Antes: el título partido letra por letra llena la pantalla y bloquea el catálogo">
+
+### 2.2 Textos recortados — [#124](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/124)
+
+**Causa:** el título del formulario y la etiqueta de las pestañas tenían un ancho fijo y cortaban el texto sin indicarlo.
+
+**Solución:** el título usa el mismo estilo de [#123](#21-los-títulos-se-parten-a-mitad-de-palabra--123). La etiqueta de la pestaña ocupa todo el ancho de la pestaña, se reduce hasta 9 sp y termina en puntos suspensivos si aún no cabe: "Coleccioni…" en lugar de "Coleccionist".
+
+| Antes | Después (130 %) | Después (150 % y 320 dp) |
+| :---: | :---: | :---: |
+| <img src="images/bugs/fix124-antes-nuevo-album-emulador.png" width="200" alt="Antes: el título dice Nu…"> | <img src="images/bugs/fix124-despues-nuevo-album-emulador.png" width="200" alt="Después: el título dice Nuevo álbum"> | <img src="images/bugs/fix124-despues-extremo-nuevo-album-emulador.png" width="200" alt="Después, con letra al 150 %: Nuevo álbum completo"> |
+
+### 2.3 Enter en la descripción no cierra el teclado — [#125](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/125)
+
+**Causa:** la descripción es un campo de varias líneas, así que el teclado mostraba la tecla Enter (↵), que agrega un salto de línea.
+
+**Solución:** el teclado recibe un campo de una línea con la acción **Listo** (✓), que cierra el teclado y quita el foco. El campo sigue mostrando el texto en varias líneas. Se agregó la prueba E2E `HU07CreateAlbumTest.listoEnLaDescripcionCierraElTecladoSinAgregarLineas`.
+
+**Prueba:** se escribió "Grabacion en vivo de 1984" y se tocó la tecla de acción del teclado tres veces. En el después, entre un toque y otro se volvió a tocar el campo, porque el teclado ya se había cerrado.
+
+| | Antes | Después |
+| :--- | :--- | :--- |
+| Tecla del teclado | Enter (↵) | Listo (✓) |
+| Teclado tras tocarla | Sigue abierto | Se cierra las tres veces |
+| Texto guardado en el campo | `"Grabacion en vivo de 1984\n\n\n"` | `"Grabacion en vivo de 1984"` |
+| Captura | <img src="images/bugs/fix125-antes-enter-no-cierra-emulador.png" width="200" alt="Antes: el teclado sigue abierto con la tecla Enter"> | <img src="images/bugs/fix125-despues-listo-cierra-teclado-emulador.png" width="200" alt="Después: el teclado se cerró y el texto no tiene líneas vacías"> |
+
+### 2.4 El teclado tapa la descripción — [#126](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/126)
+
+**Causa:** la app dibuja de borde a borde (*edge-to-edge*). En ese modo, `adjustResize` ya no encoge el contenido al abrir el teclado, así que el campo con foco quedaba detrás de él.
+
+**Solución:** `MainActivity` suma la altura del teclado al margen inferior del contenedor. El formulario se encoge y se desplaza solo hasta el campo con foco.
+
+| Antes | Después |
+| :---: | :---: |
+| <img src="images/bugs/fix126-antes-teclado-tapa-descripcion-emulador.png" width="220" alt="Antes: el teclado tapa el campo de descripción"> | <img src="images/bugs/fix126-despues-descripcion-visible-emulador.png" width="220" alt="Después: la descripción y el texto se ven encima del teclado"> |
+
+### 2.5 Las duraciones de los tracks mezclan formatos — [#119](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/119)
+
+**Causa:** la duración se guardaba tal como la escribía el usuario, y se aceptaban minutos de uno o de dos dígitos. Los datos semilla del backend usan un dígito (`5:05`).
+
+**Solución:** `formatTrackDuration` (en `data/model/TrackDuration.kt`) lleva toda duración a `mm:ss`. Se aplica al enviar un track nuevo y al mostrar los del detalle, incluidos los datos semilla. La validación pasó del ViewModel al mismo archivo y tiene sus pruebas unitarias en `TrackDurationTest`.
+
+| Antes | Después |
+| :---: | :---: |
+| `5:05 · 6:29 · 04:24 · 3:20` | `05:05 · 06:29 · 04:24 · 03:20` |
+| <img src="images/bugs/fix119-antes-duraciones-mezcladas-emulador.png" width="220" alt="Antes: duraciones con formatos mezclados"> | <img src="images/bugs/fix119-despues-duraciones-mmss-emulador.png" width="220" alt="Después: todas las duraciones en mm:ss"> |
+
+La verificación usó las canciones que ya tenía *Buscando América* en el backend compartido, sin crear datos nuevos.
+
+### 2.6 Observación con letra al 150 %
+
+Con el caso exagerado (letra al 150 % y 320 dp), el nombre del álbum en las tarjetas del catálogo ("Busc / ando A…") y los botones **Cancelar** y **Guardar álbum** todavía se parten a mitad de palabra. Con la letra al 130 % de los teléfonos del equipo no ocurre, y la app se puede usar completa. Se deja como observación, sin issue.
+
+<img src="images/bugs/obs-extremo-botones-partidos-emulador.png" width="200" alt="Con letra al 150 %, los botones Cancelar y Guardar álbum se parten">
+
+**Corregidos en:** [PR #135](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/135), commits `f5a99a4` y `7f30d02`.
+
+---
+
+## 3. Fallas de las pruebas que no eran defectos de la app
 
 Dos fallas venían del guion de la prueba, no de la app. Se corrigió la prueba y no se registró issue de defecto.
 
@@ -63,7 +159,7 @@ Dos fallas venían del guion de la prueba, no de la app. Se corrigió la prueba 
 
 ---
 
-## 3. Verificación
+## 4. Verificación
 
 Después de las correcciones se ejecutó de nuevo la suite completa sobre la misma versión:
 
@@ -73,6 +169,20 @@ Después de las correcciones se ejecutó de nuevo la suite completa sobre la mis
 | Espresso, 86 escenarios, Medium Phone API 37 | 86 de 86 |
 | Pruebas unitarias | 169 casos, 0 fallos |
 | Android Lint, reglas por defecto | 0 avisos |
+
+Después de corregir los defectos del Sprint 2 ([sección 2](#2-defectos-del-sprint-2-corregidos-y-verificados)), el 27 de noviembre se repitieron las pruebas sobre la rama del [PR #135](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/135):
+
+| Ejecución | Resultado |
+| :--- | :--- |
+| Pruebas unitarias | 173 casos, 0 fallos (incluye `TrackDurationTest`) |
+| Android Lint, reglas por defecto | 0 avisos |
+| Espresso, 87 escenarios, Medium Phone API 37 | 86 de 87 (incluye el escenario nuevo de #125) |
+
+El escenario que falló fue `HU09AddCommentTest.recrearLaActividadConservaElBorrador`, con `RootViewWithoutFocusException` justo después de recrear la actividad. Es intermitente y no lo causa la corrección:
+- En corridas aisladas falló en 3 de 7 con la rama del PR.
+- También falló en `develop` sin los cambios.
+
+Es una falla de la prueba, que no espera a que la actividad recreada recupere el foco, no de la app.
 
 Los defectos encontrados en pruebas manuales y en dispositivos físicos están en los [issues con label `bug`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug).
 
