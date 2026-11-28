@@ -8,7 +8,7 @@
 | Etapa | Sprint 3, semana 7 - inicio del sprint final |
 | Asistentes | Diego Alejandro Buitrago Quintero; Guerel García Quispe; Juan Diego Bolaños Peña; William Hamer Patarroyo |
 
-**Objetivo:** cerrar lo pendiente del Sprint 2, confirmar el alcance final del proyecto, asignar HU09 a HU12 y repartir las pruebas, la accesibilidad y el desempeño de la entrega final.
+**Objetivo:** cerrar el Sprint 2, confirmar el alcance final del proyecto, asignar HU09 a HU12 y repartir las pruebas, la accesibilidad y el desempeño de la entrega final.
 
 **Resultado:** la retrospectiva del Sprint 2 está publicada, y HU01 a HU08 están entregadas en el [release v2.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v2.0.0), a la espera de la retroalimentación. Con la velocidad que lleva, el equipo decidió completar las **12 historias de usuario** del backlog. Cada integrante desarrolla una historia del Sprint 3 en el orden ya sorteado: HU09 Guerel, HU10 Juan Diego, HU11 Hamer y HU12 Diego. También se repartieron las pruebas con Espresso, las pruebas de reconocimiento aleatorias (*monkey*), la revisión de accesibilidad y el desempeño. La entrega final queda lista, a más tardar, el sábado 28 de noviembre.
 
