@@ -149,7 +149,7 @@ La verificación usó las canciones que ya tenía *Buscando América* en el back
 
 ### 2.6 Observación: otros textos con letra grande
 
-La corrección de #123 y #124 cubre los títulos de las pantallas y las pestañas. Con letra grande, otros textos todavía se parten o se recortan:
+La corrección de #123 y #124 cubre los títulos de las pantallas y las pestañas. Con letra grande, otros textos todavía parten palabras a la mitad:
 - **Emulador, letra al 150 % y 320 dp:** el nombre del álbum en las tarjetas del catálogo ("Busc / ando A…") y los botones **Cancelar** y **Guardar álbum**.
 - **Honor X5d físico, letra al 130 %:** se vio durante el [perfilamiento del 27 de noviembre](Perfilamiento-Sprint-3).
 
