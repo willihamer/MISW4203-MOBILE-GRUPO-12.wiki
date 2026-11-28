@@ -151,11 +151,15 @@ La verificación usó las canciones que ya tenía *Buscando América* en el back
 
 La corrección de #123 y #124 cubre los títulos de las pantallas y las pestañas. Con letra grande, otros textos todavía parten palabras a la mitad:
 - **Emulador, letra al 150 % y 320 dp:** el nombre del álbum en las tarjetas del catálogo ("Busc / ando A…") y los botones **Cancelar** y **Guardar álbum**.
-- **Honor X5d físico, letra al 130 %:** se vio durante el [perfilamiento del 27 de noviembre](Perfilamiento-Sprint-3).
+- **Honor X5d y Moto g41 físicos, letra al 130 %:** se vio durante el [perfilamiento del 27 de noviembre](Perfilamiento-Sprint-3).
 
 El caso más visible está en el detalle de la banda (HU12), al ir a agregar un músico. El botón **"+ Agregar músico"** y el ícono de la sección dejan al encabezado **"Integrantes"** el ancho de una sola letra, y el título se dibuja en vertical, una letra por línea. El chip del integrante también se parte en "Rubé / n Bl…".
 
 <img src="images/bugs/obs-honor-hu12-integrantes-vertical.png" width="240" alt="Encabezado Integrantes dibujado en vertical, una letra por línea, junto al botón Agregar músico">
+
+En el Moto g41, también con la letra al 130 %, se ve más: los chips de los integrantes de Queen parten los nombres en "Rubé / n B…", "Fre / ddi…" y "Roge / r T…".
+
+<img src="images/bugs/obs-moto-hu12-integrantes-partidos.png" width="240" alt="Moto g41: chips de integrantes con los nombres partidos a mitad de palabra">
 
 Otros textos del mismo recorrido que parten una palabra a la mitad:
 

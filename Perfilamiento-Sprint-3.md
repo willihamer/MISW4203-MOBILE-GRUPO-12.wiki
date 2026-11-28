@@ -4,7 +4,7 @@ Este es el reporte de desempeño de las **doce historias (HU01 a HU12)** del rel
 
 Las prácticas que se miden aquí están documentadas en [Buenas prácticas del Sprint 3](Buenas-Practicas-Sprint-3) y [Microoptimizaciones del Sprint 3](Microoptimizaciones-Sprint-3).
 
-> **Estado:** Huawei Y9 2019 y Honor X5d medidos el 27 de noviembre de 2026. Falta el **Moto g41**.
+> Medido el 27 de noviembre de 2026 en los tres teléfonos físicos.
 
 ---
 
@@ -14,7 +14,7 @@ Las prácticas que se miden aquí están documentadas en [Buenas prácticas del 
 | :--- | :--- | :--- | :---: | :--- | :--- |
 | **Huawei Y9 2019** (`JKM-LX3`), gama media-baja de 2019 | Físico | 9 (API 28), EMUI 9.1 | 3 GB | 1080 × 2340, letra del sistema al 130 % | Wi-Fi |
 | **Honor X5d** (`NAA-LX3`), gama de entrada de 2024 | Físico | 15 (API 35), MagicOS 9 | 4 GB | 720 × 1600, letra del sistema al 130 % | Datos móviles (LTE) |
-| **Moto g41**, gama media de 2022 | Físico | 12 (API 31) | 4 GB | 1080 × 2400 | Pendiente |
+| **Moto g41** (`moto g41`), gama media de 2022 | Físico | 12 (API 31) | 4 GB | 1080 × 2400, letra del sistema al 130 % | Wi-Fi |
 
 Son los mismos tres teléfonos del Sprint 2, para poder comparar.
 
@@ -74,13 +74,13 @@ Cómo leer la captura:
 | HU06 | 0:34–0:42 | 55 % | 96 % | 254 MB | 262 MB | 272 MB |
 | Perfil | 0:42–0:52 | 28 % | 75 % | 262 MB | 256 MB | 286 MB |
 | HU07 | 0:52–2:12 | 24 % | 152 % | 240 MB | 221 MB | 250 MB |
-| HU08 | 2:12–2:33 | 37 % | 114 % | 222 MB | 145 MB | 222 MB |
-| HU09 | 2:33–2:43 | 23 % | 76 % | 147 MB | 155 MB | 158 MB |
-| HU11 | 2:43–2:58 | 18 % | 66 % | 155 MB | 149 MB | 165 MB |
-| HU10 | 2:58–3:07 | 48 % | 85 % | 150 MB | 202 MB | 202 MB |
-| HU12 | 3:07–3:25 | 28 % | 86 % | 202 MB | 194 MB | 202 MB |
+| HU08 | 2:12–2:37 | 37 % | 114 % | 222 MB | 156 MB | 222 MB |
+| HU09 | 2:37–2:48 | 22 % | 66 % | 158 MB | 151 MB | 165 MB |
+| HU11 | 2:48–3:00 | 18 % | 57 % | 149 MB | 153 MB | 153 MB |
+| HU10 | 3:00–3:09 | 43 % | 85 % | 153 MB | 201 MB | 202 MB |
+| HU12 | 3:09–3:25 | 27 % | 86 % | 195 MB | 194 MB | 202 MB |
 
-La memoria de la tabla es la RSS del proceso. El % de CPU es sobre un núcleo, así que puede pasar de 100 % cuando la app usa varios.
+La memoria de la tabla es la RSS del proceso. El % de CPU es sobre un núcleo, así que puede pasar de 100 % cuando la app usa varios. Los tramos se verificaron con la hora de cada `POST` del registro de OkHttp: crear el álbum cae en 2:09, el track en 2:34, el comentario en 2:46, la colección en 2:59, el favorito en 3:06 y el músico en 3:16.
 
 | Medida de la sesión completa | Valor |
 | :--- | :--- |
@@ -94,7 +94,7 @@ La memoria de la tabla es la RSS del proceso. El % de CPU es sobre un núcleo, a
 
 **Análisis**
 - **Picos de CPU:** coinciden con la carga de portadas en los listados (HU01 a HU04) y con guardar el álbum (HU07, 1:40). Entre toques la CPU vuelve a valores bajos: la interfaz no queda ocupada mientras la red responde.
-- **Memoria:** sube al recorrer los listados con imágenes y **baja al salir de las pantallas**. Por ejemplo, de 222 a 145 MB en HU08, tras una recolección de basura que se ve en el Profiler. Al terminar está por debajo del máximo de la sesión, así que no hay crecimiento sostenido.
+- **Memoria:** sube al recorrer los listados con imágenes y **baja al salir de las pantallas**. Por ejemplo, de 222 a 156 MB en HU08, tras una recolección de basura que se ve en el Profiler. Al terminar está por debajo del máximo de la sesión, así que no hay crecimiento sostenido.
 - **Caché:** 22 peticiones para doce historias. Al volver a una pantalla ya visitada, la app no repite la consulta: `/albums` se pidió tres veces: al entrar, después de crear el álbum y al volver al catálogo después de HU11. Cada detalle de álbum se pidió una sola vez.
 - **Fluidez:** el 55 % de cuadros lentos **supera el umbral de 50 %**, y repite el valor de una primera sesión que se descartó porque el cable USB se desconectó (54,9 %). Se midió con el grabador de pantalla y el Profiler activos, que compiten por la GPU de un teléfono de 2019, y con la letra al 130 %. La mediana de 17 ms está apenas por encima de los 16,7 ms de un cuadro a 60 Hz: muchos cuadros quedan justo en el límite y la app se siente fluida en el video. El recorrido del Sprint 3 tiene más hojas inferiores con animación y teclado (HU08 a HU12) que el del Sprint 2.
 
@@ -144,20 +144,68 @@ Los primeros 34 s del video son la bienvenida.
 
 ### 3.3 Moto g41 (físico)
 
-Pendiente.
+**Video de YouTube:** https://youtube.com/shorts/_a5WI6LKjgo
+
+![CPU y memoria por historia en el Moto g41](images/perfilamiento/s3-moto-g41-cpu-memoria.svg)
+
+**Android Studio Profiler (*View Live Telemetry*) de la misma sesión.**
+
+<!-- captura del Profiler del Moto: pendiente de agregar -->
+
+La captura muestra la memoria por debajo de 192 MB en el Profiler durante toda la sesión, con recolecciones de basura frecuentes. Al final quedan 153,8 MB: Java 24 MB, nativa 64 MB y código 27 MB. La CPU de la app tiene picos cortos al cargar las pantallas y vuelve a valores bajos entre toques.
+
+| Historia | Tramo del video | CPU promedio | CPU máxima | Memoria al entrar | Memoria al salir | Memoria máxima |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| HU01–02 | 0:00–0:16 | 57 % | 171 % | 230 MB | 270 MB | 291 MB |
+| HU03 | 0:16–0:22 | 32 % | 84 % | 283 MB | 328 MB | 328 MB |
+| HU04 | 0:22–0:38 | 34 % | 66 % | 326 MB | 336 MB | 347 MB |
+| HU05–06 | 0:38–0:56 | 47 % | 136 % | 330 MB | 302 MB | 358 MB |
+| Perfil | 0:56–1:02 | 34 % | 62 % | 285 MB | 300 MB | 300 MB |
+| HU07 | 1:02–1:46 | 28 % | 139 % | 305 MB | 282 MB | 305 MB |
+| HU11 | 1:46–2:02 | 53 % | 111 % | 285 MB | 307 MB | 307 MB |
+| HU08 | 2:02–2:14 | 24 % | 57 % | 304 MB | 294 MB | 304 MB |
+| HU09 | 2:14–2:30 | 17 % | 48 % | 293 MB | 282 MB | 295 MB |
+| HU10 | 2:30–2:40 | 32 % | 82 % | 282 MB | 334 MB | 339 MB |
+| HU12 | 2:40–2:52 | 30 % | 59 % | 334 MB | 324 MB | 343 MB |
+
+Los tramos se verificaron con la hora de cada `POST` del registro de OkHttp: crear el álbum cae en 1:44, la colección en 2:00, el track en 2:12, el comentario en 2:23 y el músico en 2:44. La RSS del Moto es más alta que en los otros teléfonos porque cuenta las bibliotecas compartidas del sistema que el proceso tiene mapeadas. La memoria propia de la app (PSS) es menor que la del Huawei.
+
+| Medida de la sesión completa | Valor |
+| :--- | :--- |
+| Arranque en frío (3 mediciones) | 1,10 s · 1,07 s · 1,08 s, promedio **1,08 s** (Sprint 2: 1,15 s) |
+| Memoria total (PSS) al inicio y al final | 68 MB → 153 MB |
+| *Heap* Java al final | 24 MB, de 192 MB permitidos |
+| Cuadros | 2904 cuadros: mediana de 28 ms, percentil 90 de 53 ms, **58 % lentos** (Sprint 2: 66 %) |
+| Peticiones HTTP | **20** en las doce historias: 15 GET y 5 POST |
+| Red | 2,21 MB recibidos y 0,11 MB enviados |
+| Cierres inesperados y ANR | Ninguno |
+
+**Análisis**
+- **Arranque:** el más rápido de los tres teléfonos, con 1,08 s.
+- **Memoria:** se mantiene entre unos 280 y 360 MB de RSS desde HU03 y no crece con las historias de escritura. El *heap* Java llega a 24 MB, muy lejos del límite de 192 MB de este teléfono.
+- **Caché:** 20 peticiones para doce historias. Para HU10 no hubo `POST`: el artista ya era favorito desde la sesión del Huawei, y la app lo indicó sin volver a agregarlo, como pide PE-HU10-04.
+- **Fluidez:** el 58 % de cuadros lentos **supera el umbral de 50 %**, aunque mejora el 66 % del Sprint 2 en el mismo teléfono. La mediana de 28 ms indica que este teléfono dibuja más lento que los otros dos con la letra al 130 % y el grabador y el Profiler activos. Ninguna pantalla se congeló ni hubo ANR.
 
 ## 4. Criterios de aceptación
 
 | Criterio de la estrategia | Huawei Y9 2019 | Honor X5d | Moto g41 |
 | :--- | :---: | :---: | :---: |
-| Sin ANR ni cierres | ✅ | ✅ | Pendiente |
-| Arranque en frío menor a 5 s | ✅ 2,07 s | ✅ 1,81 s | Pendiente |
-| Menos del 50 % de cuadros lentos | ⚠️ 55 % | ✅ 9 % | Pendiente |
-| Sin crecimiento sostenido de memoria | ✅ | ✅ | Pendiente |
+| Sin ANR ni cierres | ✅ | ✅ | ✅ |
+| Arranque en frío menor a 5 s | ✅ 2,07 s | ✅ 1,81 s | ✅ 1,08 s |
+| Menos del 50 % de cuadros lentos | ⚠️ 55 % | ✅ 9 % | ⚠️ 58 % |
+| Sin crecimiento sostenido de memoria | ✅ | ✅ | ✅ |
+
+**Fluidez.** Dos de los tres teléfonos superan el umbral de cuadros lentos:
+- **Huawei: 55 %**, con una mediana de 17 ms;
+- **Moto: 58 %**, con una mediana de 28 ms.
+
+En los dos la mediana está cerca del límite de 16,7 ms por cuadro. Los dos se midieron con el grabador de pantalla y el Profiler activos, y con la letra al 130 %. Frente al Sprint 2, el Honor mejora de 26 % a 9 % y el Moto de 66 % a 58 %. En el Huawei sube de 41 % a 55 %, con un recorrido que suma cuatro historias con hojas inferiores y teclado.
 
 ## 5. Observaciones de la prueba real
 
-- **Textos con letra grande.** En el Honor, con la letra al 130 %, el encabezado "Integrantes" de la banda se dibuja en vertical al lado de "+ Agregar músico", y "Cancelar" y "Canciones" se parten. Están documentados como observación en [Reportes de defectos § 2.6](Reportes-de-Defectos-Sprint-3#26-observación-otros-textos-con-letra-grande).
+- **Textos con letra grande.** Con la letra al 130 %:
+  - En el Honor, el encabezado "Integrantes" de la banda se dibuja en vertical al lado de "+ Agregar músico", y "Cancelar" y "Canciones" se parten.
+  - En el Moto, los chips de integrantes se parten: "Rubé / n B…", "Fre / ddi…", "Roge / r T…". Están documentados como observación en [Reportes de defectos § 2.6](Reportes-de-Defectos-Sprint-3#26-observación-otros-textos-con-letra-grande).
 - **Quitar favoritos.** Un artista favorito no se puede quitar. No es un defecto, porque los criterios de HU10 solo piden agregar. Queda como [mejora futura de HU10](Pruebas-HU10#mejora-futura-quitar-un-artista-de-los-favoritos).
 - **Cable USB.** En la primera sesión del Huawei el cable se soltó y el Profiler grabó solo 11 s. Esa sesión se repitió completa. Sus totales están en los datos crudos como referencia.
 
