@@ -153,6 +153,12 @@ La corrección de #123 y #124 cubre los títulos de las pantallas y las pestaña
 - **Emulador, letra al 150 % y 320 dp:** el nombre del álbum en las tarjetas del catálogo ("Busc / ando A…") y los botones **Cancelar** y **Guardar álbum**.
 - **Honor X5d físico, letra al 130 %:** se vio durante el [perfilamiento del 27 de noviembre](Perfilamiento-Sprint-3).
 
+El caso más visible está en el detalle de la banda (HU12), al ir a agregar un músico. El botón **"+ Agregar músico"** y el ícono de la sección dejan al encabezado **"Integrantes"** el ancho de una sola letra, y el título se dibuja en vertical, una letra por línea. El chip del integrante también se parte en "Rubé / n Bl…".
+
+<img src="images/bugs/obs-honor-hu12-integrantes-vertical.png" width="240" alt="Encabezado Integrantes dibujado en vertical, una letra por línea, junto al botón Agregar músico">
+
+Otros textos afectados en el mismo recorrido:
+
 | HU12 Agregar músico | HU07 Nuevo álbum | HU02 Detalle del álbum |
 | :---: | :---: | :---: |
 | <img src="images/bugs/obs-honor-hu12-botones-recortados.png" width="200" alt="Botones Cance… y Agr… recortados al agregar un músico a Queen"> | <img src="images/bugs/obs-honor-hu07-cancelar-partido.png" width="200" alt="Botón Cancela r partido en dos líneas"> | <img src="images/bugs/obs-honor-hu02-canciones-partido.png" width="200" alt="Encabezado Canci ones partido junto a Agregar track"> |
@@ -160,7 +166,7 @@ La corrección de #123 y #124 cubre los títulos de las pantallas y las pestaña
 
 El botón **Cancelar** de la hoja de comentarios (HU09) también queda en "Cance…".
 
-La app se puede usar completa: los botones responden y el texto con puntos suspensivos sigue mostrando de qué se trata la pantalla. Se deja como observación de baja severidad, sin issue. La solución es la misma de los títulos: que esos botones y encabezados reduzcan el texto o ocupen dos líneas completas antes de cortar una palabra.
+La app se puede usar completa: los botones responden y el texto con puntos suspensivos sigue mostrando de qué se trata la pantalla. Se deja como observación de baja severidad, sin issue. La solución es la misma de los títulos: que esos encabezados ocupen su propia línea sobre el botón, o que reduzcan el texto antes de cortar una palabra, y que los botones puedan ocupar dos líneas completas.
 
 <img src="images/bugs/obs-extremo-botones-partidos-emulador.png" width="200" alt="Emulador con letra al 150 %: los botones Cancelar y Guardar álbum se parten">
 
