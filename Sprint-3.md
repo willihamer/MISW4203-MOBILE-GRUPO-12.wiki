@@ -83,17 +83,17 @@ La entrega final pide, para todas las historias, buenas prácticas de memoria, p
 
 | Entregable | Enlace |
 | :--- | :--- |
-| APK listo para instalar | Pendiente del sprint |
+| APK listo para instalar | [`vinilos-debug.apk` del release v3.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0), con su SHA-256 |
 | README con setup y dependencias | [README](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12#readme) |
 | Documentos de diseño y arquitectura | [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) · [Diseño por historia](Diseno-por-Historia) |
 | Estrategia de pruebas | [Estrategia de pruebas del Sprint 3](Estrategia-de-Pruebas-Sprint-3) |
 | Inventario de pruebas | [Inventario consolidado](Estrategia-de-Pruebas-Sprint-3#53-inventario-de-escenarios-automatizados) · [HU05](Pruebas-HU05) · [HU10](Pruebas-HU10) · [HU11](Pruebas-HU11) · [HU12](Pruebas-HU12) |
 | Scripts de prueba | [`HU10AddFavoriteArtistTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU10AddFavoriteArtistTest.kt) · [`HU11AddCollectorAlbumTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU11AddCollectorAlbumTest.kt) · [`HU12AddBandMemberTest`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/blob/develop/app/src/androidTest/java/co/edu/uniandes/vinilos/HU12AddBandMemberTest.kt) · [todas las clases](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/develop/app/src/androidTest/java/co/edu/uniandes/vinilos) |
 | Reportes de defectos | [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3) · [Issues con label `bug`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug) |
-| Pruebas de reconocimiento aleatorias | Pendiente del sprint |
+| Pruebas de reconocimiento aleatorias | [Resultados de pruebas § Monkey](Resultados-de-Pruebas-Sprint-3#monkey): seis semillas en el emulador API 37 y en el Huawei Y9 2019, y el defecto [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136) que encontró |
 | Pruebas de exploración sistemática | [Resultados de pruebas § Robo test](Resultados-de-Pruebas-Sprint-3#robo) |
 | Revisión de accesibilidad | [Informe y evidencias de HU01 a HU09](Accesibilidad-Sprint-3) |
-| Análisis de desempeño: CPU y memoria | Pendiente del sprint |
+| Análisis de desempeño: CPU y memoria | [Perfilamiento del Sprint 3](Perfilamiento-Sprint-3): doce historias en Huawei Y9 2019, Honor X5d y Moto g41 |
 
 ## Reuniones
 
@@ -121,11 +121,11 @@ Retroalimentación del avance del Sprint 3. **Resultado del avance: 94 / 100.**
 
 | Criterio | Puntos | Acción y evidencia | Responsable |
 | :--- | :---: | :--- | :--- |
-| El APK está disponible en el repositorio | 0 / 1 | Release del Sprint 3 con el APK en [Releases](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases) ([TR-18](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/48)). | Juan Diego |
-| La versión aparece etiquetada como release | 0 / 1 | Etiqueta del release del Sprint 3 sobre `main` ([TR-18](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/48)). | Juan Diego |
+| El APK está disponible en el repositorio | 0 / 1 | ✅ [Release v3.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0) con `vinilos-debug.apk` y su SHA-256 ([TR-18](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/48)). | Juan Diego |
+| La versión aparece etiquetada como release | 0 / 1 | ✅ Etiqueta [`v3.0.0`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0) sobre `main` (`f151e83`), marcada como *Latest* ([TR-18](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/48)). | Juan Diego |
 | Evidencia de las reuniones de las semanas 7 y 8 | 1 / 2 | Actas de las [semana 7](Acta-Semana-7) y [semana 8](Acta-Semana-8), enlazadas en [Reuniones](#reuniones). | Juan Diego |
 | La estrategia de pruebas es clara | 1 / 2 | En el [TNT](Estrategia-de-Pruebas-Sprint-3#3-tnt-técnicas-niveles-y-tipos-de-pruebas), el análisis estático con Android Lint pasa del nivel "Código" al nivel **Unidad**, el mismo de las pruebas unitarias. Los niveles del TNT quedan en unidad y sistema. | Diego |
-| Resultados de E2E, reconocimiento y perfilamiento en el repositorio | 1 / 3 | [Resultados de pruebas del Sprint 3](Resultados-de-Pruebas-Sprint-3) en una sola página: [Espresso](Resultados-de-Pruebas-Sprint-3#espresso) con 86 de 86 escenarios en API 21 y API 37, [exploración sistemática con Robo test](Resultados-de-Pruebas-Sprint-3#robo) en Firebase Test Lab y Monkey con sus semillas. | Diego y Juan Diego |
+| Resultados de E2E, reconocimiento y perfilamiento en el repositorio | 1 / 3 | [Resultados de pruebas del Sprint 3](Resultados-de-Pruebas-Sprint-3) en una sola página: [Espresso](Resultados-de-Pruebas-Sprint-3#espresso) con 86 de 86 escenarios en API 21 y API 37, [exploración sistemática con Robo test](Resultados-de-Pruebas-Sprint-3#robo) en Firebase Test Lab, [Monkey](Resultados-de-Pruebas-Sprint-3#monkey) con sus seis semillas y el [perfilamiento](Perfilamiento-Sprint-3) en tres teléfonos. | Diego y Juan Diego |
 
 <a id="velocidad"></a>
 
