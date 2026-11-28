@@ -132,22 +132,23 @@ Retroalimentación del avance del Sprint 3. **Resultado del avance: 94 / 100.**
 
 ## 📈 Velocidad del equipo
 
-Las gráficas salen de los *insights* del [tablero del proyecto](https://github.com/users/willihamer/projects/5) y cuentan tareas (issues). En la gráfica por tiempo, la línea morada es el trabajo **completado** y la verde el total de tareas, con las **abiertas** en su etiqueta; la distancia entre las dos es el trabajo pendiente, que es lo que muestra un *burndown*. La gráfica por sprint acumula las tareas completadas al cierre de cada milestone.
+Las gráficas salen de los *insights* del [tablero del proyecto](https://github.com/users/willihamer/projects/5) y cuentan tareas (issues). En la gráfica por tiempo, la línea morada es el trabajo **completado** y la verde el total de tareas, con las **abiertas** en su etiqueta; la distancia entre las dos es el trabajo pendiente, que es lo que muestra un *burndown*. La gráfica por sprint cuenta las tareas completadas en cada milestone.
 
-**Por tiempo** (16 al 28 de noviembre de 2026):
+**Por tiempo** (12 de octubre al 28 de noviembre de 2026, todo el proyecto):
 
-<img src="images/velocidad/sprint-3-por-tiempo.png" width="760" alt="Gráfica de avance del tablero del 16 al 28 de noviembre de 2026">
+<img src="images/velocidad/sprint-3-por-tiempo.png" width="760" alt="Gráfica de avance del tablero del 12 de octubre al 28 de noviembre: completadas 63 el 16 de noviembre, 69 el 22, 75 el 25 y el total el 28; las tareas abiertas bajan de 31 a 25, 19, 2 y 0">
 
-**Por sprint** (tareas completadas acumuladas):
+**Por sprint** (tareas completadas por milestone):
 
 <img src="images/velocidad/sprint-3-por-sprint.png" width="560" alt="Tareas completadas por milestone: 5 en Inception, 20 en el Sprint 1, 38 en el Sprint 2 y 34 en el Sprint 3">
 
 ### Lectura de las gráficas
 
-- El Sprint 3 cerró sus **34 tareas**: las 24 de HU09 a HU12, los 8 defectos reportados en el sprint, el release `v3.0.0` y el cierre de la wiki.
-- **El tablero siguió el avance real.** Las tareas de cada historia pasaron a *Done* el mismo día en que su PR se integró en `develop`: HU09 el 21 de noviembre, HU10 el 24 y HU12 el 25. Era la prioridad que dejó la [retrospectiva del Sprint 2](Sprint-2#retrospectiva).
-- El 25 de noviembre la línea morada da el salto más grande, con 19 tareas: HU11, HU12 y los defectos revisados ese día.
-- Los últimos escalones, el 27 y el 28 de noviembre, son el defecto [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136), el release [`v3.0.0`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0) y esta retrospectiva.
+- El Sprint 3 cerró sus **34 tareas**: las 24 de HU09 a HU12, los 8 defectos reportados en el sprint, el release `v3.0.0` y el cierre de la wiki. Al final del proyecto quedan **0 tareas abiertas**.
+- **El tablero siguió el avance real.** Cada historia pasó a *Done* al integrarse en `develop`, y la línea morada sube por escalones con cada una: 63 → 69 con HU09 y 69 → 75 con HU10. Era la prioridad que dejó la [retrospectiva del Sprint 2](Sprint-2#retrospectiva). La gráfica usa la hora del tablero, así que lo integrado en la noche aparece al día siguiente.
+- El salto más grande, de 75 a 94, son 19 tareas: HU11, HU12 y los defectos corregidos y verificados ([#119](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/119), [#123 a #126](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug), [#132](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/132) y [#133](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/133)).
+- Al cierre, las abiertas llegan a 0 con el defecto [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136), el release [`v3.0.0`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0) y esta retrospectiva.
+- Por sprint, el Sprint 3 cerró 34 tareas, cerca de las 38 del Sprint 2: el ritmo del equipo se mantuvo hasta el final.
 
 ### Reflexión de la estimación
 
