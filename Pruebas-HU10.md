@@ -75,3 +75,12 @@ Las pruebas Espresso localizan el botón por su descripción, así que también 
 .\gradlew.bat assembleDebug testDebugUnitTest lintDebug assembleDebugAndroidTest
 .\gradlew.bat connectedDebugAndroidTest "-Pandroid.testInstrumentationRunnerArguments.class=co.edu.uniandes.vinilos.HU10AddFavoriteArtistTest"
 ```
+
+## Mejora futura: quitar un artista de los favoritos
+
+Durante las pruebas del 27 de noviembre se observó que un artista marcado como favorito no se puede quitar de los favoritos. No es un defecto. Los criterios de aceptación de la HU10 en el [backlog](Backlog-de-Producto) cubren solo agregar el favorito, y si el artista ya lo es piden indicarlo sin agregarlo otra vez (PE-HU10-04). Por eso no se registró como issue `bug`.
+
+Queda como mejora para una versión futura. BackVynils ya expone `DELETE /collectors/{id}/musicians/{id}` y `DELETE /collectors/{id}/bands/{id}`, así que bastaría con:
+- dos servicios `DELETE` en `VinilosApi` y `NetworkServiceAdapter`;
+- `removeFavoriteArtist` en `CollectorRepository`, que también quite el artista de los favoritos en caché;
+- un botón que alterne el estado de favorito en el detalle del artista.

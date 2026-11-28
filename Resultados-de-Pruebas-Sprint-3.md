@@ -1,11 +1,12 @@
 # 🧪 Resultados de pruebas — Sprint 3
 
-Evidencia de la ejecución de las pruebas de la entrega final sobre la versión con las **doce historias** integradas en `develop` ([`d897807`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/commit/d8978079389c5e2b3d0467acc8f184ecea42e733)). Reúne en una sola página las tres herramientas de la [estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#3-tnt-técnicas-niveles-y-tipos-de-pruebas):
+Evidencia de la ejecución de las pruebas de la entrega final sobre la versión con las **doce historias** integradas en `develop` ([`d897807`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/commit/d8978079389c5e2b3d0467acc8f184ecea42e733)). Reúne en una sola página las herramientas de la [estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#3-tnt-técnicas-niveles-y-tipos-de-pruebas):
 
 | Herramienta | Tipo de prueba | Sección |
 | :--- | :--- | :---: |
 | **Espresso** | E2E automatizada con guion | [Espresso](#espresso) |
 | **Robo test de Firebase Test Lab** | Reconocimiento con exploración sistemática | [Robo test](#robo) |
+| **Android Monkey** | Reconocimiento aleatorio | [Monkey](#monkey) |
 
 ## Resumen
 
@@ -17,7 +18,9 @@ Evidencia de la ejecución de las pruebas de la entrega final sobre la versión 
 | Android Lint, reglas por defecto | 0 avisos | `lintDebug` |
 | Robo test, Pixel 3 (API 28) | Passed: 105 acciones, 35 pantallas, sin cierres ni ANR | [Acciones](evidencias/pruebas/2026-11-25/robo-pixel3-api28-acciones.json) · [Accesibilidad](evidencias/pruebas/2026-11-25/robo-pixel3-api28-accesibilidad.json) |
 | Robo test, Medium Phone (API 36) | Passed: 110 acciones, 29 pantallas, sin cierres ni ANR | [Acciones](evidencias/pruebas/2026-11-25/robo-mediumphone-api36-acciones.json) · [Accesibilidad](evidencias/pruebas/2026-11-25/robo-mediumphone-api36-accesibilidad.json) |
-| Defectos encontrados | 2 de la app, corregidos y cerrados | [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3) |
+| Monkey, Medium Phone (API 37), semillas 12, 34 y 56 | 15.000 eventos, sin cierres ni ANR después de corregir [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136) | [Salidas de Monkey](#m2-resultados) |
+| Monkey, Huawei Y9 2019 físico (Android 9), semillas 78, 90 y 21 | 15.000 eventos, sin cierres ni ANR después de corregir [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136) | [Salidas de Monkey](#m2-resultados) |
+| Defectos encontrados | 2 de la app con Espresso y 1 con Monkey ([#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136)), corregidos | [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3) · [Monkey](#monkey) |
 
 APK evaluado: `app-debug.apk` ([SHA-256](evidencias/pruebas/2026-11-25/apk-sha256.txt)).
 
@@ -175,6 +178,89 @@ El análisis de CPU y memoria por historia se hace con el perfilamiento en dispo
 La exploración sistemática confirma la estabilidad de la app fuera de los escenarios con guion. También confirma que la validación de los formularios protege el backend de datos inválidos.
 
 **Evidencia completa** (video, logcat, capturas de cada pantalla y grafo de rastreo): [reporte de Test Lab](https://console.firebase.google.com/project/vinilos-grupo12/testlab/histories/bh.9d88aec500246cb1/matrices/6511039744993254490). Para abrirlo hace falta acceso al proyecto de Firebase; las cifras y capturas de esta página salen de ese reporte.
+
+
+---
+
+<a id="monkey"></a>
+
+## Reconocimiento aleatorio con Monkey
+
+Android Monkey, incluido en el SDK, envía a la app una secuencia de eventos al azar: toques, deslizamientos, "atrás" y cambios de app. No conoce la interfaz, a diferencia de Robo test: toca posiciones de la pantalla sin saber qué hay en ellas. Por eso encuentra combinaciones que nadie escribiría en un guion, como dos toques en el mismo botón con 100 ms de diferencia. La semilla fija la secuencia, así que una falla se repite ejecutando de nuevo la misma semilla. El oráculo es implícito: la app no debe cerrarse (`CRASH`) ni dejar de responder (`NOT RESPONDING`).
+
+| Elemento | Valor |
+| :--- | :--- |
+| Fecha | 27 de noviembre de 2026 |
+| APK | `app-debug.apk` de `develop` (`603de45`, las doce historias y las correcciones de #119 y #123 a #126) y, después, el mismo código con la corrección de [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136) |
+| Dispositivos | Emulador Medium Phone (API 37) y Huawei Y9 2019 físico (Android 9, API 28, letra del sistema al 130 %), según la [estrategia § 7.1](Estrategia-de-Pruebas-Sprint-3#71-aleatorias-android-monkey) |
+| Semillas | 12, 34 y 56 en el emulador; 78, 90 y 21 en el Huawei. Todas distintas. |
+| Eventos | 5.000 por semilla: 60 % toques, 25 % deslizamientos, 10 % "atrás" y 5 % cambio de app |
+| Preparación | `adb shell pm clear co.edu.uniandes.vinilos` antes de cada semilla, para empezar en la bienvenida |
+| Backend | El compartido en Cloud Run |
+
+```
+adb shell monkey -p co.edu.uniandes.vinilos -s <semilla> --throttle 100 --pct-touch 60 --pct-motion 25 --pct-trackball 0 --pct-nav 0 --pct-majornav 10 --pct-appswitch 5 --pct-syskeys 0 --ignore-security-exceptions -v -v 5000
+```
+
+### M.1 Primera ejecución: Monkey encontró un cierre
+
+| Dispositivo | Semilla | Resultado | Evidencia |
+| :--- | :---: | :--- | :--- |
+| Medium Phone, API 37 | 12 | 5.000 eventos sin fallas | [salida](evidencias/pruebas/2026-11-27/monkey/antes-de-la-correccion-136/monkey-api37-seed12.txt) |
+| Medium Phone, API 37 | 34 | ❌ Cierre en el evento 27 | [salida](evidencias/pruebas/2026-11-27/monkey/antes-de-la-correccion-136/monkey-api37-seed34.txt) · [traza](evidencias/pruebas/2026-11-27/monkey/antes-de-la-correccion-136/monkey-api37-seed34-crash.txt) |
+| Medium Phone, API 37 | 56 | ❌ Cierre en el evento 2.369 | [salida](evidencias/pruebas/2026-11-27/monkey/antes-de-la-correccion-136/monkey-api37-seed56.txt) · [traza](evidencias/pruebas/2026-11-27/monkey/antes-de-la-correccion-136/monkey-api37-seed56-crash.txt) |
+| Huawei Y9 2019 | 78 | ❌ Cierre en el evento 3.366 | [salida](evidencias/pruebas/2026-11-27/monkey/antes-de-la-correccion-136/monkey-huawei-y9-seed78.txt) · [traza](evidencias/pruebas/2026-11-27/monkey/antes-de-la-correccion-136/monkey-huawei-y9-seed78-crash.txt) |
+| Huawei Y9 2019 | 90 | ❌ Cierre en el evento 2.393 | [salida](evidencias/pruebas/2026-11-27/monkey/antes-de-la-correccion-136/monkey-huawei-y9-seed90.txt) · [traza](evidencias/pruebas/2026-11-27/monkey/antes-de-la-correccion-136/monkey-huawei-y9-seed90-crash.txt) |
+| Huawei Y9 2019 | 21 | Interrumpida: el teléfono se desconectó de USB | [salida parcial](evidencias/pruebas/2026-11-27/monkey/antes-de-la-correccion-136/monkey-huawei-y9-seed21.txt) |
+
+Los cuatro cierres tienen la misma causa. En la bienvenida, un doble toque rápido sobre **Entrar como coleccionista** o **Explorar como visitante** pedía dos veces la misma navegación. Para el segundo toque, la pantalla actual ya era el selector de coleccionista, la acción no existía desde ahí y `NavController` lanzaba `IllegalArgumentException`:
+
+```
+java.lang.IllegalArgumentException: Navigation action/destination co.edu.uniandes.vinilos:id/action_welcome_to_collectorPicker cannot be found from the current destination Destination(co.edu.uniandes.vinilos:id/collectorPickerDialog)
+    at co.edu.uniandes.vinilos.ui.profile.WelcomeFragment.onViewCreated$lambda$2(WelcomeFragment.kt:28)
+```
+
+Siguiendo la estrategia, la falla se reprodujo con la misma semilla: la semilla 34 cerró la app 3 de 3 veces, siempre con la misma traza. Se registró como [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136), con severidad alta. En los listados, el mismo doble toque no cerraba la app pero abría el detalle dos veces.
+
+**Corrección:**
+- `Fragment.navigateSafely` solo navega si la acción existe desde la pantalla actual, o si el destino pedido no es el actual. Reemplaza las 18 navegaciones de las 9 pantallas.
+- Tres escenarios nuevos en `ProfileSelectionTest` hacen dos toques en el mismo ciclo del hilo principal: en coleccionista, en visitante y en una tarjeta de álbum. Fallaban sin la corrección y pasan con ella.
+- Con la corrección, la suite completa de Espresso pasó **90 de 90** en el Medium Phone (API 37); las pruebas unitarias, 173 de 173; Android Lint, 0 avisos.
+
+**Corregido en:** [PR #137](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/137).
+
+<a id="m2-resultados"></a>
+
+### M.2 Resultados después de la corrección
+
+Se repitieron las seis semillas con el APK corregido.
+
+| Dispositivo | Semilla | Eventos | Duración | Cierres | ANR | Evidencia |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| Medium Phone, API 37 | 12 | 5.000 | 185 s | 0 | 0 | [salida](evidencias/pruebas/2026-11-27/monkey/monkey-api37-seed12.txt) |
+| Medium Phone, API 37 | 34 | 5.000 | 184 s | 0 | 0 | [salida](evidencias/pruebas/2026-11-27/monkey/monkey-api37-seed34.txt) |
+| Medium Phone, API 37 | 56 | 5.000 | 185 s | 0 | 0 | [salida](evidencias/pruebas/2026-11-27/monkey/monkey-api37-seed56.txt) |
+| Huawei Y9 2019 | 78 | 5.000 | 193 s | 0 | 0 | [salida](evidencias/pruebas/2026-11-27/monkey/monkey-huawei-y9-seed78.txt) |
+| Huawei Y9 2019 | 90 | 5.000 | 197 s | 0 | 0 | [salida](evidencias/pruebas/2026-11-27/monkey/monkey-huawei-y9-seed90.txt) |
+| Huawei Y9 2019 | 21 | 5.000 | 197 s | 0 | 0 | [salida](evidencias/pruebas/2026-11-27/monkey/monkey-huawei-y9-seed21.txt) |
+| **Total** | | **30.000** | | **0** | **0** | |
+
+El `logcat -b crash` de las seis ejecuciones quedó vacío (archivos `*-crash.txt` de la misma carpeta).
+
+### M.3 Observaciones
+
+- **Pérdida de conexión.** Monkey bajó el panel rápido del sistema y apagó el Wi-Fi: tres veces en el Huawei ([registro](evidencias/pruebas/2026-11-27/monkey/wifi-reactivado-huawei.txt)) y en el emulador, donde además activó el modo avión. La app mostró su estado de error con **Reintentar** ("No pudimos cargar los coleccionistas") y no se cerró. Como el oráculo de Monkey es solo la estabilidad, el Wi-Fi del Huawei se reactivó por adb cada vez, para que el resto de la ejecución recorriera pantallas con datos.
+- **Cobertura desigual.** Cada semilla empieza en la bienvenida y la pantalla por defecto es el catálogo de álbumes. Las tarjetas ocupan casi toda la pantalla, así que la mayoría de los toques abren un detalle de álbum y "atrás" regresa al catálogo. El resto de pantallas aparece menos porque exige un toque preciso en una pestaña, el chip de perfil o "Entrar como coleccionista". Monkey no reemplaza la cobertura de las pruebas con guion: la complementan [Espresso](#espresso), que cubre las doce historias escenario por escenario, y [Robo test](#robo), que las recorre de forma sistemática.
+- **Grabación de pantalla en el Huawei.** Desde el panel rápido, Monkey también inició el grabador de pantalla del teléfono. No afectó la prueba.
+
+### M.4 Conclusión
+
+| Criterio de éxito de la estrategia | Resultado |
+| :--- | :--- |
+| Las 6 ejecuciones terminan sin `CRASH` ni `ANR` | ✅ Después de corregir [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136): 30.000 eventos en dos dispositivos, sin cierres ni ANR |
+| Una falla se reproduce con la misma semilla y se registra como issue `bug` | ✅ La semilla 34 reprodujo el cierre 3 de 3 veces; se registró como [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136) |
+
+Monkey encontró el único cierre de la app del Sprint 3, un defecto que ni los escenarios con guion ni Robo test habían provocado: un usuario real lo dispara con un doble toque rápido al entrar a la app.
 
 ---
 

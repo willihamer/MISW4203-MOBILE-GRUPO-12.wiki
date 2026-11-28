@@ -1,0 +1,23 @@
+--------- beginning of crash
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: FATAL EXCEPTION: main
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: Process: co.edu.uniandes.vinilos, PID: 16841
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: java.lang.IllegalArgumentException: Navigation action/destination co.edu.uniandes.vinilos:id/action_welcome_to_albums cannot be found from the current destination Destination(co.edu.uniandes.vinilos:id/collectorPickerDialog)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at androidx.navigation.NavController.navigate(NavController.android.kt:904)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at androidx.navigation.NavController.navigate(NavController.android.kt:816)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at androidx.navigation.NavController.navigate(NavController.android.kt:797)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at androidx.navigation.NavController.navigate(NavController.android.kt:782)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at co.edu.uniandes.vinilos.ui.profile.WelcomeFragment.onViewCreated$lambda$1(WelcomeFragment.kt:25)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at co.edu.uniandes.vinilos.ui.profile.WelcomeFragment$$ExternalSyntheticLambda0.onClick(D8$$SyntheticClass:0)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at android.view.View.performClick(View.java:8241)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at android.view.View.performClickInternal(View.java:8218)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at android.view.View$PerformClick.run(View.java:32182)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:1095)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:296)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:397)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+11-27 21:32:16.133 16841 16841 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)

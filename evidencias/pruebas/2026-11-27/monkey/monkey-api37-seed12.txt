@@ -1,0 +1,2391 @@
+# Dispositivo: sdk_gphone64_arm64 · Android 17 (API 37)
+# APK: rama fix/doble-toque-navegacion sobre develop 603de45 · inicio 2026-11-27 21:37:26 -0500
+# Comando: adb shell monkey -p co.edu.uniandes.vinilos -s 12 --throttle 100 --pct-touch 60 --pct-motion 25 --pct-trackball 0 --pct-nav 0 --pct-majornav 10 --pct-appswitch 5 --pct-syskeys 0 --ignore-security-exceptions -v -v 5000
+  bash arg: -p
+  bash arg: co.edu.uniandes.vinilos
+  bash arg: -s
+  bash arg: 12
+  bash arg: --throttle
+  bash arg: 100
+  bash arg: --pct-touch
+  bash arg: 60
+  bash arg: --pct-motion
+  bash arg: 25
+  bash arg: --pct-trackball
+  bash arg: 0
+  bash arg: --pct-nav
+  bash arg: 0
+  bash arg: --pct-majornav
+  bash arg: 10
+  bash arg: --pct-appswitch
+  bash arg: 5
+  bash arg: --pct-syskeys
+  bash arg: 0
+  bash arg: --ignore-security-exceptions
+  bash arg: -v
+  bash arg: -v
+  bash arg: 5000
+args: [-p, co.edu.uniandes.vinilos, -s, 12, --throttle, 100, --pct-touch, 60, --pct-motion, 25, --pct-trackball, 0, --pct-nav, 0, --pct-majornav, 10, --pct-appswitch, 5, --pct-syskeys, 0, --ignore-security-exceptions, -v, -v, 5000]
+ arg: "-p"
+ arg: "co.edu.uniandes.vinilos"
+ arg: "-s"
+ arg: "12"
+ arg: "--throttle"
+ arg: "100"
+ arg: "--pct-touch"
+ arg: "60"
+ arg: "--pct-motion"
+ arg: "25"
+ arg: "--pct-trackball"
+ arg: "0"
+ arg: "--pct-nav"
+ arg: "0"
+ arg: "--pct-majornav"
+ arg: "10"
+ arg: "--pct-appswitch"
+ arg: "5"
+ arg: "--pct-syskeys"
+ arg: "0"
+ arg: "--ignore-security-exceptions"
+ arg: "-v"
+ arg: "-v"
+ arg: "5000"
+data="co.edu.uniandes.vinilos"
+data="12"
+arg="--throttle" mCurArgData="null" mNextArg=5 argwas="--throttle" nextarg="100"
+data="100"
+arg="--pct-touch" mCurArgData="null" mNextArg=7 argwas="--pct-touch" nextarg="60"
+data="60"
+arg="--pct-motion" mCurArgData="null" mNextArg=9 argwas="--pct-motion" nextarg="25"
+data="25"
+arg="--pct-trackball" mCurArgData="null" mNextArg=11 argwas="--pct-trackball" nextarg="0"
+data="0"
+arg="--pct-nav" mCurArgData="null" mNextArg=13 argwas="--pct-nav" nextarg="0"
+data="0"
+arg="--pct-majornav" mCurArgData="null" mNextArg=15 argwas="--pct-majornav" nextarg="10"
+data="10"
+arg="--pct-appswitch" mCurArgData="null" mNextArg=17 argwas="--pct-appswitch" nextarg="5"
+data="5"
+arg="--pct-syskeys" mCurArgData="null" mNextArg=19 argwas="--pct-syskeys" nextarg="0"
+data="0"
+arg="--ignore-security-exceptions" mCurArgData="null" mNextArg=21 argwas="--ignore-security-exceptions" nextarg="-v"
+:Monkey: seed=12 count=5000
+:AllowPackage: co.edu.uniandes.vinilos
+:IncludeCategory: android.intent.category.LAUNCHER
+:IncludeCategory: android.intent.category.MONKEY
+// Selecting main activities from category android.intent.category.LAUNCHER
+//   + Using main activity co.edu.uniandes.vinilos.MainActivity (from package co.edu.uniandes.vinilos)
+// Selecting main activities from category android.intent.category.MONKEY
+// Seeded: 12
+// Event percentages:
+//   0: 60.0%
+//   1: 25.0%
+//   2: 0.0%
+//   3: -0.0%
+//   4: -0.0%
+//   5: -0.0%
+//   6: -0.0%
+//   7: 10.0%
+//   8: -0.0%
+//   9: 5.0%
+//   10: 0.0%
+//   11: 0.0%
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:31.575  system_uptime:3498138]
+    // Sending event #100
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:35.532  system_uptime:3502093]
+    // Sending event #200
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:35.633  system_uptime:3502194]
+    // Sending event #200
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    // Rejecting start of Intent { act=android.settings.HARD_KEYBOARD_SETTINGS cmp=com.android.settings/.Settings$PhysicalKeyboardActivity } in package com.android.settings
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:39.652  system_uptime:3506213]
+    // Sending event #300
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:42.642  system_uptime:3509202]
+    // Sending event #400
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:46.511  system_uptime:3513072]
+    // Sending event #500
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:46.613  system_uptime:3513174]
+    // Sending event #500
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:50.969  system_uptime:3517530]
+    // Sending event #600
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:51.077  system_uptime:3517638]
+    // Sending event #600
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:54.499  system_uptime:3521059]
+    // Sending event #700
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:54.599  system_uptime:3521160]
+    // Sending event #700
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:37:58.143  system_uptime:3524704]
+    // Sending event #800
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:01.558  system_uptime:3528119]
+    // Sending event #900
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+    //[calendar_time:2026-11-27 21:38:05.927  system_uptime:3532487]
+    // Sending event #1000
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+    //[calendar_time:2026-11-27 21:38:10.337  system_uptime:3536898]
+    // Sending event #1100
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:13.217  system_uptime:3539778]
+    // Sending event #1200
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:16.886  system_uptime:3543446]
+    // Sending event #1300
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:16.999  system_uptime:3543560]
+    // Sending event #1300
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:20.515  system_uptime:3547076]
+    // Sending event #1400
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:20.616  system_uptime:3547176]
+    // Sending event #1400
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:25.017  system_uptime:3551578]
+    // Sending event #1500
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:28.985  system_uptime:3555546]
+    // Sending event #1600
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:32.892  system_uptime:3559453]
+    // Sending event #1700
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:36.076  system_uptime:3562637]
+    // Sending event #1800
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:36.193  system_uptime:3562754]
+    // Sending event #1800
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+    //[calendar_time:2026-11-27 21:38:39.350  system_uptime:3565911]
+    // Sending event #1900
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:42.729  system_uptime:3569290]
+    // Sending event #2000
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:46.726  system_uptime:3573287]
+    // Sending event #2100
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    // Rejecting start of Intent { cmp=com.android.systemui/.inputdevice.tutorial.ui.view.KeyboardTouchpadTutorialActivity } in package com.android.systemui
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:50.402  system_uptime:3576963]
+    // Sending event #2200
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:50.514  system_uptime:3577075]
+    // Sending event #2200
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:54.989  system_uptime:3581550]
+    // Sending event #2300
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:38:58.369  system_uptime:3584930]
+    // Sending event #2400
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:03.160  system_uptime:3589721]
+    // Sending event #2500
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:03.261  system_uptime:3589822]
+    // Sending event #2500
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:07.589  system_uptime:3594150]
+    // Sending event #2600
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:11.249  system_uptime:3597812]
+    // Sending event #2700
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:15.122  system_uptime:3601682]
+    // Sending event #2800
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:18.950  system_uptime:3605511]
+    // Sending event #2900
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:22.187  system_uptime:3608747]
+    // Sending event #3000
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:26.101  system_uptime:3612662]
+    // Sending event #3100
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:29.007  system_uptime:3615568]
+    // Sending event #3200
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:32.116  system_uptime:3618677]
+    // Sending event #3300
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    // Rejecting start of Intent { act=com.google.android.gms.RECEIVE_NEARBY cmp=com.google.android.gms/.nearby.sharing.main.MainActivity } in package com.google.android.gms
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:34.563  system_uptime:3621124]
+    // Sending event #3400
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:34.683  system_uptime:3621244]
+    // Sending event #3400
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:38.224  system_uptime:3624785]
+    // Sending event #3500
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:42.428  system_uptime:3628989]
+    // Sending event #3600
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:42.531  system_uptime:3629092]
+    // Sending event #3600
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+    //[calendar_time:2026-11-27 21:39:46.224  system_uptime:3632785]
+    // Sending event #3700
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:46.325  system_uptime:3632886]
+    // Sending event #3700
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:49.518  system_uptime:3636078]
+    // Sending event #3800
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:52.691  system_uptime:3639252]
+    // Sending event #3900
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:56.351  system_uptime:3642911]
+    // Sending event #4000
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:56.452  system_uptime:3643013]
+    // Sending event #4000
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:39:59.915  system_uptime:3646476]
+    // Sending event #4100
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:03.082  system_uptime:3649643]
+    // Sending event #4200
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:03.185  system_uptime:3649746]
+    // Sending event #4200
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+    // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] pkg=com.android.vending cmp=com.android.vending/.AssetBrowserActivity } in package com.android.vending
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] pkg=com.android.vending cmp=com.android.vending/.AssetBrowserActivity } in package com.android.vending
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] pkg=com.google.android.apps.photos cmp=com.google.android.apps.photos/.home.HomeActivity } in package com.google.android.apps.photos
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Rejecting start of Intent { act=android.intent.action.VIEW dat=content://com.android.calendar/... cmp=com.google.android.calendar/com.android.calendar.AllInOneActivity } in package com.google.android.calendar
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+    //[calendar_time:2026-11-27 21:40:07.000  system_uptime:3653561]
+    // Sending event #4300
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:07.102  system_uptime:3653662]
+    // Sending event #4300
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:10.649  system_uptime:3657210]
+    // Sending event #4400
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:15.157  system_uptime:3661718]
+    // Sending event #4500
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:18.874  system_uptime:3665434]
+    // Sending event #4600
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:18.975  system_uptime:3665536]
+    // Sending event #4600
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:21.683  system_uptime:3668244]
+    // Sending event #4700
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:24.369  system_uptime:3670929]
+    // Sending event #4800
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:24.469  system_uptime:3671030]
+    // Sending event #4800
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:27.507  system_uptime:3674067]
+    // Sending event #4900
+Sleeping for 100 milliseconds
+    //[calendar_time:2026-11-27 21:40:27.615  system_uptime:3674175]
+    // Sending event #4900
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Events injected: 5000
+:Sending rotation degree=0, persist=false
+:Dropped: keys=0 pointers=0 trackballs=0 flips=0 rotations=0
+## Network stats: elapsed time=184968ms (0ms mobile, 0ms wifi, 184968ms not connected)
+// Monkey finished
+# Fin 2026-11-27 21:40:31 -0500 · duración 185 s

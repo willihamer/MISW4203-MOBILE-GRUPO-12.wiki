@@ -1,6 +1,6 @@
 # 🐞 Reportes de defectos — Sprint 3
 
-Defectos encontrados por las **pruebas E2E con Espresso** durante el Sprint 3 ([sección 1](#1-defectos-de-la-app)), y los defectos del Sprint 2 encontrados en dispositivos físicos que se corrigieron en este sprint, con su verificación de antes y después ([sección 2](#2-defectos-del-sprint-2-corregidos-y-verificados)). Cada uno tiene su causa, su solución y el issue donde se registró. Cada defecto sigue el [formato de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#10-gestión-de-defectos-y-reporte-de-resultados): issue con label `bug`, el label de la historia, el milestone del sprint, pasos, resultado esperado y obtenido, entorno, origen, severidad y evidencia.
+Defectos encontrados por las **pruebas E2E con Espresso** y por las **pruebas aleatorias con Monkey** durante el Sprint 3 ([sección 1](#1-defectos-de-la-app)), y los defectos del Sprint 2 encontrados en dispositivos físicos que se corrigieron en este sprint, con su verificación de antes y después ([sección 2](#2-defectos-del-sprint-2-corregidos-y-verificados)). Cada uno tiene su causa, su solución y el issue donde se registró. Cada defecto sigue el [formato de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#10-gestión-de-defectos-y-reporte-de-resultados): issue con label `bug`, el label de la historia, el milestone del sprint, pasos, resultado esperado y obtenido, entorno, origen, severidad y evidencia.
 
 **Cómo se encontraron:** antes de integrar HU12 se ejecutó la suite completa de 86 escenarios E2E en los dos emuladores de la [matriz de dispositivos](Estrategia-de-Pruebas-Sprint-3#5-diseño-de-las-pruebas-e2e): **Nexus 5 con Android 5.0 (API 21)** y **Medium Phone con API 37**. Fallaron cuatro escenarios. Se repitieron sobre `develop` sin los cambios de HU12 y fallaron igual, así que no los causaba la historia nueva. Cada falla se analizó con una captura de pantalla en el momento exacto en que ocurría, para separar los defectos de la app de los problemas de la prueba.
 
@@ -12,6 +12,7 @@ Defectos encontrados por las **pruebas E2E con Espresso** durante el Sprint 3 ([
 | :--- | :--- | :--- | :--- | :---: |
 | [#132](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/132) Los avisos tapan la barra de navegación inferior y bloquean las pestañas | HU07 a HU12 | `HU10AddFavoriteArtistTest.elFavoritoApareceEnElDetalleDelColeccionista` y `HU11AddCollectorAlbumTest.agregaYApareceEnLaColeccion` | API 21 y API 37 | Media |
 | [#133](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/133) El mensaje de error queda oculto en pantallas bajas | HU01, HU03 y HU05 | `AlbumErrorFlowTest.catalogoError500PermiteReintentar` | API 21 | Media |
+| [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136) Un doble toque rápido al navegar cierra la app o abre la pantalla dos veces | Bienvenida, HU02, HU04 y HU06 | Monkey, semillas 34 y 56 (emulador) y 78 y 90 (Huawei); escenarios nuevos de `ProfileSelectionTest` | API 37 y Huawei Y9 2019 (API 28) | Alta |
 | Sin issue: se corrigió dentro del [PR #131](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/131) de la historia | HU12 | `HU12AddBandMemberTest` | API 21 | Media |
 
 ### 1.1 Los avisos tapan la barra de navegación inferior — [#132](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/132)
@@ -47,6 +48,16 @@ Defectos encontrados por las **pruebas E2E con Espresso** durante el Sprint 3 ([
 **Qué pasaba:** al abrir la hoja para agregar músicos a una banda, la búsqueda tomaba el foco y el teclado se abría solo. La lista de músicos quedaba sin espacio y los botones cortaban el texto.
 
 **Solución:** el teclado solo se abre cuando el usuario toca la búsqueda, y los botones pueden ocupar dos líneas en lugar de cortar el texto. Se encontró al ejecutar las pruebas de la historia en Android 5 y se corrigió en el mismo [PR #131](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/131), antes de integrarla. El detalle está en [Pruebas de HU12](Pruebas-HU12#resultados).
+
+### 1.4 Un doble toque rápido al navegar cierra la app — [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136)
+
+**Qué pasaba:** en la bienvenida, tocar dos veces muy rápido **Entrar como coleccionista** o **Explorar como visitante** cerraba la app. En los listados, el mismo doble toque abría el detalle dos veces. Lo encontró Monkey, no Espresso: ningún escenario con guion toca dos veces el mismo botón.
+
+**Causa:** el primer toque navega y `NavController` cambia el destino actual al instante, pero la pantalla nueva tarda unos milisegundos en dibujarse. El segundo toque pide la misma acción desde un destino donde ya no existe y `NavController` lanza `IllegalArgumentException`.
+
+**Solución:** `Fragment.navigateSafely` ignora el segundo toque. Se usa en las 18 navegaciones de las 9 pantallas, y tres escenarios E2E nuevos cubren el doble toque. La evidencia de antes y después, con las seis semillas, está en [Resultados de pruebas § Monkey](Resultados-de-Pruebas-Sprint-3#monkey).
+
+**Corregido en:** [PR #137](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/137).
 
 ---
 
@@ -177,6 +188,7 @@ Después de corregir los defectos del Sprint 2 ([sección 2](#2-defectos-del-spr
 | Pruebas unitarias | 173 casos, 0 fallos (incluye `TrackDurationTest`) |
 | Android Lint, reglas por defecto | 0 avisos |
 | Espresso, 87 escenarios, Medium Phone API 37 | 86 de 87 (incluye el escenario nuevo de #125) |
+| Espresso, 90 escenarios, Medium Phone API 37, con la corrección de [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136) | 90 de 90 |
 
 El escenario que falló fue `HU09AddCommentTest.recrearLaActividadConservaElBorrador`, con `RootViewWithoutFocusException` justo después de recrear la actividad. Es intermitente y no lo causa la corrección:
 - En corridas aisladas falló en 3 de 7 con la rama del PR.

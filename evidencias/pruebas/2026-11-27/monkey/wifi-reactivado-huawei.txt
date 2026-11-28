@@ -1,0 +1,3 @@
+21:41:58 Wi-Fi apagado por Monkey en la semilla 90 (evento ~426); reactivado a mano
+21:42:09 Wi-Fi apagado por Monkey; reactivado
+21:45:41 Wi-Fi apagado por Monkey; reactivado

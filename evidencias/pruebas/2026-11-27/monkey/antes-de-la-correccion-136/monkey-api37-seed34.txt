@@ -1,0 +1,137 @@
+# Dispositivo: sdk_gphone64_arm64 · Android 17 (API 37)
+# APK: develop 603de45 · inicio 2026-11-27 21:30:44 -0500
+# Comando: adb shell monkey -p co.edu.uniandes.vinilos -s 34 --throttle 100 --pct-touch 60 --pct-motion 25 --pct-trackball 0 --pct-nav 0 --pct-majornav 10 --pct-appswitch 5 --pct-syskeys 0 --ignore-security-exceptions -v -v 5000
+  bash arg: -p
+  bash arg: co.edu.uniandes.vinilos
+  bash arg: -s
+  bash arg: 34
+  bash arg: --throttle
+  bash arg: 100
+  bash arg: --pct-touch
+  bash arg: 60
+  bash arg: --pct-motion
+  bash arg: 25
+  bash arg: --pct-trackball
+  bash arg: 0
+  bash arg: --pct-nav
+  bash arg: 0
+  bash arg: --pct-majornav
+  bash arg: 10
+  bash arg: --pct-appswitch
+  bash arg: 5
+  bash arg: --pct-syskeys
+  bash arg: 0
+  bash arg: --ignore-security-exceptions
+  bash arg: -v
+  bash arg: -v
+  bash arg: 5000
+args: [-p, co.edu.uniandes.vinilos, -s, 34, --throttle, 100, --pct-touch, 60, --pct-motion, 25, --pct-trackball, 0, --pct-nav, 0, --pct-majornav, 10, --pct-appswitch, 5, --pct-syskeys, 0, --ignore-security-exceptions, -v, -v, 5000]
+ arg: "-p"
+ arg: "co.edu.uniandes.vinilos"
+ arg: "-s"
+ arg: "34"
+ arg: "--throttle"
+ arg: "100"
+ arg: "--pct-touch"
+ arg: "60"
+ arg: "--pct-motion"
+ arg: "25"
+ arg: "--pct-trackball"
+ arg: "0"
+ arg: "--pct-nav"
+ arg: "0"
+ arg: "--pct-majornav"
+ arg: "10"
+ arg: "--pct-appswitch"
+ arg: "5"
+ arg: "--pct-syskeys"
+ arg: "0"
+ arg: "--ignore-security-exceptions"
+ arg: "-v"
+ arg: "-v"
+ arg: "5000"
+data="co.edu.uniandes.vinilos"
+data="34"
+arg="--throttle" mCurArgData="null" mNextArg=5 argwas="--throttle" nextarg="100"
+data="100"
+arg="--pct-touch" mCurArgData="null" mNextArg=7 argwas="--pct-touch" nextarg="60"
+data="60"
+arg="--pct-motion" mCurArgData="null" mNextArg=9 argwas="--pct-motion" nextarg="25"
+data="25"
+arg="--pct-trackball" mCurArgData="null" mNextArg=11 argwas="--pct-trackball" nextarg="0"
+data="0"
+arg="--pct-nav" mCurArgData="null" mNextArg=13 argwas="--pct-nav" nextarg="0"
+data="0"
+arg="--pct-majornav" mCurArgData="null" mNextArg=15 argwas="--pct-majornav" nextarg="10"
+data="10"
+arg="--pct-appswitch" mCurArgData="null" mNextArg=17 argwas="--pct-appswitch" nextarg="5"
+data="5"
+arg="--pct-syskeys" mCurArgData="null" mNextArg=19 argwas="--pct-syskeys" nextarg="0"
+data="0"
+arg="--ignore-security-exceptions" mCurArgData="null" mNextArg=21 argwas="--ignore-security-exceptions" nextarg="-v"
+:Monkey: seed=34 count=5000
+:AllowPackage: co.edu.uniandes.vinilos
+:IncludeCategory: android.intent.category.LAUNCHER
+:IncludeCategory: android.intent.category.MONKEY
+// Selecting main activities from category android.intent.category.LAUNCHER
+//   + Using main activity co.edu.uniandes.vinilos.MainActivity (from package co.edu.uniandes.vinilos)
+// Selecting main activities from category android.intent.category.MONKEY
+// Seeded: 34
+// Event percentages:
+//   0: 60.0%
+//   1: 25.0%
+//   2: 0.0%
+//   3: -0.0%
+//   4: -0.0%
+//   5: -0.0%
+//   6: -0.0%
+//   7: 10.0%
+//   8: -0.0%
+//   9: 5.0%
+//   10: 0.0%
+//   11: 0.0%
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=co.edu.uniandes.vinilos/.MainActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=co.edu.uniandes.vinilos/.MainActivity } in package co.edu.uniandes.vinilos
+Sleeping for 100 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+Sleeping for 100 milliseconds
+// CRASH: co.edu.uniandes.vinilos (pid 16758)
+// Short Msg: java.lang.IllegalArgumentException
+// Long Msg: java.lang.IllegalArgumentException: Navigation action/destination co.edu.uniandes.vinilos:id/action_welcome_to_collectorPicker cannot be found from the current destination Destination(co.edu.uniandes.vinilos:id/collectorPickerDialog)
+// Build Label: google/sdk_gphone64_arm64/emu64a:17/CE2A.260420.051.A2/16418371:user/release-keys
+// Build Changelist: 16418371
+// Build Time: 1790122993000
+// java.lang.IllegalArgumentException: Navigation action/destination co.edu.uniandes.vinilos:id/action_welcome_to_collectorPicker cannot be found from the current destination Destination(co.edu.uniandes.vinilos:id/collectorPickerDialog)
+// 	at androidx.navigation.NavController.navigate(NavController.android.kt:904)
+// 	at androidx.navigation.NavController.navigate(NavController.android.kt:816)
+// 	at androidx.navigation.NavController.navigate(NavController.android.kt:797)
+// 	at androidx.navigation.NavController.navigate(NavController.android.kt:782)
+// 	at co.edu.uniandes.vinilos.ui.profile.WelcomeFragment.onViewCreated$lambda$2(WelcomeFragment.kt:28)
+// 	at co.edu.uniandes.vinilos.ui.profile.WelcomeFragment$$ExternalSyntheticLambda1.onClick(D8$$SyntheticClass:0)
+// 	at android.view.View.performClick(View.java:8241)
+// 	at android.view.View.performClickInternal(View.java:8218)
+// 	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+// 	at android.view.View$PerformClick.run(View.java:32182)
+// 	at android.os.Handler.handleCallback(Handler.java:1095)
+// 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+// 	at android.os.Handler.dispatchMessage(Handler.java:125)
+// 	at android.os.Looper.loopOnce(Looper.java:296)
+// 	at android.os.Looper.loop(Looper.java:397)
+// 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+// 	at java.lang.reflect.Method.invoke(Native Method)
+// 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+// 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+// 
+** Monkey aborted due to error.
+Events injected: 27
+:Sending rotation degree=0, persist=false
+:Dropped: keys=0 pointers=0 trackballs=0 flips=0 rotations=0
+## Network stats: elapsed time=1771ms (0ms mobile, 0ms wifi, 1771ms not connected)
+** System appears to have crashed at event 27 of 5000 using seed 34
+# Fin 2026-11-27 21:30:47 -0500 · duración 3 s

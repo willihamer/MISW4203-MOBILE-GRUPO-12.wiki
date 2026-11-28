@@ -68,7 +68,7 @@ flowchart LR
 
 **[OBJ-03]:** Ejecutar la **suite de regresión completa** en cada PR y antes del release, en **API 21 y API 37**, con el 100 % de los casos exitosos o con su defecto registrado como issue.
 
-**[OBJ-04]:** Ejecutar **pruebas de reconocimiento aleatorias** (Monkey, 3 semillas por nivel de API) y una **exploración sistemática** (Robo test) sobre el APK candidato, sin cierres ni ANR, o con cada falla registrada como issue.
+**[OBJ-04]:** Ejecutar **pruebas de reconocimiento aleatorias** (Monkey, 3 semillas distintas en un emulador y 3 en un teléfono físico) y una **exploración sistemática** (Robo test) sobre el APK candidato, sin cierres ni ANR, o con cada falla registrada como issue.
 
 **[OBJ-05]:** Revisar la **accesibilidad** de las doce historias con Accessibility Scanner y TalkBack, y corregir o registrar como issue cada observación de área táctil, contraste, descripciones y escalado de texto.
 
@@ -98,8 +98,8 @@ flowchart LR
 
 | Recurso | Uso |
 | :--- | :--- |
-| Emuladores Nexus 5 (API 21) y Medium Phone (API 37) | Suite automatizada, Monkey y Accessibility Scanner. |
-| Teléfonos físicos: Huawei Y9 2019, Honor X5d y Moto g41 | Perfilamiento y casos manuales con el APK. |
+| Emuladores Nexus 5 (API 21) y Medium Phone (API 37) | Suite automatizada y Accessibility Scanner; Monkey en el Medium Phone. |
+| Teléfonos físicos: Huawei Y9 2019, Honor X5d y Moto g41 | Perfilamiento y casos manuales con el APK; Monkey en el Huawei Y9 2019. |
 | Firebase Test Lab (plan gratuito) | Robo test de exploración sistemática. |
 | Backend compartido de BackVynils (HTTPS) | Datos semilla para las pruebas de lectura. |
 
@@ -287,13 +287,18 @@ Las pruebas de reconocimiento recorren la app sin un guion escrito por una perso
 | :--- | :--- |
 | **Herramienta** | `adb shell monkey`, incluido en el SDK de Android |
 | **APK** | El candidato al release, instalado con el backend compartido |
-| **Dispositivos** | Emuladores API 21 y API 37 |
-| **Ejecuciones** | 3 semillas fijas por nivel de API (por ejemplo 12, 34 y 56), 5.000 eventos cada una |
-| **Comando** | `adb shell monkey -p co.edu.uniandes.vinilos -s 12 --throttle 300 --pct-syskeys 0 --ignore-security-exceptions -v -v 5000` |
+| **Dispositivos** | Emulador Medium Phone (API 37) y teléfono físico Huawei Y9 2019 (Android 9, API 28). La imagen de API 21 solo existe para procesadores x86 y no arranca en el equipo con Apple Silicon que ejecuta Monkey. El Huawei aporta un nivel de API más antiguo y un dispositivo real. |
+| **Ejecuciones** | 3 semillas por dispositivo, todas distintas: 12, 34 y 56 en el emulador; 78, 90 y 21 en el Huawei. 5.000 eventos cada una, con los datos de la app borrados antes de cada ejecución (`pm clear`) para que empiece en la bienvenida |
+| **Comando** | `adb shell monkey -p co.edu.uniandes.vinilos -s 12 --throttle 100 --pct-touch 60 --pct-motion 25 --pct-trackball 0 --pct-nav 0 --pct-majornav 10 --pct-appswitch 5 --pct-syskeys 0 --ignore-security-exceptions -v -v 5000` |
 | **Evidencia** | Salida de Monkey y `adb logcat -b crash` de cada ejecución |
 | **Criterio de éxito** | Las 6 ejecuciones terminan sin `CRASH` ni `ANR`. Una falla se reproduce con la misma semilla y se registra como issue `bug`. |
 
-`--pct-syskeys 0` evita que Monkey pulse las teclas del sistema y salga de la app con frecuencia; la semilla hace que la ejecución sea repetible.
+La semilla hace que la ejecución sea repetible. Los porcentajes ajustan la mezcla de eventos a una app táctil:
+- **60 % toques y 25 % deslizamientos.** Recorren las listas, los detalles y los formularios.
+- **10 % atrás y 5 % cambio de app.** Prueban la navegación y la recreación de pantallas.
+- **Sin trackball, D-pad ni teclas del sistema** (`--pct-trackball 0 --pct-nav 0 --pct-syskeys 0`). En la mezcla por defecto eran cerca de la mitad de los eventos y en un teléfono táctil casi no producen cambios visibles.
+
+Con `--throttle 100` (100 ms entre eventos), cada ejecución de 5.000 eventos dura unos 10 minutos. Cuando un evento abre otra app, Monkey la bloquea y vuelve a abrir Vinilos.
 
 ### 7.2 Exploración sistemática: Robo test
 
