@@ -151,6 +151,8 @@ La pestaña **Accesibilidad** revisa cada pantalla visitada con las reglas de Ac
 | **Contraste de la imagen** (avisos) | Los dos | Ilustraciones de carga, portadas por defecto y fotos por defecto de artistas | Son decorativas y están ocultas para TalkBack. No transmiten información. |
 | **Contraste del texto 1,04:1** en un nombre | Pixel 3 | Detalle de artista desplazado | Falso positivo: el texto estaba debajo del encabezado al desplazar, como advierte la misma herramienta. |
 
+Los dos contrastes de texto de la app, el del selector de fecha y el de «PRO», se corrigieron en el [PR #142](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/142): pasaron a 8,40:1 y 8,28:1. El detalle está en [Accesibilidad del Sprint 3](Accesibilidad-Sprint-3#avisos-de-la-exploración-sistemática).
+
 | Selector de fecha de HU07 |
 | :---: |
 | <img src="images/robo/pixel3-06-selector-fecha.jpg" width="220" alt="Selector de fecha con botones de bajo contraste"> |

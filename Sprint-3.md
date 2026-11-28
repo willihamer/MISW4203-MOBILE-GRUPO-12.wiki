@@ -54,7 +54,7 @@ La estrategia de la entrega final mantiene la de los sprints anteriores (**prueb
 
 ## Artefactos de prueba
 
-- [Accesibilidad de HU01 a HU09: diagnóstico, correcciones y evidencias en API 37](Accesibilidad-Sprint-3).
+- [Accesibilidad de HU01 a HU12: diagnóstico, correcciones y evidencias en API 37](Accesibilidad-Sprint-3).
 - [Inventario y pruebas de HU10 — Agregar artistas favoritos](Pruebas-HU10).
 - [Inventario y pruebas de HU11 — Agregar álbum a coleccionista](Pruebas-HU11).
 - [Inventario y pruebas de HU12 — Agregar músicos a una banda](Pruebas-HU12).
@@ -93,7 +93,7 @@ La entrega final pide, para todas las historias, buenas prácticas de memoria, p
 | Reportes de defectos | [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3) · [Issues con label `bug`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=label%3Abug) |
 | Pruebas de reconocimiento aleatorias | [Resultados de pruebas § Monkey](Resultados-de-Pruebas-Sprint-3#monkey): seis semillas en el emulador API 37 y en el Huawei Y9 2019, y el defecto [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136) que encontró |
 | Pruebas de exploración sistemática | [Resultados de pruebas § Robo test](Resultados-de-Pruebas-Sprint-3#robo) |
-| Revisión de accesibilidad | [Informe y evidencias de HU01 a HU09](Accesibilidad-Sprint-3) |
+| Revisión de accesibilidad | [Informe y evidencias de HU01 a HU12](Accesibilidad-Sprint-3) |
 | Análisis de desempeño: CPU y memoria | [Perfilamiento del Sprint 3](Perfilamiento-Sprint-3): doce historias en Huawei Y9 2019, Honor X5d y Moto g41 |
 
 ## Reuniones

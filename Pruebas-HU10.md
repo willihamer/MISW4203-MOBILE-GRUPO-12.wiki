@@ -42,7 +42,7 @@ Los criterios de aceptación del backlog se cubren así:
 El botón sigue los criterios de la [revisión de accesibilidad del Sprint 3](Accesibilidad-Sprint-3):
 
 - Usa el estilo `Widget.Vinilos.IconButton`, con un área táctil de 48 dp.
-- TalkBack lee la acción en la descripción («Agregar a mis favoritos», «Está en mis favoritos», «Agregando a mis favoritos…») y el estado aparte («Favorito» o «No favorito»).
+- La descripción dice la acción o el estado («Agregar a mis favoritos», «Está en mis favoritos», «Agregando a mis favoritos…»), así que TalkBack no repite el estado aparte.
 - La confirmación y los errores se muestran en un Snackbar, que TalkBack anuncia.
 - El corazón activo usa `vn_tertiary` (`#EC4899`), con un contraste mayor que 3:1 sobre el fondo oscuro.
 

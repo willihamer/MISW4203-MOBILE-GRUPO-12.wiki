@@ -1,0 +1,29 @@
+TalkBack 17.0.0.889642762 · Medium Phone API 37 · fuente al 150 % · voz en-US
+Versión: main f151e83 (antes del PR #142)
+Registro: fragmentos de "SpeechControllerImpl: Speaking fragment text=" con el registro de TalkBack en VERBOSE.
+Navegación: tecla Tab y flechas; cada línea es lo que TalkBack dijo al llegar el foco al elemento.
+
+HU10 · Detalle de John Deacon (no favorito)
+  Botón de favorito -> "No favorito. Agregar a mis favoritos. Button"
+
+HU10 y HU12 · Detalle de Queen (favorito)
+  Botón de favorito -> "Favorito. Está en mis favoritos. Button"
+  Agregar músico    -> "Agregar músico. Button"
+  Integrante        -> "Fotografía de Brian May. Brian May. Column 2"
+
+HU11 · Detalle de Buscando América
+  Botón de colección -> "Mi colección. Button"
+
+HU11 · Hoja "Agregar a mi colección"
+  Agregar con los campos vacíos -> "Selecciona un estado"
+                                   "Error: Este campo es obligatorio. Edit box for Precio (COP) (obligatorio)"
+  Agregar con precio y sin estado -> "Error: Selecciona un estado. List"
+  Opción Activo   -> "not selected. Activo. Radio button. 1 of 2"
+  Opción Inactivo -> "not selected. Inactivo. Radio button. 2 of 2"
+
+HU12 · Hoja "Agregar músico"
+  Búsqueda       -> "Editing. Buscar músico…. Edit box"
+  Músico         -> "No seleccionado. Check box. John Deacon"
+  Al seleccionar -> "selected. Seleccionado. Check box. John Deacon"
+  Botón de envío -> "Agregar a la banda. Button"
+  Buscar "zzzq"  -> solo el eco de cada letra; no anuncia "Ningún músico coincide con la búsqueda."

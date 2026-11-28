@@ -330,7 +330,7 @@ Robo escribe texto al azar en los formularios, así que puede crear álbumes, tr
 | **Evidencia** | Exportación de Scanner, capturas antes y después, y lectura de TalkBack |
 | **Cada observación** | Se corrige en el PR de la historia o se registra como issue con label `accessibility` |
 
-Los resultados de HU01 a HU09 están en [Accesibilidad del Sprint 3](Accesibilidad-Sprint-3). Las prácticas aplicadas en el código están en [Buenas prácticas del Sprint 3](Buenas-Practicas-Sprint-3#3-accesibilidad).
+Los resultados de HU01 a HU12 están en [Accesibilidad del Sprint 3](Accesibilidad-Sprint-3). Las prácticas aplicadas en el código están en [Buenas prácticas del Sprint 3](Buenas-Practicas-Sprint-3#3-accesibilidad).
 
 ---
 

@@ -85,17 +85,17 @@ La revisión con Accessibility Scanner y TalkBack está en [Accesibilidad del Sp
 | Práctica | Dónde | Para quién |
 | :--- | :--- | :--- |
 | **Área táctil de 48 dp como mínimo** (`vn_touch_target`) en botones de ícono, filtros y acciones. Los filtros del catálogo y de artistas pasaron de 36 a 48 dp. | Estilos `Widget.Vinilos.*`; catálogo y artistas | Personas con poca precisión motriz. |
-| **Contraste suficiente:** se corrigió el enlace al artista (2,99:1), los botones de HU08 (3,43:1) y de HU09 (2,65:1). Los textos de ayuda y error quedaron por encima de 7:1. | Colores y fondos de botones | Baja visión y uso con mucha luz. |
-| **Títulos como encabezados** (`setAccessibilityHeading`). | Detalles de álbum, coleccionista y banda, y las hojas de HU08, HU09, HU11 y HU12 | Navegación por encabezados con TalkBack. |
+| **Contraste suficiente:** se corrigió el enlace al artista (2,99:1), los botones de HU08 (3,43:1) y de HU09 (2,65:1), los botones del selector de fecha de HU07 (2,52:1) y la etiqueta «PRO» de la bienvenida (4,42:1). Los textos de ayuda y error quedaron por encima de 7:1. | Colores y fondos de botones; `ThemeOverlay.Vinilos.DatePicker` | Baja visión y uso con mucha luz. |
+| **Títulos como encabezados** (`setAccessibilityHeading`). | Catálogos de álbumes, artistas y coleccionistas; detalles de álbum, coleccionista y artista (incluidas sus secciones «Integrantes» y «Álbumes»), y las hojas de HU08, HU09, HU11 y HU12 | Navegación por encabezados con TalkBack. |
 | **Foco en el primer campo con error:** `bindFormSubmit` marca el campo como inválido y lee el motivo. | Crear álbum (HU07), track (HU08), comentario (HU09) y colección (HU11) | Usuarios de TalkBack, que no ven el error en rojo. |
-| **Errores anunciados** (`accessibilityLiveRegion`) y confirmaciones con Snackbar, que TalkBack lee. | Errores de envío de las hojas; favorito (HU10) y músicos agregados (HU12) | Saber el resultado de una acción sin buscarlo. |
-| **Estado expuesto:** el favorito se anuncia como "Favorito" o "No favorito" (HU10), y cada músico de P12 como casilla seleccionada o no (HU12). | `ArtistDetailFragment`, `MusicianOptionAdapter` | Entender qué está activo sin depender del color. |
+| **Errores y resultados anunciados** (`accessibilityLiveRegion`) y confirmaciones con Snackbar, que TalkBack lee. | Errores de envío de las hojas; búsqueda sin resultados de HU12; favorito (HU10) y músicos agregados (HU12) | Saber el resultado de una acción sin buscarlo. |
+| **Estado expuesto una sola vez:** la descripción del favorito dice el estado o la acción («Está en mis favoritos» o «Agregar a mis favoritos», HU10), y cada músico de P12 se anuncia como casilla seleccionada o no (HU12), sin repetir el estado. | `ArtistDetailFragment`, `MusicianOptionAdapter` | Entender qué está activo sin depender del color. |
 | **Imágenes:** las que aportan información tienen descripción; las decorativas se ocultan a TalkBack. | Portadas, fotos de artistas, íconos de fondo | Que TalkBack no lea elementos sin sentido. |
-| **Texto que escala:** tamaños en `sp`, títulos y botones que pasan a dos líneas en lugar de cortarse, y cabeceras que se leen completas con fuente al 150 %. | Catálogo, artistas, formularios y la hoja de HU12 | Personas que agrandan la fuente del sistema. |
+| **Texto que escala:** tamaños en `sp`, títulos y botones que pasan a dos líneas en lugar de cortarse, y cabeceras que se leen completas con fuente al 150 %. | Catálogo, artistas, formularios, el detalle de banda y la hoja de HU12 | Personas que agrandan la fuente del sistema. |
 | **Sin teclado inesperado:** en Android 5, la hoja de HU12 no abre el teclado sola. | `AddBandMemberBottomSheet` | Que la lista no quede tapada al abrir la hoja. |
 | **Opciones solo donde aplican:** las acciones del coleccionista no aparecen en modo visitante. | HU07 a HU12 | Menos elementos que recorrer con TalkBack. |
 
-Las pruebas de HU07 y HU08 verifican el error que Android expone en el campo al lector de pantalla. La revisión con Scanner y TalkBack sigue la [sección 8 de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#8-revisión-de-accesibilidad).
+Las pruebas de HU07, HU08 y HU11 verifican el error que Android expone en el campo al lector de pantalla. La revisión con Scanner y TalkBack sigue la [sección 8 de la estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#8-revisión-de-accesibilidad).
 
 ---
 
