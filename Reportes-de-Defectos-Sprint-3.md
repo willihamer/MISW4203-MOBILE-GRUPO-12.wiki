@@ -147,11 +147,22 @@ En modo coleccionista, el encabezado de v2.0.0 ocupaba toda la pantalla y el cat
 
 La verificación usó las canciones que ya tenía *Buscando América* en el backend compartido, sin crear datos nuevos.
 
-### 2.6 Observación con letra al 150 %
+### 2.6 Observación: otros textos con letra grande
 
-Con el caso exagerado (letra al 150 % y 320 dp), el nombre del álbum en las tarjetas del catálogo ("Busc / ando A…") y los botones **Cancelar** y **Guardar álbum** todavía se parten a mitad de palabra. Con la letra al 130 % de los teléfonos del equipo no ocurre, y la app se puede usar completa. Se deja como observación, sin issue.
+La corrección de #123 y #124 cubre los títulos de las pantallas y las pestañas. Con letra grande, otros textos todavía se parten o se recortan:
+- **Emulador, letra al 150 % y 320 dp:** el nombre del álbum en las tarjetas del catálogo ("Busc / ando A…") y los botones **Cancelar** y **Guardar álbum**.
+- **Honor X5d físico, letra al 130 %:** se vio durante el [perfilamiento del 27 de noviembre](Perfilamiento-Sprint-3).
 
-<img src="images/bugs/obs-extremo-botones-partidos-emulador.png" width="200" alt="Con letra al 150 %, los botones Cancelar y Guardar álbum se parten">
+| HU12 Agregar músico | HU07 Nuevo álbum | HU02 Detalle del álbum |
+| :---: | :---: | :---: |
+| <img src="images/bugs/obs-honor-hu12-botones-recortados.png" width="200" alt="Botones Cance… y Agr… recortados al agregar un músico a Queen"> | <img src="images/bugs/obs-honor-hu07-cancelar-partido.png" width="200" alt="Botón Cancela r partido en dos líneas"> | <img src="images/bugs/obs-honor-hu02-canciones-partido.png" width="200" alt="Encabezado Canci ones partido junto a Agregar track"> |
+| Los botones quedan en **"Cance…"** y **"Agr…"**. "Agr…" no deja saber que el botón es **Agregar**. | El botón se parte en **"Cancela / r"**. | El encabezado se parte en **"Canci / ones"** junto al botón **Agregar track**. |
+
+El botón **Cancelar** de la hoja de comentarios (HU09) también queda en "Cance…".
+
+La app se puede usar completa: los botones responden y el texto con puntos suspensivos sigue mostrando de qué se trata la pantalla. Se deja como observación de baja severidad, sin issue. La solución es la misma de los títulos: que esos botones y encabezados reduzcan el texto o ocupen dos líneas completas antes de cortar una palabra.
+
+<img src="images/bugs/obs-extremo-botones-partidos-emulador.png" width="200" alt="Emulador con letra al 150 %: los botones Cancelar y Guardar álbum se parten">
 
 **Corregidos en:** [PR #135](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/135), commits `f5a99a4` y `7f30d02`.
 
