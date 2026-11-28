@@ -69,7 +69,7 @@ En paralelo avanzan la accesibilidad, la arquitectura y el cierre de la wiki.
 | Perfilamiento y desempeño | Perfilar el APK del release con Android Studio Profiler en tres dispositivos físicos, como en el [Sprint 2](Perfilamiento-Sprint-2). Recorrer de HU01 a HU12, comprobar que la app no se bloquee y registrar las métricas de CPU y memoria para su análisis. | Juan Diego |
 | Cierre de la wiki | Informe consolidado de resultados, velocidad, reflexión de la estimación y retrospectiva ([TR-22](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/70)), y retroalimentación del Sprint 3 cuando el curso la publique. | Diego |
 
-**Retroalimentación del curso.** Del Sprint 2 ya se conoce la nota. Falta la retroalimentación del avance de la semana 7, que el curso suele publicar el miércoles o el jueves. Diego espera que sea baja, porque en esa semana había poco avance visible. Cuando salga, Diego la analiza y la publica en [Sprint 3 § Retroalimentación](Sprint-3#retroalimentacion).
+**Retroalimentación del curso.** Del Sprint 2 ya se conoce la nota. La retroalimentación del avance de la semana 7 la analiza y la publica Diego en [Sprint 3 § Retroalimentación](Sprint-3#retroalimentacion).
 
 ## 5. Fechas de cierre
 
@@ -92,35 +92,23 @@ En paralelo avanzan la accesibilidad, la arquitectura y el cierre de la wiki.
 
 ## 7. Seguimiento y tareas asignadas
 
-| Responsable | Compromiso | Estado al 25 de noviembre (cierre del día) |
+| Responsable | Compromiso | Estado al cierre del sprint (28 de noviembre) |
 | :--- | :--- | :--- |
 | Diego Buitrago | Revisar las tareas de corrección de las pruebas E2E y de la prueba de HU11 | Hecho. Cuatro escenarios fallaban en `develop`: dos eran defectos de la app y dos, problemas de las pruebas. Los defectos se registraron como [#132](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/132) y [#133](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/133) y se corrigieron en el [PR #134](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/134): 86 de 86 escenarios en API 21 y API 37. Están documentados en [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3). |
-| Diego Buitrago | Verificar si la exploración sistemática es distinta de *monkey* | Sí es distinta: es el Robo test de Firebase Test Lab, definido en la [estrategia de pruebas](Estrategia-de-Pruebas-Sprint-3#72-exploración-sistemática-robo-test). Falta ejecutarlo. |
-| Diego Buitrago | Informe consolidado de resultados del Sprint 3 | Por hacer. |
-| Diego Buitrago | Velocidad, reflexión y retrospectiva del Sprint 3 ([TR-22](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/70)) | Viernes 27 o sábado 28 de noviembre. |
-| Diego Buitrago | Analizar y publicar la retroalimentación del Sprint 3 | Cuando el curso la publique. |
-| Guerel García | Repetir la revisión de accesibilidad con HU10 a HU12 | Antes del release. |
-| Guerel García | Filas de HU06 a HU09 en la arquitectura y diagramas UML de HU09 a HU12 | Por hacer. |
-| Juan Diego Bolaños | Corregir y cerrar los defectos [#119](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/119) y [#123 a #126](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues?q=is%3Aissue+label%3Abug) | Abiertos y asignados. |
-| Juan Diego Bolaños | Ejecutar *monkey* y documentar los resultados en la wiki | Por hacer, con las 12 historias ya integradas. |
-| Juan Diego Bolaños | Release del Sprint 3 en `main` con el APK ([TR-18](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/48)) | Después de los defectos y *monkey*. |
-| Juan Diego Bolaños | Perfilamiento en tres dispositivos físicos, de HU01 a HU12 | Viernes 27 de noviembre, en la noche. |
-| Juan Diego Bolaños | Cerrar los defectos y las tareas transversales en el tablero | Al terminar cada una. |
-| Juan Diego Bolaños | Acta de la semana 8 en la wiki | Esta acta. |
-| Hamer Patarroyo | Revisión con Lint y de los PR del equipo | Permanente. |
-| Todos | Examen final del curso | Individual. |
-
-**Actualización al 27 de noviembre:**
-
-| Responsable | Compromiso | Estado |
-| :--- | :--- | :--- |
+| Diego Buitrago | Verificar si la exploración sistemática es distinta de *monkey* | Hecho: sí es distinta. Robo test de Firebase Test Lab en Pixel 3 (API 28) y Medium Phone (API 36), sin cierres ni ANR: [Resultados de pruebas § Robo test](Resultados-de-Pruebas-Sprint-3#robo). |
+| Diego Buitrago | Informe consolidado de resultados del Sprint 3 | Hecho: [Resultados de pruebas del Sprint 3](Resultados-de-Pruebas-Sprint-3), con Espresso, Monkey y Robo test. |
+| Diego Buitrago | Velocidad, reflexión y retrospectiva del Sprint 3 ([TR-22](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/70)) | Hecho: [velocidad](Sprint-3#velocidad) y [retrospectiva](Sprint-3#retrospectiva). TR-22 cerrado. |
+| Diego Buitrago | Analizar y publicar la retroalimentación del Sprint 3 | Hecho: [Sprint 3 § Retroalimentación](Sprint-3#retroalimentacion). |
+| Guerel García | Repetir la revisión de accesibilidad con HU10 a HU12 | Hecho: [PR #142](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/142) y [Accesibilidad del Sprint 3](Accesibilidad-Sprint-3). |
+| Guerel García | Filas de HU06 a HU09 en la arquitectura y diagramas UML de HU09 a HU12 | Hecho: [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) con HU01 a HU12. |
 | Juan Diego Bolaños | Corregir y cerrar los defectos #119 y #123 a #126 | Hecho: [PR #135](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/135), con la [verificación de antes y después](Reportes-de-Defectos-Sprint-3#2-defectos-del-sprint-2-corregidos-y-verificados). |
 | Juan Diego Bolaños | Ejecutar *monkey* y documentar los resultados | Hecho: seis semillas en el emulador API 37 y en el Huawei Y9 2019. Encontró el cierre [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136), corregido en el [PR #137](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/137). [Resultados](Resultados-de-Pruebas-Sprint-3#monkey). |
 | Juan Diego Bolaños | Release del Sprint 3 en `main` con el APK | Hecho: [release v3.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0), con los PR #138 y #139. [TR-18](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/48) cerrado. |
 | Juan Diego Bolaños | Perfilamiento en tres dispositivos físicos, de HU01 a HU12 | Hecho: [Perfilamiento del Sprint 3](Perfilamiento-Sprint-3) en Huawei Y9 2019, Honor X5d y Moto g41. |
 | Juan Diego Bolaños | Cerrar los defectos y las tareas transversales en el tablero | Hecho: #119, #123 a #126, #136 y TR-18 en *Done*. |
-| Diego Buitrago | Velocidad, reflexión y retrospectiva del Sprint 3 ([TR-22](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/70)) | Pendiente. |
-| Guerel García | Revisión de accesibilidad de HU10 a HU12, y arquitectura de HU06 a HU09 con los diagramas de HU09 a HU12 | Pendiente. |
+| Juan Diego Bolaños | Acta de la semana 8 en la wiki | Esta acta. |
+| Hamer Patarroyo | Revisión con Lint y de los PR del equipo | Permanente. |
+| Todos | Examen final del curso | Individual. |
 
 ## 8. Documentos relacionados
 

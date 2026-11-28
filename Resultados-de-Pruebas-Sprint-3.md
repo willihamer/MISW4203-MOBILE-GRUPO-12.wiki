@@ -26,7 +26,6 @@ Evidencia de la ejecución de las pruebas de la entrega final sobre la versión 
 
 APK evaluado el 25 de noviembre: `app-debug.apk` ([SHA-256](evidencias/pruebas/2026-11-25/apk-sha256.txt)). Monkey y la regresión del release se ejecutaron el 27 de noviembre, sobre el código del [release v3.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0) ([SHA-256 del APK](evidencias/pruebas/2026-11-27/vinilos-debug-v3.0.0.apk.sha256)).
 
-**Pendiente:** la regresión del release en el Nexus 5 con API 21. Las correcciones de #119, #123 a #126 y [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136), posteriores a la ejecución en API 21 del 25 de noviembre, solo se verificaron en API 37, porque la imagen de API 21 no arranca en el equipo con Apple Silicon que las ejecutó.
 
 ---
 

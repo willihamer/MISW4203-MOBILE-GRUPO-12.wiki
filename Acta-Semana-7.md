@@ -40,7 +40,7 @@
 | Diseño y arquitectura | Diagramas de paquetes y componentes actualizados en UML en [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura). |
 | Retrospectiva del Sprint 2 | Publicada en [Sprint 2 § Retrospectiva](Sprint-2#retrospectiva), con la prioridad de mantener el tablero al día. |
 | Velocidad del equipo | Gráfica y reflexión de la estimación en [Sprint 2 § Velocidad](Sprint-2#velocidad). |
-| Retroalimentación del Sprint 2 | Pendiente de publicación por el curso. Diego la comparte con el equipo en cuanto salga. |
+| Retroalimentación del Sprint 2 | Diego la comparte con el equipo cuando el curso la publique. Está en [Sprint 2 § Retroalimentación](Sprint-2#retroalimentacion). |
 | Alcance final | Las 12 historias del [backlog](Backlog-de-Producto): HU01 a HU08 entregadas y HU09 a HU12 en este sprint. |
 
 **Tablero y burndown.** Al terminar una tarea, el responsable cierra el issue como completado y mueve la tarjeta a *Done* en el [tablero](https://github.com/users/willihamer/projects/5). Así el burndown del Sprint 3 muestra el avance real, que fue la prioridad de la retrospectiva del Sprint 2.
@@ -83,24 +83,24 @@ Cada frente tiene su página en la wiki, enlazada desde [Sprint 3 § Artefactos 
 
 ## 7. Seguimiento y tareas asignadas
 
-| Responsable | Compromiso | Estado al 22 de noviembre |
+| Responsable | Compromiso | Estado al cierre del sprint (28 de noviembre) |
 | :--- | :--- | :--- |
 | Guerel García | Desarrollar la HU09 | Integrada con el [PR #127](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/127). |
-| Guerel García | Revisión de accesibilidad y su documentación en la wiki | Hecho el 21 de noviembre. Correcciones en el [PR #128](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/128) y evidencias de HU01 a HU09 en [Accesibilidad del Sprint 3](Accesibilidad-Sprint-3). Falta extenderla a HU10 a HU12 cuando se integren. |
-| Guerel García | Arquitectura y diagramas UML con los modelos de HU09 a HU12 | Al integrar las historias. |
-| Juan Diego Bolaños | Desarrollar la HU10 | Issues #101 a #106 en curso. |
-| Juan Diego Bolaños | Pruebas de reconocimiento aleatorias con *monkey* y perfilamiento | Por hacer. |
-| Juan Diego Bolaños | Documentar las pruebas aleatorias y las optimizaciones en la wiki | Por hacer. |
-| Juan Diego Bolaños | Verificar y cerrar los defectos reportados (#123 a #126) | Abiertos. La corrección de accesibilidad del PR #128 atiende los títulos partidos con letra grande; falta verificarlos. |
-| Juan Diego Bolaños | Release del Sprint 3 en `main` con el APK | Al integrar HU10 a HU12 ([TR-18](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/48)). |
+| Guerel García | Revisión de accesibilidad y su documentación en la wiki | Hecho: HU01 a HU09 en el [PR #128](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/128) y HU10 a HU12 en el [PR #142](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/142), con las evidencias en [Accesibilidad del Sprint 3](Accesibilidad-Sprint-3). |
+| Guerel García | Arquitectura y diagramas UML con los modelos de HU09 a HU12 | Hecho: [Diseño de arquitectura](Dise%C3%B1o-de-Arquitectura) con HU01 a HU12. |
+| Juan Diego Bolaños | Desarrollar la HU10 | Integrada con el [PR #130](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/130). |
+| Juan Diego Bolaños | Pruebas de reconocimiento aleatorias con *monkey* y perfilamiento | Hecho: [Monkey](Resultados-de-Pruebas-Sprint-3#monkey) y [Perfilamiento del Sprint 3](Perfilamiento-Sprint-3). |
+| Juan Diego Bolaños | Documentar las pruebas aleatorias y las optimizaciones en la wiki | Hecho: [Resultados de pruebas del Sprint 3](Resultados-de-Pruebas-Sprint-3#monkey). |
+| Juan Diego Bolaños | Verificar y cerrar los defectos reportados (#123 a #126) | Hecho: corregidos en el [PR #135](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/135) y verificados en [Reportes de defectos del Sprint 3](Reportes-de-Defectos-Sprint-3). |
+| Juan Diego Bolaños | Release del Sprint 3 en `main` con el APK | Hecho: [release v3.0.0](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0) ([TR-18](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/48)). |
 | Juan Diego Bolaños | Acta de la semana 7 en la wiki y su enlace en Coursera | Esta acta. |
-| Hamer Patarroyo | Desarrollar la HU11 | Issues #107 a #112 en curso. |
+| Hamer Patarroyo | Desarrollar la HU11 | Integrada con el [PR #129](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/129). |
 | Hamer Patarroyo | Revisión con Lint y de los PR del equipo | Permanente. |
-| Diego Buitrago | Desarrollar la HU12 | Issues #113 a #118 en curso. |
-| Diego Buitrago | Estrategia de pruebas, casos y scripts con Espresso de las 12 historias | Por hacer. |
-| Diego Buitrago | Documentar las microoptimizaciones y el análisis de desempeño | Por hacer. |
-| Diego Buitrago | Compartir la retroalimentación del Sprint 2 | Cuando el curso la publique. |
-| Diego Buitrago | Velocidad, burndown y retrospectiva del Sprint 3 ([TR-22](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/70)) | Al cierre del sprint. |
+| Diego Buitrago | Desarrollar la HU12 | Integrada con el [PR #131](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/pull/131). |
+| Diego Buitrago | Estrategia de pruebas, casos y scripts con Espresso de las 12 historias | Hecho: [Estrategia de pruebas del Sprint 3](Estrategia-de-Pruebas-Sprint-3) y [scripts de Espresso](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/tree/main/app/src/androidTest/java/co/edu/uniandes/vinilos). |
+| Diego Buitrago | Documentar las microoptimizaciones y el análisis de desempeño | Hecho: [Microoptimizaciones del Sprint 3](Microoptimizaciones-Sprint-3) y [Buenas prácticas del Sprint 3](Buenas-Practicas-Sprint-3). El análisis de CPU y memoria quedó en el [perfilamiento](Perfilamiento-Sprint-3). |
+| Diego Buitrago | Compartir la retroalimentación del Sprint 2 | Hecho: [Sprint 2 § Retroalimentación](Sprint-2#retroalimentacion). |
+| Diego Buitrago | Velocidad, burndown y retrospectiva del Sprint 3 ([TR-22](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/70)) | Hecho: [velocidad](Sprint-3#velocidad) y [retrospectiva](Sprint-3#retrospectiva). |
 | Todos | Autoevaluación y coevaluación en Coursera como grupo 12 | Individual. |
 | Todos | Mover las tarjetas del tablero y revisar los PR con *Squash and merge* | Permanente. |
 
