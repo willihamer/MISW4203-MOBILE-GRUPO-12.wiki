@@ -132,12 +132,74 @@ Retroalimentación del avance del Sprint 3. **Resultado del avance: 94 / 100.**
 
 ## 📈 Velocidad del equipo
 
-La gráfica de avance del tablero y la reflexión de la estimación del Sprint 3 se publican al cierre del sprint, con la misma estructura del [Sprint 1](Sprint-1#velocidad) y el [Sprint 2](Sprint-2#velocidad).
+Las gráficas salen de los *insights* del [tablero del proyecto](https://github.com/users/willihamer/projects/5) y cuentan tareas (issues). En la gráfica por tiempo, la línea morada es el trabajo **completado** y la verde el total de tareas, con las **abiertas** en su etiqueta; la distancia entre las dos es el trabajo pendiente, que es lo que muestra un *burndown*. La gráfica por sprint acumula las tareas completadas al cierre de cada milestone.
+
+**Por tiempo** (16 al 28 de noviembre de 2026):
+
+<img src="images/velocidad/sprint-3-por-tiempo.png" width="760" alt="Gráfica de avance del tablero del 16 al 28 de noviembre de 2026">
+
+**Por sprint** (tareas completadas acumuladas):
+
+<img src="images/velocidad/sprint-3-por-sprint.png" width="560" alt="Tareas completadas por milestone: 5 en Inception, 20 en el Sprint 1, 38 en el Sprint 2 y 34 en el Sprint 3">
+
+### Lectura de las gráficas
+
+- El Sprint 3 cerró sus **34 tareas**: las 24 de HU09 a HU12, los 8 defectos reportados en el sprint, el release `v3.0.0` y el cierre de la wiki.
+- **El tablero siguió el avance real.** Las tareas de cada historia pasaron a *Done* el mismo día en que su PR se integró en `develop`: HU09 el 21 de noviembre, HU10 el 24 y HU12 el 25. Era la prioridad que dejó la [retrospectiva del Sprint 2](Sprint-2#retrospectiva).
+- El 25 de noviembre la línea morada da el salto más grande, con 19 tareas: HU11, HU12 y los defectos revisados ese día.
+- Los últimos escalones, el 27 y el 28 de noviembre, son el defecto [#136](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/issues/136), el release [`v3.0.0`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0) y esta retrospectiva.
+
+### Reflexión de la estimación
+
+| | Plan de la [semana 7](Acta-Semana-7) | Real |
+| :--- | :--- | :--- |
+| Historias | HU09, HU10, HU11 y HU12, una por integrante | HU09 a HU12 integradas y entregadas en el release `v3.0.0` |
+| Puntos de historia | 16 | 16 |
+
+| Sprint | Historias | Puntos entregados |
+| :--- | :--- | :---: |
+| Sprint 1 | HU01 a HU04 | 18 |
+| Sprint 2 | HU05 a HU08 | 21 |
+| Sprint 3 | HU09 a HU12 | 16 |
+| **Total** | **12 historias** | **55** |
+
+- **La estimación se cumplió.** El equipo planeó una historia por integrante y entregó las cuatro, además de las pruebas de reconocimiento, la accesibilidad de las doce historias, el perfilamiento y la corrección de 8 defectos.
+- **La velocidad se mantuvo estable**, entre 16 y 21 puntos por sprint. Eso permitió ampliar el alcance de 8 a 12 historias sin cambiar las fechas de entrega.
 
 <a id="retrospectiva"></a>
 
 ## 🔁 Retrospectiva
 
-| ¿Qué salió bien? | ¿Qué podemos mejorar? | Acciones para el siguiente sprint |
-| :--- | :--- | :--- |
-| | | |
+**Método:** estrella de mar (*starfish*), el mismo de los sprints anteriores.
+
+**Participantes:** Diego Buitrago · Guerel García · Hamer Patarroyo · Juan Diego Bolaños.
+
+**Fecha:** sábado 28 de noviembre de 2026.
+
+**Valoración del equipo:** **cumplimos el objetivo.** Entregamos las 12 historias (55 puntos) en el release [`v3.0.0`](https://github.com/willihamer/MISW4203-MOBILE-GRUPO-12/releases/tag/v3.0.0), con su APK, y el avance del Sprint 3 obtuvo **94 / 100**. Todos fuimos eficientes: cada integrante entregó su historia y su parte transversal a tiempo, y el tablero acompañó el avance real.
+
+### ⭐ Estrella del equipo
+
+| Eje | Qué concluimos |
+| :--- | :--- |
+| 🟢 **Keep doing** | Una historia por integrante, con sus pruebas Espresso en el mismo PR. |
+| 🟢 **Keep doing** | Mover las tarjetas del tablero el mismo día en que se integra cada historia. |
+| 🔵 **Start** | Ejecutar las pruebas de reconocimiento (Monkey y Robo test) desde el primer release y no solo al cierre. |
+| 🔴 **Stop** | Dejar el release y su APK para el último día. |
+| 🟣 **More of** | Revisar cada falla de prueba antes de reportarla: así separamos los defectos de la app de los problemas de las pruebas. |
+| 🟠 **Less of** | Documentación hecha al final; la documentada durante el sprint obtuvo la nota completa. |
+
+### 👥 Aporte de cada integrante
+
+| Integrante | Qué aportó en el sprint |
+| :--- | :--- |
+| **Diego Buitrago** | HU12, estrategia de pruebas, buenas prácticas y microoptimizaciones, corrección de las pruebas E2E con los defectos #132 y #133, Robo test, reportes de defectos y de resultados, retroalimentación, velocidad y retrospectiva. |
+| **Guerel García** | HU09, accesibilidad de HU01 a HU12 y arquitectura del Sprint 3 con sus diagramas UML. |
+| **Hamer Patarroyo** | HU11 con sus pruebas, y revisión con Lint y de los PR del equipo. |
+| **Juan Diego Bolaños** | HU10, actas de las semanas 7 y 8, corrección de los defectos #119, #123 a #126 y #136, Monkey, perfilamiento en tres dispositivos y release `v3.0.0`. |
+
+### ✅ Lecciones para próximos proyectos
+
+- Planear por velocidad real: con dos sprints de datos, ampliar el alcance fue una decisión segura.
+- Un release por sprint en `main`, con su APK, antes del corte de revisión.
+- Las pruebas automatizadas en cada PR y la regresión en Android 5 evitaron llegar al cierre con defectos ocultos.
